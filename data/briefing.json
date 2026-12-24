@@ -1,394 +1,369 @@
 {
-  "generated_at": "2026-12-24T10:44:48.388907+09:00",
+  "generated_at": "2026-12-24T19:50:37.248539+09:00",
   "crypto_brief": {
     "status": "ok",
     "highlights": [
       {
-        "text": "👍 카카오페이, 연간 5조원 규모 동대문 시장 스테이블코인 결제·정산 추진\n",
-        "channel": "취미생활방",
-        "link": "https://t.me/enjoymyhobby/99256",
-        "ts": "2026-12-24T01:33:27+00:00",
-        "cluster_size": 28
+        "text": "🏟 TopNod 하이퍼리퀴드 트레이딩 대회 시즌 4, 진행 중\n",
+        "channel": "PaguInfo 파구정보 (DeFi Info)",
+        "link": "https://t.me/pgyinfo/15589",
+        "ts": "2026-12-24T09:42:00+00:00",
+        "cluster_size": 32
       },
       {
-        "text": "코빗(Digital X) 에서 금토큰(RWA) 섹션 새롭게 열렸습니다.",
-        "channel": "취미생활방",
-        "link": "https://t.me/enjoymyhobby/99255",
-        "ts": "2026-12-24T01:10:49+00:00",
-        "cluster_size": 16
+        "text": "🥇디지털엑스 (구 코빗) 총 7,000만원 상당 금토큰 이벤트!",
+        "channel": "에어드랍코리아 (Airdropkorea)",
+        "link": "https://t.me/airdrop_kor/21896",
+        "ts": "2026-12-24T09:08:08+00:00",
+        "cluster_size": 13
       },
       {
-        "text": "빗썸(Bithumb) 공지\n낫코인(NOT) 원화 마켓 추가 \n2026-12-24 10:37:23",
-        "channel": "취미생활방",
-        "link": "https://t.me/enjoymyhobby/99257",
-        "ts": "2026-12-24T01:40:58+00:00",
-        "cluster_size": 6
-      },
-      {
-        "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다.",
-        "channel": "불개미 CRYPTO",
-        "link": "https://t.me/fireant_crypto/46583",
-        "ts": "2026-12-24T01:17:18+00:00",
-        "cluster_size": 6
-      },
-      {
-        "text": "토큰내는 애들은 수익나오는게 없어서 낸 토큰을 감당을 못하고, 돈버는 애들은 \"우리가 토큰을 왜 냄?\"하는게 점점 심화되는듯.",
-        "channel": "불개미 CRYPTO",
-        "link": "https://t.me/fireant_crypto/46574",
-        "ts": "2026-12-23T16:21:46+00:00",
-        "cluster_size": 6
-      },
-      {
-        "text": "확실히 우리나라 사람들이 안쉰다.",
-        "channel": "불개미 CRYPTO",
-        "link": "https://t.me/fireant_crypto/46569",
-        "ts": "2026-12-23T15:39:33+00:00",
-        "cluster_size": 6
-      },
-      {
-        "text": "그리고 예치금 이용료도 좀 올려야 사람들이 돈을 파킹자금 더 넣을듯.",
+        "text": "업비트 이제 이거 추첨으로 바뀌고, 그냥 거래비만 낸 청년 되어버렷구나.....",
         "channel": "라오니",
-        "link": "https://t.me/Raoni1/23418",
-        "ts": "2026-12-24T01:05:51+00:00",
-        "cluster_size": 4
+        "link": "https://t.me/Raoni1/23427",
+        "ts": "2026-12-24T08:56:09+00:00",
+        "cluster_size": 8
       },
       {
-        "text": "8월의 시트리니 글에 다음과 같은 글이 있었고 어제 이런 언급이 됨.",
+        "text": "구글에서 2026년 가장 실용적인 프롬포트 70가지를 공개했습니다.",
+        "channel": "취미생활방",
+        "link": "https://t.me/enjoymyhobby/99274",
+        "ts": "2026-12-24T08:45:45+00:00",
+        "cluster_size": 8
+      },
+      {
+        "text": "🤍 톰 리, 비트마인 주가 폭락에도 1.88억 달러 규모 보상 패키지 논란 해명\n",
+        "channel": "취미생활방",
+        "link": "https://t.me/enjoymyhobby/99273",
+        "ts": "2026-12-24T08:42:09+00:00",
+        "cluster_size": 7
+      },
+      {
+        "text": "최근엔 온체인 추론 마켓들이 폼이 좋네요\n",
+        "channel": "마인부우의 크립토볼",
+        "link": "https://t.me/minebuu_cryptoball/5282",
+        "ts": "2026-12-24T07:08:05+00:00",
+        "cluster_size": 7
+      },
+      {
+        "text": "Web3 Map이 어제 기준으로 Base x402 볼륨 일간 1위, 월간 3위까지 올라갔네요.",
         "channel": "종명이의 딸깍",
-        "link": "https://t.me/jh_6598/11238",
-        "ts": "2026-12-23T17:32:20+00:00",
-        "cluster_size": 4
+        "link": "https://t.me/jh_6598/11249",
+        "ts": "2026-12-24T07:35:21+00:00",
+        "cluster_size": 6
+      },
+      {
+        "text": "✏️ 두리쥐만 4개가 나왓는데 이게 확률상 가능한건가요...",
+        "channel": "폐지줍는 츄카피",
+        "link": "https://t.me/chukapikachu/12758",
+        "ts": "2026-12-24T08:47:34+00:00",
+        "cluster_size": 5
       }
     ],
     "latest": [
       {
-        "text": "빗썸(Bithumb) 공지\n낫코인(NOT) 원화 마켓 추가 \n2026-12-24 10:37:23",
-        "link": "https://t.me/enjoymyhobby/99257",
-        "ts": "2026-12-24T01:40:58+00:00",
-        "channel": "취미생활방"
+        "text": "로또 1등 당첨부터............",
+        "link": "https://t.me/MBMweb3/44711",
+        "ts": "2026-12-24T10:48:11+00:00",
+        "channel": "MBM Crypto Insider"
       },
       {
-        "text": "👍 카카오페이, 연간 5조원 규모 동대문 시장 스테이블코인 결제·정산 추진\n\n✅ 카카오페이가 동대문종합시장 운영사인 동승과 결제 디지털 전환 및 스테이블코인 활용을 위한 업무협약(MOU)을 체결했습니다.\n\n📂 주요내용\n🟢기존 현금·계좌이체 중심의 도매 거래를 앱 기반 결제로 전환\n🟢중국 알리페이, 일본 페이페이 등 해외 간편결제 지원\n🟢2027년 2월 통합결제망 적용 예정\n🟢스테이블코인 기반 결제·정산 시스템 검토\n🟢거래 비용 절감 및 정산 주기 단축\n🟢외국인 관광객 대상 스테이블코인 활용 사례 발굴\n\n기사보러가기\n\n#KAKAO",
-        "link": "https://t.me/enjoymyhobby/99256",
-        "ts": "2026-12-24T01:33:27+00:00",
-        "channel": "취미생활방"
+        "text": "현시점 제일 손해중인 사람이라고 함\n\n출처",
+        "link": "https://t.me/MBMweb3/44710",
+        "ts": "2026-12-24T09:55:31+00:00",
+        "channel": "MBM Crypto Insider"
       },
       {
-        "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  * 신규가입 1계정은 불퍼럴 좀요  2. 10만원 입금해서 Xaut 코인사기  * 금코인이라 걍 금사는거임…",
-        "link": "https://t.me/fireant_crypto/46583",
-        "ts": "2026-12-24T01:17:18+00:00",
-        "channel": "불개미 CRYPTO"
+        "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "link": "https://t.me/MBMweb3/44709",
+        "ts": "2026-12-24T09:51:32+00:00",
+        "channel": "MBM Crypto Insider"
       },
       {
-        "text": "코빗(Digital X) 에서 금토큰(RWA) 섹션 새롭게 열렸습니다. 쌀먹만 잘하면 5만원 가까이 보상을 받을수 있으니 한번 시도해보사죠  🪙 이벤트 주요내용 🟢코빗(Digital X) 신규 가입 + 계좌연결 ( 앱에서만 가능 )(방장레퍼럴) 🟢친구초대를 통해 가입하면 추가 5000원 보너스 🟢주차별 퀴즈이벤트 진행 🟢10만원 입금해서 Xaut(금코인) 구매 🟢가입한 본인 레퍼럴로 지인들 가입시켜서 추가적인 리워드 획득 🟢이벤트리 가서 결과 제출  ✍…",
-        "link": "https://t.me/enjoymyhobby/99255",
-        "ts": "2026-12-24T01:10:49+00:00",
-        "channel": "취미생활방"
+        "text": "🏟 TopNod 하이퍼리퀴드 트레이딩 대회 시즌 4, 진행 중\n\nTopNod 지갑 앱에서 하이퍼리퀴드 무기한 선물을 바로 거래하고,\n거래량 순위로 최대 30,000 USDC를 나눠 갖는 대회입니다.\n\n━━━━━━━━━━\n🏆 대회 요약\n📅 12/18(금) 17:00 ~ 1/3(일) 17:00 (KST)\n💰 기본 상금 20,000 USDC\n📈 전체 거래량 $60M 달성 시 30,000 USDC로 확대\n👥 거래량 상위 60명 보상\n\n🥇 기본 상금 기준\n1등 4,000 / 2등 2,680 / 3등 1,680 USDC\n60등까지 최소 50 USDC\n\n━━━━━━━━━━\n✅ 참여 방법\n1️⃣ TopNod 앱 설치 (초대코드: TMO1_5TKV9BV46)\n2️⃣ 앱 안 하이퍼리퀴드 이벤트 페이지에서 참가 등록\n3️⃣ 앱에서 하이퍼리퀴드 무기한 선물 거래\n\n⚠️ 꼭 확인하세요\n· 등록한 뒤의 거래만 집계됩니다. 등록부터 하세요\n· 최소 거래량 $100, 포지션 종료 1회 이상이어야 상금 대상\n· TopNod 앱에서 연 거래만 인정\n\n🔗 대회 페이지: https://topnod.com/activity/trading-competition\n\n레버리지 거래는 원금 손실 위험이 큽니다. 무리한 볼륨 경쟁은 피하세요.\n\n🎟 초대코드: TMO1_5TKV9BV46\n🎟 초대링크\n\n#KOL",
+        "link": "https://t.me/pgyinfo/15589",
+        "ts": "2026-12-24T09:42:00+00:00",
+        "channel": "PaguInfo 파구정보 (DeFi Info)"
       },
       {
-        "text": "테더외 자산은 거래량이 굉장히 처참한 수준.\n\n앞으로 이벤트를 잘 진행하면 올라오면서, 잘되지 않을까 기대해봄.\n\n미래에셋이라는 증권사도 붙어있어서, 차후에 토큰화증권 이런거도 가능해지면 오히려 업비트보다 커질수도.",
-        "link": "https://t.me/Raoni1/23420",
-        "ts": "2026-12-24T01:08:55+00:00",
-        "channel": "라오니"
-      },
-      {
-        "text": "테더는 수수료 0때문인지 호가가 빵빵함.\n\n현재는 테더 원툴 거래소.",
-        "link": "https://t.me/Raoni1/23419",
-        "ts": "2026-12-24T01:07:25+00:00",
-        "channel": "라오니"
-      },
-      {
-        "text": "그리고 예치금 이용료도 좀 올려야 사람들이 돈을 파킹자금 더 넣을듯.\n\n빗썸 업비트는 2.1~2% 인데,\n야지털야스는 1.9%임",
-        "link": "https://t.me/Raoni1/23418",
-        "ts": "2026-12-24T01:05:51+00:00",
-        "channel": "라오니"
-      },
-      {
-        "text": "근데 테더 말고는 거의 거래불가한 수준의 유동성이긴함.\n\n어떻게든 활성화 할려면, 타 거래소 자산 끌고들어와서 여기서 삿팔할수 있는 이벤트를 자주 열어야 할듯.\n\n미래에셋이 돈이 많이 들겟군.....",
-        "link": "https://t.me/Raoni1/23417",
-        "ts": "2026-12-24T01:02:04+00:00",
-        "channel": "라오니"
-      },
-      {
-        "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #DIGITALX #KORBIT #AD",
-        "link": "https://t.me/enjoymyhobby/99254",
-        "ts": "2026-12-24T01:01:07+00:00",
-        "channel": "취미생활방"
-      },
-      {
-        "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작\n\n✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.\n\n📂 이벤트 주요내용\n🟢신규가입 및 계좌연동\n🟢주차별 퀴즈이벤트\n🟢주차별 순입금 이벤트\n🟢주차별 거래 랭킹 이벤트\n🟢주차별 골드 럭키드로우 이벤트\n신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.\n\n공지사항\n\n#DIGITALX #KORBIT #AD",
-        "link": "https://t.me/enjoymyhobby/99253",
-        "ts": "2026-12-24T00:59:57+00:00",
-        "channel": "취미생활방"
-      },
-      {
-        "text": "냠냠",
-        "link": "https://t.me/fireant_crypto/46582",
-        "ts": "2026-12-24T00:59:42+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "미래에셋의 디지털엑스 뭔가 돈뿌리면서, 가입자랑 사용자를 끌어볼려고 하는거 같음.\n\n대기업의 이점을 가지고, \n\n지금 무너져가는 업비트의 자리를 가져오는 시발점이 될수도 있지 않을까???\n\n디지털엑스는 지금 수수료 무료에 메이커 보너스도 있어서, 테더맨들에게는 매우 좋은 환경이기도 함.",
-        "link": "https://t.me/Raoni1/23416",
-        "ts": "2026-12-24T00:52:55+00:00",
-        "channel": "라오니"
-      },
-      {
-        "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  * 신규가입 1계정은 불퍼럴 좀요  2. 10만원 입금해서 Xaut 코인사기  * 금코인이라 걍 금사는거임…",
-        "link": "https://t.me/fireant_crypto/46581",
-        "ts": "2026-12-24T00:45:23+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "불개미 CRYPTO pinned a photo",
-        "link": "https://t.me/fireant_crypto/46580",
-        "ts": "2026-12-24T00:40:29+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get\n\n코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?\n\n✔️ 미션\n1. 신규가입하고 계좌연결까지 완료 \n* 신규가입 1계정은 불퍼럴 좀요 \n2. 10만원 입금해서 Xaut 코인사기\n * 금코인이라 걍 금사는거임\n3. 가입한 본인 레퍼럴로 가족들 및 친구 지인들 가입시키기\n4. 이벤트리 가서 결과 제출 \n= 들어가는 비용은 0원(코빗 수수료 무료). 가족 4인 다계정시 최소 12만원.\n\n🔥 보상 : 가족다계정 본인포함 4인 완료시 최소 12만원 + @  일듯?\n\n가입 가이드 ㅣ 계좌 개설 가이드 ㅣ 이벤트리 참여 인증하기\n\n* 가이드도 만들어뒀으니 걍 가이드 보면서 버튼만 따라가면서 누르면 다 완료! 어려운거 있으면 @fireantchat 여기서 물어보기!",
-        "link": "https://t.me/fireant_crypto/46579",
-        "ts": "2026-12-24T00:40:26+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "🌐 해외 암호화폐 뉴스(26.12.24)\n\n1. 미 하원, 금융·크립토 업계에 양자내성 전환 촉구 링크\n- 하원 금융서비스·정보위원회 양당 지도부가 업계 단체 48곳에 양자컴퓨터 공격에 대비한 암호체계 전환을 촉구함\n- 바이낸스는 2027년 1월 말 인프라 업그레이드, 3월 말 콜드월렛의 단일사용 주소 전환을 목표로 제시함\n- 로빈후드는 2027년 1분기 말까지 고객 자금을 공개키가 노출되지 않은 주소로 옮길 계획. 의회가 정한 의무기한이 아닌 기업별 대응 일정임\n\n2.  미 재무부·OCC, GENIUS Act 스테이블코인 하위 규칙 확정·조정 링크\n- 재무부는 일부 기존 주 인가 발행자에 2027년 1월 18일부터 최대 12개월 전환 유예를 허용함. 2026년 12월 1일 전에 주 인가를 받고 실제 발행한 업체 등이 대상\n- 발행 잔액 100억 달러 이하 업체는 연방 심사를 통과한 주 규제 아래 운영 가능. 유예 중에는 통상 영업 범위를 지키고 2025년 12월~2026년 11월 신규 발행량의 2배를 넘지 않아야 함\n- OCC는 준비금과 별도로 12개월치 운영비를 쌓는 규정의 조정 요청을 신청 건별로 검토하기로 함. 업계 전체에 일괄 완화된 것은 아님\n\n3. BTC·ETH ETF 동반 순유출…크리스마스 옵션 만기도 대기 링크\n- 22일 미국 현물 비트코인 ETF에서 7,730만 달러, 이더리움 ETF에서 3,250만 달러가 순유출됨\n- BTC ETF는 이틀 합계 2억 9,390만 달러 순유출. ETH ETF도 3거래일 연속 이어졌던 유입이 끊겼음\n- QCP는 25일 데리비트의 BTC 옵션 만기를 약 100억 달러로 추정함. 연말 거래량 감소와 겹치면 단기 변동성이 커질 수 있다는 분석\n\n✍️ 벌써 크리스마스이브네요! 🎄 오늘도 함께 힘내봐요! 공유와 좋아요도 감사합니다 :)",
-        "link": "https://t.me/marshallog/23773",
-        "ts": "2026-12-24T00:21:34+00:00",
-        "channel": "마샬 공유방 2.0"
-      },
-      {
-        "text": "😀 트럼프, 러시아·우크라이나 크리스마스 휴전 발표\n\n✅ 트럼프 대통령이 자신의 요청에 따라 러시아와 우크라이나 양측이 크리스마스 휴전에 합의했으며, 오는 12월 26일까지 휴전이 유지된다고 밝혔습니다.\n\n📂주요 내용\n🟢러시아·우크라이나 크리스마스 휴전 발효, 12월 26일까지 유지\n🟢트럼프에 따르면 약 5년간 이어진 전쟁 이후 첫 크리스마스 휴전이자 최장 기간의 명절 휴전\n🟢지난주 개전 이후 최대 규모의 전쟁 포로 교환 진행\n🟢새해 및 정교회 크리스마스 기간에도 추가 휴전 추진\n🟢연이은 휴전을 통해 궁극적으로 러시아·우크라이나 전쟁 종식 목표\n\n또 생색내기에 바쁜 트럼프군여\n\n#국제",
-        "link": "https://t.me/enjoymyhobby/99252",
-        "ts": "2026-12-23T23:50:05+00:00",
-        "channel": "취미생활방"
-      },
-      {
-        "text": "🔔 샘 알트만, AI 지능 발전 속도 제한 및 미국 연방 규제기관 설립 제안\n\n✅ OpenAI의 샘 알트만이 AI가 이미 일부 중요한 영역에서 인간의 지능을 넘어섰으며, 초지능(Superintelligence)의 등장을 앞두고 미국 연방정부가 개입해야 할 시점이라고 밝혔습니다.\n\n📂샘 알트만이 제안한 5가지 핵심 원칙\n🟢인류에게 재앙적 피해를 일으킬 가능성이 있는 최상위 AI 모델 및 개발 기업만 규제\n🟢고성능 AI 모델의 능력에 상한선을 설정하고, 이를 넘어서는 모델은 안전성 검증 의무화\n🟢인간이 미래에 대한 통제권을 유지할 수 있도록 AI가 인간보다 얼마나 더 똑똑해질 수 있는지 제한\n🟢미국 개별 주정부가 아닌 연방정부 차원의 통합 규제 체계 구축\n🟢초지능 시대에 대비한 국제 AI 안전 및 보안 표준 수립 주도\n\n트위터",
-        "link": "https://t.me/enjoymyhobby/99251",
-        "ts": "2026-12-23T23:46:26+00:00",
-        "channel": "취미생활방"
-      },
-      {
-        "text": "비둘기는 20k 간다더니 이제 34k 간다고 하는중.",
-        "link": "https://t.me/fireant_crypto/46577",
-        "ts": "2026-12-23T18:38:40+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "8월의 시트리니 글에 다음과 같은 글이 있었고 어제 이런 언급이 됨.\n\n다음 AI 병목 현상은 중국 실험원숭이입니다.\n\nAI 바이오테크 붐 속에서 연구용 원숭이 가격이 지난 6년간 1,000% 넘게 치솟은 것으로 알려졌다.\n\n요런 언급들이 많이 있으면서 이슈되는 느낌\n\nhttps://x.com/citrini/status/2135547640188117449",
-        "link": "https://t.me/jh_6598/11238",
-        "ts": "2026-12-23T17:32:20+00:00",
-        "channel": "종명이의 딸깍"
-      },
-      {
-        "text": "qfex에 원숭이 주식 올라왓네",
-        "link": "https://t.me/jh_6598/11237",
-        "ts": "2026-12-23T17:28:08+00:00",
-        "channel": "종명이의 딸깍"
-      },
-      {
-        "text": "qfex에 원숭이 주식 올라왓네",
-        "link": "https://t.me/jh_6598/11236",
-        "ts": "2026-12-23T17:22:20+00:00",
-        "channel": "종명이의 딸깍"
-      },
-      {
-        "text": "디라이브 온체인 볼트 갯수도 늘고 TVL도 꽤 늘었는데 수익률은 별로인듯..  1000불 넣은거 800불됨; 님들은 하지마세요;   https://app.derive.xyz/vaults",
-        "link": "https://t.me/jh_6598/11235",
-        "ts": "2026-12-23T16:55:42+00:00",
-        "channel": "종명이의 딸깍"
-      },
-      {
-        "text": "뭐여 내일 크리스마스네 염병 뭐했다고 2027년이냐",
-        "link": "https://t.me/fireant_crypto/46576",
-        "ts": "2026-12-23T16:45:32+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "📌 ATH를 찍은 앤트로픽에 Eigen의 Yukon 챌린지 결과물 인용\n\neigen의 Yukon 쪽 소식을 보니, 회로 복잡도와 암호학을 다룬 새 논문 4편이 CircuitBreaker 챌린지 제출물을 인용했습니다. \n\n📄 인용한 논문 4편\n· Unconditional Key Agreement at a Concrete Size\n· P Does Not Have Circuits of Linear Size\n· Sumset Extractors Need 5.23n Gates\n· The Tree Is the Worst Case: Bisecting Cubic Graphs\n\n너무 학술적인 내용이긴 하지만, 실제 학계, 산업계에서 사용되고있는 제품으로써 Yukon이 기능하고 있음을 확인. 최근 느끼믄건 학계와 산업계의 벽이 허물어지고 있는 것 같음.\n\n eigen, Yukon  트윗",
-        "link": "https://t.me/fireant_crypto/46575",
-        "ts": "2026-12-23T16:31:02+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "토큰내는 애들은 수익나오는게 없어서 낸 토큰을 감당을 못하고, 돈버는 애들은 \"우리가 토큰을 왜 냄?\"하는게 점점 심화되는듯.",
-        "link": "https://t.me/fireant_crypto/46574",
-        "ts": "2026-12-23T16:21:46+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "📌 0G는 오늘 한국거래소에서 유의종목연장.\n\n개인적으로 아직도 0G를 스테이킹해서 a0G로 AI를 쓰고있는 사람 입장에서는 0G가 드디어 시장과 맞는 프로덕트를 잡았다고 생각합니다. \n\n물론 이 서비스가 국내거래소 여부와는 지속되겠지만 국내 유저들의 접근성을 위해 좋은 판단이 내려졌으면 좋겠네요. \n\n유의지정이 연장되었다는건 서로 뭔가 소명하고 질문하고 그런 과정들이 전개되고 있는 듯? \n\n업비트 연장 공지 링크",
-        "link": "https://t.me/fireant_crypto/46573",
-        "ts": "2026-12-23T16:01:11+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-        "link": "https://t.me/fireant_crypto/46572",
-        "ts": "2026-12-23T15:45:09+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "조희대씨도 카리나 고르실거같은데",
-        "link": "https://t.me/fireant_crypto/46571",
-        "ts": "2026-12-23T15:45:07+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "좀 더 샀습니다\n\nAI 지수 매매한다고 생각중",
-        "link": "https://t.me/jh_6598/11234",
-        "ts": "2026-12-23T15:45:02+00:00",
-        "channel": "종명이의 딸깍"
-      },
-      {
-        "text": "확실히 우리나라 사람들이 안쉰다. 우리나라사람들이랑 외국인들의 쉰다의 기준이 다름.   코인재단은 다 해외에있다. 특히 내가 가깝게 지내고 일하는 코인 회사들, AI 회사들은 거의다 미국에 있는데 얘네의 \"쉰다\"와 우리나라의 \"쉰다\" 는 진짜 아예 다른 개념임.   1. 한국사람들한테 쉰다.  여행가고 쉬고 쉰다. 하지만 회사의 급한일이 있으면 양해를 구하고 연락할 수 있고, 욕하면서도 어쨌든 내 업무기때문에 대리업무자에게 원격으로 업무에 도움을 준다.…",
-        "link": "https://t.me/fireant_crypto/46569",
-        "ts": "2026-12-23T15:39:33+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "확실히 우리나라 사람들이 안쉰다. 우리나라사람들이랑 외국인들의 쉰다의 기준이 다름. \n\n코인재단은 다 해외에있다. 특히 내가 가깝게 지내고 일하는 코인 회사들, AI 회사들은 거의다 미국에 있는데 얘네의 \"쉰다\"와 우리나라의 \"쉰다\" 는 진짜 아예 다른 개념임. \n\n1. 한국사람들한테 쉰다. \n여행가고 쉬고 쉰다. 하지만 회사의 급한일이 있으면 양해를 구하고 연락할 수 있고, 욕하면서도 어쨌든 내 업무기때문에 대리업무자에게 원격으로 업무에 도움을 준다. 쉰다에는 비상시 일한다의 개념이 포함되어있으며, 회사에 남아있는 사람은 비상시 연락해도 된다는 마인드가 깔려있음. \n\n그리고 내가 쉬면 내 일을 대신해줄사람이 있어야 쉴 수 있고, 내 일을 대신해줄 사람이 없으면 쉬어도 제대로 쉬지 못하며 휴가가서도 업무 팔로업을 간간히 하는게 일잘러, 긍정적 덕목이며 문화가 바뀌어가고 있다고 하지만 여전히 대다수의 사람들은 회사에 피해끼치지 않고 자신을 희생하는것에 거리낌이 없음. \n\n2. 외국인들한테 쉰다.\n\"진짜로 쉰다\" 진짜 말그대로 연락도 안하고 해서도 안되고 사장 뒤진것도 연휴끝나고 말할놈들임. 심한 사례는 CFO가 한달짜리 신혼여행가서 회사 급여가 밀리는것도 본적이 있음. 애초에 \"쉰다\" 영역에 들어간 사람을 건드는 것 자체를 생각을 못함. \n\n내 일을 대신해줄 사람이 없어도 쉬고, 내 업무가 마비되어 회사가 잘 안돌아가도 \"그건 회사의 문제지 내문제는 아냐\" 하고 휴가감. \n\n근면성실을 기본 덕목으로 하는 대한민국에서는 특히, 군대를 통해 노예근성이 탑재된 대한민국 남자로써 이런 외국친구들과 일하는게 가끔 정말 힘이듬... 반대로 외국친구들은 나한테 \"넌 어떻게 매일 매시간 그렇게 일해?\" 라고 하는데 \n\n니네가 일 존나 안하는거야....ㅅㅂ ㅠ\n\n트위터에 원문",
-        "link": "https://t.me/fireant_crypto/46568",
-        "ts": "2026-12-23T15:37:17+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "나만의 월렛트래커 만들기.\n\n1) 첫 메시지 (설계 요청)\n텔레그램 알림 주는 개인용 멀티체인 지갑 트래커 만들 거야. Cielo급으로, 추적 지갑이 관여한 건 전부 잡아야 돼.\n코드 쓰지 말고 설계안부터 줘.\n\n## 최우선 원칙\n1. 커버리지: 추적 지갑이 관여한 tx는 하나도 놓치면 안 됨. 분류 못 하면 UNKNOWN으로라도 보낸다.\n2. tx 하나에 액션 여러 개 가능 (permit2 approve + swap 등) → 액션 리스트로 뽑고 대표 액션으로 헤드라인.\n\n## 스택 (고정)\n- TypeScript, Node 22, viem, grammY, better-sqlite3\n- 유료 API 없이 시작. 가격/시총은 DexScreener 공개 API\n\n## RPC\n- https://chainlist.org/rpcs.json 에서 체인별 RPC 받아서 24h 캐시\n- 헬스체크: 응답속도, 최신블록 lag, 실패율\n- capability 체크해서 저장: trace/debug 지원 여부, getLogs 최대 블록범위, topic0=null 쿼리 허용 여부\n- 상위 N개를 viem fallback transport(rank: true)로 묶기\n- 범위 자동 축소 + 재시도 + 다음 RPC 전환\n- config로 체인별 유료 RPC 오버라이드 가능\n\n## 수집 (아래 소스 전부 합쳐서 tx 해시로 dedupe)\nA. 지갑이 보낸 tx: 블록 full tx 스캔, tx.from ∈ 지갑\n   → 실패 tx(status 0), 컨트랙트 배포(to=null), 이벤트 없는 컨트랙트 호출까지 포함\nB. 지갑으로 직접 온 tx: tx.to ∈ 지갑 (네이티브 수신)\nC. 로그 catch-all: getLogs topics를\n   [null,[지갑들]], [null,null,[지갑들]], [null,null,null,[지갑들]] 3번 조회\n   → 지갑이 indexed 파라미터로 들어간 모든 이벤트를 잡음\n   (ERC20/721 Transfer, ERC1155 TransferSingle/Batch, Approval, ApprovalForAll,\n    Permit2, WETH Deposit/Withdrawal, ERC-4337 UserOperationEvent 등.\n    남이 내 permit으로 실행한 approve, 에어드랍, NFT 수신도 여기서 걸림)\nD. internal 네이티브 이동: trace 지원 RPC면 trace로 잡고,\n   아니면 Multicall3.getEthBalance로 전 지갑 잔고를 한 번에 조회해서\n   A~C로 설명 안 되는 변화는 NATIVE_IN/OUT(internal)로 알림\n- 스마트월렛 고려: ERC-4337(UserOperationEvent의 sender), Safe(Safe 주소 직접 등록), EIP-7702 위임 EOA\n- 체인별 독립 폴링 루프, confirmations 체인별 설정, 재시작해도 이어서 처리\n\n## 디코딩\n- 함수: selector → Sourcify verified ABI → 공개 시그니처 DB(4byte 등) 순으로 함수명/인자 디코딩, 캐시\n- 이벤트: topic0 → 같은 방식으로 이벤트명 디코딩\n- 컨트랙트 라벨: 체인별 labels.json (Uniswap, 1inch, 0x, CoW, Odos, Across, Stargate, Aave, Seaport 등 주요 라우터/브릿지/렌딩/마켓). /label 명령으로 추가 가능\n\n## 분류 (액션 타입)\n- SWAP: BUY / SELL / token↔️token. 지갑 기준 순변화로 판정 (멀티홉, 애그리게이터 무관)\n- APPROVE / REVOKE(amount 0) / APPROVE_ALL(setApprovalForAll) / PERMIT / PERMIT2\n  → 무제한 approve 또는 처음 보는 spender면 ⚠️ 경고\n- TRANSFER_IN / TRANSFER_OUT: native, ERC20, NFT(721/1155)\n- WRAP / UNWRAP\n- LP_ADD / LP_REMOVE / LP_COLLECT (V2 Mint/Burn, V3 NPM, V4)\n- NFT_MINT / NFT_BUY / NFT_SELL\n- BRIDGE_OUT / BRIDGE_IN\n- DEFI: deposit/withdraw/borrow/repay/stake/unstake/claim (함수명 + 이벤트 기반)\n- DEPLOY\n- FAILED: 실패 tx, 날린 가스비 표시\n- CONTRACT_CALL: 토큰 이동 없는 호출 → 컨트랙트 라벨 + 함수명\n- UNKNOWN: 디코딩 실패해도 raw(컨트랙트, selector, 이벤트)로 알림\n- SPAM: 지갑이 시작 안 한 0-value 전송(주소 포이즈닝), 가격 없는 잡코인 에어드랍 → 태그 달고 기본 뮤트\n\n## 텔레그램\n- 명령: /add <주소> <라벨> [체인...], /remove, /list, /label <주소> <이름>,\n  /min <usd>, /mute <체인|액션타입>, /unmute, /spam on|off\n- 액션 타입별 on/off, 지갑별로도 설정 가능\n- 화이트리스트 chat id만 응답\n- 메시지: 지갑 라벨, 체인, 대표 액션 + 부가 액션, 토큰/수량, USD, 시총,\n  상대 컨트랙트(라벨/함수명), 가스비, 익스플로러 + DexScreener 링크\n- rate limit 대비 전송 큐\n\n## 이번 턴 산출물\n1. 디렉토리 구조  2. DB 스키마  3. 모듈별 책임/인터페이스\n4. 페이즈별 구현 순서 (각 페이즈 검증 방법 포함)  5. 예상 엣지케이스 + 커버리지 구멍 분석\n애매한 거 있으면 설계 전에 먼저 물어봐.\n\n2) 페이즈별 후속 프롬프트\n\n페이즈 1: RPC\n\n페이즈 1만 구현. chainlist 로더 + 헬스체크 + capability 체크 + fallback 클라이언트.\n`npm run rpc:check -- 1 8453 42161` 하면 체인별 RPC 순위표(지연, lag, 성공률, trace 지원, getLogs 범위, null topic 허용) 출력.\n실제로 돌려서 결과 보여주고 멈춰.\n\n페이즈 2: 디코더\n\n함수/이벤트 디코더 + 컨트랙트 라벨 구현.\n아래 tx들의 함수명, 이벤트명, 상대 컨트랙트 라벨이 제대로 나오는지 출력해서 보여줘.\n<tx 해시 5~10개>\n\n페이즈 3: 분류기 (제일 중요)\n\n분류기 구현. 아래 tx들을 fixture로 저장하고 테스트부터 써.\nreceipt/trace는 한 번 받아서 json으로 저장하고 테스트는 오프라인으로.\n- <체인> <tx> <지갑> → SWAP/BUY (ETH → 토큰)\n- <체인> <tx> <지갑> → SWAP/SELL (토큰 → ETH, internal로 ETH 수령)\n- <체인> <tx> <지갑> → PERMIT2 + SWAP (Universal Router)\n- <체인> <tx> <지갑> → APPROVE (무제한, 경고 떠야 함)\n- <체인> <tx> <지갑> → REVOKE\n- <체인> <tx> <지갑> → APPROVE_ALL (NFT)\n- <체인> <tx> <지갑> → LP_ADD\n- <체인> <tx> <지갑> → NFT_MINT\n- <체인> <tx> <지갑> → BRIDGE_OUT\n- <체인> <tx> <지갑> → FAILED\n- <체인> <tx> <지갑> → CONTRACT_CALL (토큰 이동 없음)\n- <체인> <tx> <지갑> → SPAM (주소 포이즈닝)\n전부 통과할 때까지 고쳐.\n\n페이즈 4: 수집기 + 커버리지 검증\n\n수집 루프 붙여. 활동 많은 지갑 하나 등록해서 1시간 돌리고,\n익스플로러의 normal/internal/token/NFT 탭 전체 내역이랑 대조해서\n누락/중복/오분류를 표로 보여줘. 누락 0 될 때까지 원인 찾아서 고쳐.\n\n페이즈 5: 봇 + 배포\n\n텔레그램 봇 붙이고 Dockerfile + docker-compose로 VPS 배포 가능하게.\n.env.example 만들고 비밀값은 코드에 절대 넣지 마.",
-        "link": "https://t.me/cybertruck666/15196",
-        "ts": "2026-12-23T15:36:43+00:00",
-        "channel": "싸이버트럭"
-      },
-      {
-        "text": "앤트로픽 다시 150불 터치",
-        "link": "https://t.me/marshallog/23772",
-        "ts": "2026-12-23T15:11:08+00:00",
-        "channel": "마샬 공유방 2.0"
-      },
-      {
-        "text": "AggrNews: POPULAR WALLET TRACKING APP CIELO TO SHUT DOWN BY EOY: X  AggrNews: 인기 지갑 추적 앱 CIELO, 연말까지 서비스 종료: X  🌐 eqn.news/main/25214 🕒 2026-12-23 23:05:40 (UTC+8)",
-        "link": "https://t.me/cybertruck666/15195",
-        "ts": "2026-12-23T15:07:38+00:00",
-        "channel": "싸이버트럭"
-      },
-      {
-        "text": "AggrNews: POPULAR WALLET TRACKING APP CIELO TO SHUT DOWN BY EOY: X\n\nAggrNews: 인기 지갑 추적 앱 CIELO, 연말까지 서비스 종료: X\n\n🌐 eqn.news/main/25214\n🕒 2026-12-23 23:05:40 (UTC+8)",
-        "link": "https://t.me/cybertruck666/15194",
-        "ts": "2026-12-23T15:07:30+00:00",
-        "channel": "싸이버트럭"
-      },
-      {
-        "text": "🎄 Bridge34 연말 사회공헌 행사 기부 내용 안내  총 기부금 : 7,468,343원  ✏️ 상세내용  - 참가자 현장 직접기부 : 2,009,343원  * 여명님 101만원  - 참가자 기부 : 3,140,000원  * @Bridge34__대표님 300만원  - 주최측 추가 기부 (1인 2만원) : 1,360,000원  - 물품 경매 낙찰액 : 959,000원 - 행사 이후 추가기부 : 1,000,000원  * Eth_apple 님 100만원 🟢…",
-        "link": "https://t.me/fireant_crypto/46567",
-        "ts": "2026-12-23T14:50:44+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "☑️Hack VC의 2027년 전망 36가지 source\n2027년, 최고의 AI는 비매품이 된다\n\n① 돈으로 살 수 없는 지능의 등장\n- 대중이 사용하는 AI는 갈수록 저렴하고 똑똑해지지만, 최첨단 연구소들은 가장 뛰어난 모델을 내부에서만 사용하게 됨\n- 차세대 AI 학습 비용을 절반으로 줄여주는 모델을 개발했다면, 그걸 굳이 경쟁사에 팔 이유가 있을까?\n- AI가 AI를 가속하는 재귀적 자기개선은 현실화되지만, 그 속도에 대해서는 과장이 난무할 것\n\n② 전기가 부족한 미국, 앞서가는 중국\n- 미국은 전력망 부족과 규제로 발목이 잡히는 동안 중국은 빠르게 치고 나갈 전망\n- 데이터센터가 직접 발전소를 짓거나 발전소 옆으로 이사하기 시작함. 분산형 발전과 ESS의 중요성 확대\n- 소형모듈원전(SMR)의 상용화는 규제로 인해 예상보다 지연될 것\n\n③ 매출은 성장하는데 기업가치는 하락하는 AI 기업들\n- 너도나도 자체 AI 인프라를 구축하기 시작함. 과거 모든 크립토 프로젝트가 자체 L1을 만들겠다던 시절과 유사\n- 문제는 빚내서 GPU를 사면 GPU가 놀고 있는 동안에도 매달 이자를 내야 한다는 것\n- 투자자들이 자신이 투자한 기업의 자본집약적 사업구조를 뒤늦게 깨닫기 시작함\n\n④ 로봇 회사는 노동력을 팔게 된다\n- 건설 등 특정 작업에 특화된 로봇부터 본격적으로 상용화\n- 로봇 한 대에 얼마를 받는 대신 트럭 한 대를 하역할 때마다 돈을 받는 사업모델이 확산됨\n- 가장 까다로운 1%의 예외 상황까지 자동화하는 기업이 가장 높은 마진을 가져갈 것\n- 미국은 AI 모델, 중국은 로봇의 근육에 해당하는 액추에이터에서 압도적 경쟁력을 보유\n\n⑤ 공포가 AI의 가장 강력한 영업 수단이 된다\n- 직원들의 생산성을 높여준다는 말보다 AI가 국가 전력망을 마비시킬 수 있다는 말이 훨씬 잘 먹힘\n- AI 기업들이 막대한 사이버보안 예산까지 흡수하기 시작함\n- 양자내성암호는 필수재가 되고, 비트코인에서는 영구 휴면 상태인 코인을 누가 동결할 권한이 있느냐를 두고 격렬한 논쟁이 벌어질 것\n\n⑥ 프라이버시의 가치가 급등한다\n- AI 기업들이 고객 데이터를 학습에 사용하지 않는다고 해도 두 가지 의문이 남음\n- 처리하는 동안 누가 볼 수 있으며, 얼마나 오래 보관하는가?\n- 독점적인 매매 전략을 가진 헤지펀드가 외부 AI에 어디까지 정보를 제공할 수 있을까?\n- 마찬가지로 기업이 모든 대금을 퍼블릭 블록체인에서 결제하면 경쟁사에 자사 공급망 지도를 공짜로 넘겨주는 셈임\n\n⑦ 스테이블코인은 달러를, 토큰화 주식은 미국을 수출한다\n- 아르헨티나 사람이 지갑에 달러를 보유할 수 있게 된 다음 단계는 그 지갑에서 S&P500을 매수하는 것\n- Hyperliquid, 바이낸스 등 크립토 플랫폼이 전통 금융사보다 먼저 토큰화 자산 거래시장을 선점할 전망\n- 거래대금은 무기한선물이, 장기보유 자산은 현물이 지배할 것. S&P500을 20년간 보유하면서 펀딩비를 관리하고 싶은 사람은 없으니까\n- 스테이블코인과 토큰화 MMF가 기존 은행의 저금리 예금계좌를 잠식하기 시작함\n\n✍️AI의 발전 속도에 대해서는 극단적으로 낙관하면서도 AI 기업 밸류에 대해서는 얼마든지 비관적일 수 있다는 것",
-        "link": "https://t.me/fireant_crypto/46566",
-        "ts": "2026-12-23T14:38:15+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "🔴 $46,500 @bitcoin_price",
-        "link": "https://t.me/fireant_crypto/46565",
-        "ts": "2026-12-23T14:31:28+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "☔ Jump TGE 내년 1분기로 연기\n\n✅ TGE 일정을 기존 4분기 목표일에서 2027년 1분기로 연기\n\n#JUMP",
-        "link": "https://t.me/enjoymyhobby/99250",
-        "ts": "2026-12-23T14:06:29+00:00",
-        "channel": "취미생활방"
-      },
-      {
-        "text": "✏️ 코인시장 실시간 급등, 급락 Top 10\n\n뭔가 뭔가... 불장의 느낌과 냄새가 나.... 특히 알트들....\n\nantinfo.io",
-        "link": "https://t.me/fireant_crypto/46564",
-        "ts": "2026-12-23T14:03:45+00:00",
-        "channel": "불개미 CRYPTO"
-      },
-      {
-        "text": "제주대는 총회개최되자, \n\n회장이 도망가면서 추격전 시작됨.",
-        "link": "https://t.me/Raoni1/23415",
-        "ts": "2026-12-23T13:59:44+00:00",
-        "channel": "라오니"
-      },
-      {
-        "text": "[속보] 미국 11월 PCE 전년 대비 3.8% 상승…예상치 상회\n\n출처",
-        "link": "https://t.me/enjoymyhobby/99249",
-        "ts": "2026-12-23T13:40:44+00:00",
-        "channel": "취미생활방"
-      },
-      {
-        "text": "Jumper $JUMP, TGE 연기\n\n2027년 1분기로 TGE 연기\n\nhttps://x.com/zord4n/status/2135722097166913773",
-        "link": "https://t.me/airdrop_kor/21893",
-        "ts": "2026-12-23T13:38:49+00:00",
+        "text": "☺️ARCUS 포인트 분배  볼륨이 많이 줄어서 그런가 이번주는 볼륨에 많이 준거 같아요. 대회 상금이랑 포인트까지 하면 잘 캔듯?  DYDX 이후로 볼륨 반토막 • 12/10 주간 거래량 $2.04B • 12/24 주간 거래량 $1.07B",
+        "link": "https://t.me/airdrop_kor/21899",
+        "ts": "2026-12-24T09:29:52+00:00",
         "channel": "에어드랍코리아 (Airdropkorea)"
       },
       {
-        "text": "[속보] 미국 11월 PCE 전년 대비 3.8% 상승…예상치 상회\n\n출처",
-        "link": "https://t.me/MBMweb3/44706",
-        "ts": "2026-12-23T13:38:00+00:00",
-        "channel": "MBM Crypto Insider"
+        "text": "🥇럭키드로우는 당첨되면 100만원이길래 참여완료\n\n순입금 + 매수·매도 합산 10만원 이상 거래\n\n바이낸스에서 그냥 PAXG 매수하고 디지털엑스 입금하고 팔면 응모완!\n\n생각보다 경쟁률 낮을 것 같은데 100만원 받고싶습니다 \n\n1. 가입링크 (레퍼럴)\n2. 이벤트 참여하기 클릭하고 참여\n\n마침 코빗에 있던 17만원도 찾았어요. 로그인이라도 해보시길 까먹은 돈찾기",
+        "link": "https://t.me/airdrop_kor/21898",
+        "ts": "2026-12-24T09:22:10+00:00",
+        "channel": "에어드랍코리아 (Airdropkorea)"
       },
       {
-        "text": "📌 fomo 에서 오늘 굿즈를 좀 받았는데요 조금 부끄럽지만 카메라모양의 하드웨어 Wallet 인가 싶었습니다. \n\nfomo 에서 오늘 굿즈를 하나 보내줬는데요 카메라입니다. \n\n그냥 카메라도 아니고 필름카메라 입니다. fomo와 함께했던 순간들을 기억하자는 의미에서 카메라 선물을 보내줬다는데 솔직히!!! 저같은 T는 감성이 잘 이해가 안가지만 \n\n중요한건. 이거 71만원짜리 개비싼 브랜드 카메라였어요. ㄷㄷㄷ 포모 갓\n\n@brianhong 님이랑 이 카메라로 커플샷 하나 찍어볼게요.\n\n당근마켓 어디이이이 잇나~",
-        "link": "https://t.me/fireant_crypto/46561",
-        "ts": "2026-12-23T13:36:55+00:00",
-        "channel": "불개미 CRYPTO"
+        "text": "지금 참여할수 잇는건\n\n퀴즈랑 럭키드로우 남았습니다.\n• XAUT 선착순 3만원 이벤트는 끝\n\n퀴즈 → 주차별 5,000명 추첨, 2,000원 상당 금토큰\n• 해당 주차 퀴즈 정답 제출하면 응모됨.(댓글에 달아둘게요)\n\n럭키드로우 → 주차별 5명 추첨, 100만원 상당 금토큰\n• 퀴즈 정답 제출하고 해당 금토큰 10만원 이상 순입금 + 매수·매도 합산 10만원 이상 거래하면 됩니다.\n\n• PAXG → 12/30까지\n• XAUT → 12/31 오전 11시부터 1/6까지\n※ 한국시간, 종료는 밤 11시 59분\n\nKYC·신한은행 계좌 연동·마케팅 전체 동의하고 공지의 ‘이벤트 참여하기’도 꼭 누르세요. \n\n가입링크로 가입먼저!",
+        "link": "https://t.me/airdrop_kor/21897",
+        "ts": "2026-12-24T09:08:19+00:00",
+        "channel": "에어드랍코리아 (Airdropkorea)"
       },
       {
-        "text": "[PerpDEX] Hibachi  지갑 로그인은 계정 방식으로 대체하고, 모든 계정에 KYB/KYC를 적용합니다. 은행 계좌·지갑·커스터디 업체를 통해 자금을 입금할 수 있게 됩니다. 새 저지연 API를 도입하고, FIX는 1분기에 추가할 예정입니다. 다음 로드맵에는 현물 외환 거래, 통화쌍 확대, 프라임 브로커 연동이 포함됩니다.  출처 · ☆ 8/10",
-        "link": "https://t.me/pgyinfo/15588",
-        "ts": "2026-12-23T13:28:44+00:00",
-        "channel": "PaguInfo 파구정보 (DeFi Info)"
+        "text": "🥇디지털엑스 (구 코빗) 총 7,000만원 상당 금토큰 이벤트!\n\n디지털엑스(구 코빗)에서 RWA 섹션 오픈 기념으로 골드 위크 챌린지 진행한다고하네요. 팍스골드(PAXG)랑 테더골드(XAUT)를 대상으로 2주 동안 이벤트 4개가 열립니다.\n\n주차별 일정\n• 1주차 PAXG → 12/24 오전 11시 ~ 12/30 밤 11시 59분\n• 2주차 XAUT → 12/31 오전 11시 ~ 1/6 밤 11시 59분\n※ 한국시간 기준\n\n참여하려면 KYC + 신한은행 계좌 연동 + 마케팅 수신 전체 동의하고, 공지에서 ‘이벤트 참여하기’까지 눌러야 합니다.\n\n공식 공지·이벤트 참여하기",
+        "link": "https://t.me/airdrop_kor/21896",
+        "ts": "2026-12-24T09:08:08+00:00",
+        "channel": "에어드랍코리아 (Airdropkorea)"
       },
       {
-        "text": "[PerpDEX] Hibachi\n\n지갑 로그인은 계정 방식으로 대체하고, 모든 계정에 KYB/KYC를 적용합니다. 은행 계좌·지갑·커스터디 업체를 통해 자금을 입금할 수 있게 됩니다.\n새 저지연 API를 도입하고, FIX는 1분기에 추가할 예정입니다.\n다음 로드맵에는 현물 외환 거래, 통화쌍 확대, 프라임 브로커 연동이 포함됩니다.\n\n출처 · ☆ 8/10",
-        "link": "https://t.me/pgyinfo/15587",
-        "ts": "2026-12-23T13:28:38+00:00",
-        "channel": "PaguInfo 파구정보 (DeFi Info)"
+        "text": "🎄10만 원 기부하면 13만 원 혜택? 크리스마스에 챙기기 좋은 지자체 제도 Source\n\n고향사랑기부제 = 거주지 밖 지자체에 기부하고 세액공제와 지역 답례품을 받는 제도\n\n꼭 내 고향일 필요는 없고, 주민등록상 주소지를 제외한 지역을 선택하면 됨\n\n📔 주요 내용\n· 10만 원까지 전액 세액공제 대상이며, 기부액의 30% 상당의 답례품 제공\n· 연말정산 환급자도 대상이지만, 실제 공제액은 개인의 결정세액에 따라 달라짐\n· 종교·자선단체 등 일반 기부금 공제와 별도로 적용\n· 2026년 귀속 공제를 받으려면 12월 31일까지 기부. 내역은 연말정산 간소화 서비스에 자동 반영\n\n✍️ 여러분은 어디에 기부하실 건가요? 답례품 괜찮은 지역 추천 좀.\n\n#고향사랑기부제 #연말정산",
+        "link": "https://t.me/marshallog/23777",
+        "ts": "2026-12-24T09:05:07+00:00",
+        "channel": "마샬 공유방 2.0"
       },
       {
-        "text": "서강대교 상황",
-        "link": "https://t.me/Raoni1/23414",
-        "ts": "2026-12-23T13:22:59+00:00",
+        "text": "업비트 이제 이거 추첨으로 바뀌고, 그냥 거래비만 낸 청년 되어버렷구나.....\n\n아 내돈....\n\n업비트가 이런식으로 돈을 벌어가는구나...",
+        "link": "https://t.me/Raoni1/23427",
+        "ts": "2026-12-24T08:56:09+00:00",
         "channel": "라오니"
       },
       {
-        "text": "$DAWN added to Coinbase roadmap・",
-        "link": "https://t.me/MBMweb3/44705",
-        "ts": "2026-12-23T13:21:25+00:00",
-        "channel": "MBM Crypto Insider"
+        "text": "다들 예상하셨겠지만 이니시아는 3연해킹을 당했습니다. 한 번만 당해도 상장 폐지인데, 3번이니 어찌보면 당연한 결과군요.  #INIT",
+        "link": "https://t.me/enjoymyhobby/99275",
+        "ts": "2026-12-24T08:53:57+00:00",
+        "channel": "취미생활방"
+      },
+      {
+        "text": "✏️ 두리쥐만 4개가 나왓는데 이게 확률상 가능한건가요...",
+        "link": "https://t.me/chukapikachu/12758",
+        "ts": "2026-12-24T08:47:34+00:00",
+        "channel": "폐지줍는 츄카피"
+      },
+      {
+        "text": "구글에서 2026년 가장 실용적인 프롬포트 70가지를 공개했습니다. AI 기업의 최선두에 있는 구글인만큼 관심있으신분들 확인해보시기 바랍니다.\n\n링크\n\n#AI",
+        "link": "https://t.me/enjoymyhobby/99274",
+        "ts": "2026-12-24T08:45:45+00:00",
+        "channel": "취미생활방"
+      },
+      {
+        "text": "✏️ 23일부터 롯데리아에서 포켓몬 열차 키링을 선착순으로 판매한다고해요  버거 세트로 구매시 9,900원, 단품 구매시 15,000원인데 이것도 귀여워보여서 고민되네요 🔥🔥🔥  😉 롯데잇츠 홈페이지",
+        "link": "https://t.me/chukapikachu/12756",
+        "ts": "2026-12-24T08:44:08+00:00",
+        "channel": "폐지줍는 츄카피"
+      },
+      {
+        "text": "🤍 톰 리, 비트마인 주가 폭락에도 1.88억 달러 규모 보상 패키지 논란 해명\n\n✅ 이더리움 재무전략 기업 비트마인(BitMine)의 회장 톰 리가 CNBC 인터뷰를 통해 최근 논란이 되고 있는 1억 8,800만 달러 규모의 보상 패키지에 대해 해명했습니다.\n\n📂 톰 리의 보상 패키지\n🟢현금 보상 : 3,300만 달러\n🟢주식 보상 : 1억 5,500만 달러\n🟢전체 보상의 75%는 성과 연동형\n5년에 걸쳐 지급되는 구조\n🟢초기 연간 매출 2억 달러 이상 달성\n🟢5년 차 연간 매출 5억 달러 달성\n🟢일부 보상을 받기 위해서는 주가 125달러 돌파 필요\n\n현재 비트마인의 주가가 13달러정도라는 점을 고려하면 약 10배정도 상승해야함\n\n또한 이사회가 설계한것이며 성과제이기 때문에 성과에 도달하지못하면 받지못함\n\n#ETH #톰리 #BMNR",
+        "link": "https://t.me/enjoymyhobby/99273",
+        "ts": "2026-12-24T08:42:09+00:00",
+        "channel": "취미생활방"
+      },
+      {
+        "text": "업비트 당첨카톡 안온거면 떨어진건가....???",
+        "link": "https://t.me/Raoni1/23426",
+        "ts": "2026-12-24T08:39:06+00:00",
+        "channel": "라오니"
+      },
+      {
+        "text": "일당 완",
+        "link": "https://t.me/Raoni1/23425",
+        "ts": "2026-12-24T08:38:51+00:00",
+        "channel": "라오니"
+      },
+      {
+        "text": "🟢 $48,000 @bitcoin_price",
+        "link": "https://t.me/Raoni1/23424",
+        "ts": "2026-12-24T08:35:01+00:00",
+        "channel": "라오니"
+      },
+      {
+        "text": "☺️ARCUS 포인트 분배\n\n볼륨이 많이 줄어서 그런가 이번주는 볼륨에 많이 준거 같아요. 대회 상금이랑 포인트까지 하면 잘 캔듯?\n\nDYDX 이후로 볼륨 반토막\n• 12/10 주간 거래량 $2.04B\n• 12/24 주간 거래량 $1.07B",
+        "link": "https://t.me/airdrop_kor/21895",
+        "ts": "2026-12-24T08:25:42+00:00",
+        "channel": "에어드랍코리아 (Airdropkorea)"
+      },
+      {
+        "text": "In the mean time, enjoy the holidays and start planning what goals you want to achieve (realistic + far off one) to keep it pushin '27 onward.\n\nCheers, and as always thank you to whoever continues to read my market thoughts in my journal here.",
+        "link": "https://t.me/PowsGemCalls/49783",
+        "ts": "2026-12-24T08:16:17+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "Anywho",
+        "link": "https://t.me/PowsGemCalls/49782",
+        "ts": "2026-12-24T08:15:58+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "The issue is not the launchpad maybe entirely, it is the participants themselves",
+        "link": "https://t.me/PowsGemCalls/49781",
+        "ts": "2026-12-24T08:12:29+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "That is what I've been finding in common with the \"runners\" ppl aim to play in the short term and then get mad for why the p/a moves as it is.",
+        "link": "https://t.me/PowsGemCalls/49780",
+        "ts": "2026-12-24T08:12:09+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "What about the meme itself?",
+        "link": "https://t.me/PowsGemCalls/49779",
+        "ts": "2026-12-24T08:11:48+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "How can you say it is for the meme but 99% of the participants bought bc of \"the person's pull?\"",
+        "link": "https://t.me/PowsGemCalls/49778",
+        "ts": "2026-12-24T08:11:40+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "If your whole thesis is bc I bought entirely (aside from borrowing conviction), I will make sure to dump on you and I will not feel bad about it. Quit that bull shit, thank you https://x.com/traderpow/status/2010907289633579516",
+        "link": "https://t.me/PowsGemCalls/49777",
+        "ts": "2026-12-24T08:11:14+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "I do not want your paid deal offers, nor will EVER ask you for money. I will NEVER make a coin NOR support one OF me. I DO NOT have any TELEGRAM ADS EITHER, THIS IS MY ONLY CHANNEL ASIDE FROM DEGEN CAMP.\n\nNO EGO, BUT I LITERALLY DO NOT CHECK DMS ANYMORE BC IT ISN'T WORTH IT ANYMORE TOO MUCH SPAM, I WILL NEVER DM YOU.\n\nIt's time to lock in IMO, you'll be seeing us onchain. \n\nSOCIALS:\n\nx - https://twitter.com/traderpow",
+        "link": "https://t.me/PowsGemCalls/49776",
+        "ts": "2026-12-24T08:09:15+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "If your whole thesis is bc I bought entirely (aside from borrowing conviction), I will make sure to dump on you and I will not feel bad about it. Quit that bull shit, thank you https://x.com/traderpow/status/2010907289633579516",
+        "link": "https://t.me/PowsGemCalls/49775",
+        "ts": "2026-12-24T08:08:15+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "In the mean time, enjoy the holidays and start planning what goals you want to achieve (realistic + far off one) to keep it pushin '27 onward.\n\nCheers, and as always thank you to whoever continues to read my market thoughts in my journal here. \n\nAs another note via PS:",
+        "link": "https://t.me/PowsGemCalls/49774",
+        "ts": "2026-12-24T08:07:49+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "Those are my thoughts and positions ATM. I will keep tabs on others to talk about that catches my eye if any",
+        "link": "https://t.me/PowsGemCalls/49773",
+        "ts": "2026-12-24T08:06:38+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "Also wouldn't it be hilarious to see majors pump in the short term after the fact (last 3 days) of the timeline ridiculing Tom Lee hard(er) again",
+        "link": "https://t.me/PowsGemCalls/49772",
+        "ts": "2026-12-24T08:06:00+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "I yearn for those times and I do think times are slowly trickling better and better via ceilings. \n\nStay long enough in the game and you'll eventually hit your ones and compound",
+        "link": "https://t.me/PowsGemCalls/49771",
+        "ts": "2026-12-24T08:04:40+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "Yes, not many have the balls to hold that long in this bear, esp have conviction to that extent. Many will try to just play the vol and \"time\" the breakout ATH blast (local blast to new ATHs)",
+        "link": "https://t.me/PowsGemCalls/49770",
+        "ts": "2026-12-24T08:04:03+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "3 MONTHS ?",
+        "link": "https://t.me/PowsGemCalls/49769",
+        "ts": "2026-12-24T08:03:29+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "A good example of that, with patience, was $SKYNET",
+        "link": "https://t.me/PowsGemCalls/49768",
+        "ts": "2026-12-24T08:03:22+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "A good example of that, with patience, was $SKYNET",
+        "link": "https://t.me/PowsGemCalls/49767",
+        "ts": "2026-12-24T08:02:53+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "The idea is parking in enough coins that have the potential to go thru expansion.exe mode",
+        "link": "https://t.me/PowsGemCalls/49766",
+        "ts": "2026-12-24T08:02:41+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "VVV is also ATH atm",
+        "link": "https://t.me/PowsGemCalls/49765",
+        "ts": "2026-12-24T08:02:29+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "VVV is also ATH atm",
+        "link": "https://t.me/PowsGemCalls/49764",
+        "ts": "2026-12-24T08:02:03+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "Reaped my SEND bag as I didn't want to \"TIME\" perfectly the pico bottom of \"mainnet season\" and just stick to what could potentially work when ETH gets level-headed among the rest again (maybe if vitalik is the goat in ppls eyes again)",
+        "link": "https://t.me/PowsGemCalls/49763",
+        "ts": "2026-12-24T08:00:42+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "I also topped up on officenoun but I truly don't know if that is just AI slop or just something ppl don't respect (yet) cuz it is low (?) so I will just hodl it for now\n\nhttps://fomo.family/tokens/solana/8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu?r=traderpow",
+        "link": "https://t.me/PowsGemCalls/49762",
+        "ts": "2026-12-24T07:59:59+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "Don't really think anythings changed fundamentally (?) so tried the -80% dip around 175k~",
+        "link": "https://t.me/PowsGemCalls/49761",
+        "ts": "2026-12-24T07:59:17+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "It's been out for 2 weeks now, FREQUENT volatile spots (legit many -90%'s lol) however managed to hit ATH just last week at 700k~",
+        "link": "https://t.me/PowsGemCalls/49760",
+        "ts": "2026-12-24T07:58:53+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "I tried a lot of coins with him in it and loss on almost every single one tbh LMAO I am looking to win w/ him obv but I do see the angle where NOVA's songs do get viral enough and grow bigger as it goes on",
+        "link": "https://t.me/PowsGemCalls/49758",
+        "ts": "2026-12-24T07:57:19+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "I tried a lot of coins with him in it and loss on almost every single one tbh LMAO I am looking to win w/ him obv but I do see the angle where NOVA's songs do get viral enough and grow bigger as it goes on",
+        "link": "https://t.me/PowsGemCalls/49757",
+        "ts": "2026-12-24T07:57:08+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "I also aped into $NOVA today as I recognized Bizzy and Co's efforts here: https://x.com/nova_popstar/status/2135391911980437629",
+        "link": "https://t.me/PowsGemCalls/49756",
+        "ts": "2026-12-24T07:56:03+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "☢️ 비트코인 대비 절반의 변동성을 기록한 Strive 우선주 SATA\n\n📂연초 대비 총수익률(YTD)\n🟢SATA : -5.7%\n🟢비트코인 : -45.2%\n🟢ASST : -26.8%\n\n흥미로운 점은 비트코인이 올해 45.2%의 마이너스 수익률을 기록한 가운데, 스트라이브의 우선주인 SATA는 배당금 재투자를 포함해 -5.7%의 수익률을 기록했다는 점\n\n비트코인 재무전략 기업들이 단순히 비트코인을 매집하는 것을 넘어, 투자자들의 위험 선호도에 따라 다양한 금융상품을 제공하는 방향으로 발전하고 있는 모습입니다.\n\n트위터\n\n#BTC",
+        "link": "https://t.me/enjoymyhobby/99272",
+        "ts": "2026-12-24T07:52:52+00:00",
+        "channel": "취미생활방"
+      },
+      {
+        "text": "🍪 Reya Agentic, 트위터 게시글 기반 AI 자동매매 기능 출시\n\n✅ Reya가 AI 에이전트를 활용해 특정 트위터(X) 계정의 게시글을 실시간으로 분석하고, 설정한 조건에 따라 자동으로 롱·숏 포지션을 진입하는 기능을 출시했습니다.\n\n📂자동매매 작동 방식\n🟢모니터링할 트위터 계정 선택\n🟢해당 계정의 게시글을 판단할 질문 설정\n🟢AI가 새로운 게시글을 0~100점으로 평가\n🟢설정한 점수 조건 충족 시 자동매매 실행\n🟢KOL들의 매매지표를 활용할 수있음\n\n실제 자금을 투입하기 전 모의거래를 통해 전략을 검증할 수 있으며, 설정한 최대 손실 한도에 도달하면 모든 포지션을 종료한다고 하네요.\n\n✍ 크립토 시장은 트럼프나 주요 인물들의 발언에 민감하게 반응하는 만큼, 이러한 AI 자동매매 서비스가 앞으로 얼마나 발전할지 지켜볼만할것으로 보이네요.\n\n#REYA #KOL",
+        "link": "https://t.me/enjoymyhobby/99271",
+        "ts": "2026-12-24T07:44:18+00:00",
+        "channel": "취미생활방"
+      },
+      {
+        "text": "Been that way for a long time",
+        "link": "https://t.me/PowsGemCalls/49755",
+        "ts": "2026-12-24T07:39:35+00:00",
+        "channel": "Pow's Gem Calls"
+      },
+      {
+        "text": "The issue is not the launchpad maybe entirely, it is the participants themselves",
+        "link": "https://t.me/PowsGemCalls/49754",
+        "ts": "2026-12-24T07:39:25+00:00",
+        "channel": "Pow's Gem Calls"
       }
     ],
     "raw_by_channel": {
       "마샬 공유방 2.0": [
-        {
-          "text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH\n\n*REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL\n\n*ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\" AND PROPOSES PQ UPGRADE",
-          "link": "https://t.me/marshallog/23766",
-          "ts": "2026-12-23T00:00:24+00:00"
-        },
-        {
-          "text": "🌐 해외 암호화폐 뉴스(26.12.23)\n\n1. 앤트로픽, 클로드의 BTC·ZEC 양자내성 연구노트 공개 링크\n- 앤트로픽이 AI 모델 클로드를 활용해 작성한 비트코인·지캐시 관련 양자내성 연구자료를 공개함\n- 자료는 지캐시의 프라이버시 보호 기술을 높게 평가하며, 양자컴퓨터 시대에도 그 기능을 유지할 방안을 다룸\n- 다만 지캐시와의 협업·투자나 실제 업그레이드 발표는 아님. 앤트로픽도 ‘초기 아이디어와 작업노트’ 성격이라고 설명함\n\n2. BTC ETF 올해 76.7억 달러 순유출…ETH는 3일째 유입 링크\n- 21일 미국 현물 비트코인 ETF에서 약 2.17억 달러가 빠져나가, 올해 누적 순유출은 76.7억 달러로 집계됨\n- 반면 이더리움 ETF는 같은 날 2,660만 달러, 최근 3거래일 합계 1억 1,880만 달러 순유입을 기록함\n- 글래스노드는 코인 수량 기준 옵션 미결제약정이 자사 집계 최대 규모라며, 가격 하락에도 레버리지는 시장에 남아 있다고 설명함\n\n3. 서클, 3억 달러 파트너십…Omni를 자체 체인 Arc로 링크\n- 서클이 파생상품 플랫폼 Variational과 3억 달러 규모 파트너십을 맺음. 이 중 1억 달러는 지분투자이며, 기관용 거래 플랫폼도 공동 개발할 예정\n- 일반 이용자용 플랫폼 Omni는 서클의 자체 체인 Arc로 이전하며, 2억 달러 이상의 USDC 예치금·유동성도 함께 옮겨갈 예정\n- 신규 계정은 수주 내 Arc에서 결제를 시작할 계획. 기존 이용자의 포지션과 자산은 별도 절차로 이전됨\n\n4. Bitmine·코인베이스, 양자내성 전환 준비 구체화 링크\n- Bitmine이 코인베이스·BNY·크라켄 등 8개사와 기관의 이더리움 양자내성 전환을 지원하는 연합을 출범시킴\n- 이더리움은 2027년 1분기 목표인 Hegotá 업그레이드에 양자내성 키 사전 등록을 포함할 예정. 최종 시행일은 아직 미정\n- 코인베이스 월렛도 일부 BTC 주소의 새 주소 이동 안내를 시작함. 앱 안에서 본인 지갑으로 옮기는 예방조치이며, 비트코인 자체의 양자내성 전환이 끝났다는 뜻은 아님\n\n✍️ 오늘도 성투하시고, 따뜻한 하루 보내세요! 공유와 좋아요 감사합니다 :)",
-          "link": "https://t.me/marshallog/23767",
-          "ts": "2026-12-23T00:11:59+00:00"
-        },
-        {
-          "text": "📉 엔비디아 신용등급이 내려간 이유 Source\n\n-S&P, 엔비디아의 장기 신용등급을 AA에서 AA-로 한 단계 하향\n-사업 경쟁력과 재무 상태는 여전히 양호하지만, 내부통제의 취약점과 수출통제 위반 의혹을 우려\n-수출통제 위반 여부는 아직 확정되지 않은 상태\n-등급 전망은 ‘부정적’. 조사 결과 등에 따라 추가 하향 가능\n\n✍️ 돈을 쓸어 담아도 신용등급이 내려갈 수 있다는 게 재밌는 포인트. 역시 돈 잘 버는 게 전부는 아닌가 봄.",
-          "link": "https://t.me/marshallog/23768",
-          "ts": "2026-12-23T01:31:23+00:00"
-        },
-        {
-          "text": "🇰🇷 공공기관 이전안 - 부산\n\n부산(14) - 금융 (1)\n서울보증보험\n\n✍️ 회사 이름은 서울보증보험인데 본사는 부산으로 가는... \n\n#서울보증보험",
-          "link": "https://t.me/marshallog/23769",
-          "ts": "2026-12-23T02:32:36+00:00"
-        },
-        {
-          "text": "💸 삼성·하이닉스가 12월 31일을 신경 쓰는 이유 \nby 메르 Source\n\n1. 미국 매치법안은 중국에 대한 반도체 장비 판매뿐 아니라 수리·원격 지원까지 규제\n2. 다만 삼성·하이닉스의 기존 중국 공장은 예외 적용 가능\n3. 장비 반입에는 미국 상무부의 연간 허가가 별도로 필요\n4. 올해 허가는 12월 31일 만료돼 내년 허가 조건이 관건\n5. 관건은 기존 공장 유지에 필요한 장비만 허용할지, 생산시설 확장과 기술 업그레이드에 필요한 장비도 허용할지 여부\n6. 메르는 증설·공정 고도화 제한에 따른 원가 경쟁력 약화를 우려\n\n✍️ 공장은 계속 돌아가도 경쟁력은 떨어질 수 있다는 게 이번 규제의 무서운 점인 듯",
-          "link": "https://t.me/marshallog/23770",
-          "ts": "2026-12-23T05:01:48+00:00"
-        },
         {
           "text": "앤트로픽 다시 150불 터치",
           "link": "https://t.me/marshallog/23772",
@@ -398,111 +373,61 @@
           "text": "🌐 해외 암호화폐 뉴스(26.12.24)\n\n1. 미 하원, 금융·크립토 업계에 양자내성 전환 촉구 링크\n- 하원 금융서비스·정보위원회 양당 지도부가 업계 단체 48곳에 양자컴퓨터 공격에 대비한 암호체계 전환을 촉구함\n- 바이낸스는 2027년 1월 말 인프라 업그레이드, 3월 말 콜드월렛의 단일사용 주소 전환을 목표로 제시함\n- 로빈후드는 2027년 1분기 말까지 고객 자금을 공개키가 노출되지 않은 주소로 옮길 계획. 의회가 정한 의무기한이 아닌 기업별 대응 일정임\n\n2.  미 재무부·OCC, GENIUS Act 스테이블코인 하위 규칙 확정·조정 링크\n- 재무부는 일부 기존 주 인가 발행자에 2027년 1월 18일부터 최대 12개월 전환 유예를 허용함. 2026년 12월 1일 전에 주 인가를 받고 실제 발행한 업체 등이 대상\n- 발행 잔액 100억 달러 이하 업체는 연방 심사를 통과한 주 규제 아래 운영 가능. 유예 중에는 통상 영업 범위를 지키고 2025년 12월~2026년 11월 신규 발행량의 2배를 넘지 않아야 함\n- OCC는 준비금과 별도로 12개월치 운영비를 쌓는 규정의 조정 요청을 신청 건별로 검토하기로 함. 업계 전체에 일괄 완화된 것은 아님\n\n3. BTC·ETH ETF 동반 순유출…크리스마스 옵션 만기도 대기 링크\n- 22일 미국 현물 비트코인 ETF에서 7,730만 달러, 이더리움 ETF에서 3,250만 달러가 순유출됨\n- BTC ETF는 이틀 합계 2억 9,390만 달러 순유출. ETH ETF도 3거래일 연속 이어졌던 유입이 끊겼음\n- QCP는 25일 데리비트의 BTC 옵션 만기를 약 100억 달러로 추정함. 연말 거래량 감소와 겹치면 단기 변동성이 커질 수 있다는 분석\n\n✍️ 벌써 크리스마스이브네요! 🎄 오늘도 함께 힘내봐요! 공유와 좋아요도 감사합니다 :)",
           "link": "https://t.me/marshallog/23773",
           "ts": "2026-12-24T00:21:34+00:00"
+        },
+        {
+          "text": "💍 ‘키 178cm·연소득 8천만 원’…그런데 배우자 조건 1위는 따로 있었음 Source\n\n이상적 남편상은 키 약 178cm, 연소득 약 8천만원\n\n그런데 배우자를 고를 때 무엇을 가장 중요하게 보느냐는 질문에선 남녀 모두 \"성격·성향\"을 뽑았음!\n\n👀 이상형 평균이 결혼 커트라인은 아님\n- ‘이상적인 연소득은 얼마인가’와 ‘그만큼 못 벌면 안 만날 건가’는 다른 질문임. 이 조사는 선호도를 물어본 거지, 실제 결혼한 사람들의 소득을 집계한 게 아님\n- 자산도 마찬가지. 이상적인 자산 규모를 묻자 금액이 나왔지만, 별도로 자산이 중요한지 물었을 때는 남녀 모두 절반 안팎이 ‘중요하지 않다’고 답함\n\n💬 숫자에 잘 안 잡히는 조건\n- 조사 결과에서 남녀 모두 성격·성향 다음으로 가치관을 많이 꼽았음\n- 성격·성향 > 가치관 > 기타 등등인가봄\n\n✍️ 결혼에는 모든 것이 중요하죠 하하ㅎㅎ\n\n#결혼인식 #이상형 #설문조사",
+          "link": "https://t.me/marshallog/23774",
+          "ts": "2026-12-24T03:12:16+00:00"
+        },
+        {
+          "text": "바이낸스, 오늘 15시~16시 BTC 입출금 일시 중단 Source\n\nBTC 지갑 점검으로 1시간 동안 입출금이 잠시 멈출 예정임. 매매는 정상적으로 가능함\n\n❌ 외부 지갑 → 바이낸스 BTC 입금 \n❌ 바이낸스 → 외부 지갑 BTC 출금 \n⭕ 바이낸스 내 BTC 매수·매도\n\n✍️ 거래가 막히는 건 아니고, BTC 넣고 빼는 것만 잠시 중단되는 거니 참고하세요!",
+          "link": "https://t.me/marshallog/23775",
+          "ts": "2026-12-24T04:34:12+00:00"
+        },
+        {
+          "text": "⚾️ 에테나페이, Wirex와 USDe 결제·송금 확대 Source\n\nWirex = Visa·Mastercard의 직접 회원사인 글로벌 크립토 금융 인프라 기업\n\nWirex의 카드·계좌·송금 인프라를 활용해 영국·유럽·아시아태평양까지 서비스를 확대할 예정\n\n📔 주요 내용\n· 개인 지갑의 USDe와 연결된 실물·가상 카드 제공 추진\n· 달러·유로·파운드 개인 명의 계좌와 현지 은행 송금 지원 예정\n· USDe를 활용해 지원 대상 Visa·Mastercard 카드로 자금 전송\n· 2027년 1월부터 새로운 지역에 진출하고 Wirex 기반 카드·계좌 기능은 1분기부터 순차 제공할 계획\n\n✍️ 디파이에서 쓰던 USDe를 일상 결제와 송금에도 쓰게 되는 셈. 한국 진출 가즈아!\n\n#에테나 #Wirex #AD",
+          "link": "https://t.me/marshallog/23776",
+          "ts": "2026-12-24T07:04:57+00:00"
+        },
+        {
+          "text": "🎄10만 원 기부하면 13만 원 혜택? 크리스마스에 챙기기 좋은 지자체 제도 Source\n\n고향사랑기부제 = 거주지 밖 지자체에 기부하고 세액공제와 지역 답례품을 받는 제도\n\n꼭 내 고향일 필요는 없고, 주민등록상 주소지를 제외한 지역을 선택하면 됨\n\n📔 주요 내용\n· 10만 원까지 전액 세액공제 대상이며, 기부액의 30% 상당의 답례품 제공\n· 연말정산 환급자도 대상이지만, 실제 공제액은 개인의 결정세액에 따라 달라짐\n· 종교·자선단체 등 일반 기부금 공제와 별도로 적용\n· 2026년 귀속 공제를 받으려면 12월 31일까지 기부. 내역은 연말정산 간소화 서비스에 자동 반영\n\n✍️ 여러분은 어디에 기부하실 건가요? 답례품 괜찮은 지역 추천 좀.\n\n#고향사랑기부제 #연말정산",
+          "link": "https://t.me/marshallog/23777",
+          "ts": "2026-12-24T09:05:07+00:00"
         }
       ],
       "Degen Guy": [
         {
-          "text": "낮은 FDV로 시작한 토큰도 통하지 않는 시장\n\n작년엔 시작 FDV가 낮은 토큰이 그래도 훨씬 덜 빠졌음. \n\n$250M 밑에서 시작한 41개의 중앙값이 -38%\n그 위에서 시작한 77개는 -82%\n\nMemento Research가 올린 올해 표를 같은 기준으로 나눠보니 $250M 미만 50개는 -69%, 이상 31개는 -64%. 싸게 시작한 쪽이 오히려 조금 더 빠짐\n\n$250M 미만 토큰만 보면 (작년 → 올해)\n\nTGE 아래: 63% → 84%\n80% 이상 하락: 12% → 38%\n2배 이상 상승: 17% → 6%\n\n시작 FDV $100M 밑으로 더 내려가도 16개 중 14개가 TGE 아래. 올해 2배 넘게 오른 건 50개 중 Bitway, Backpack, REAL 3개뿐임\n\n상장 토큰 중 $250M 미만 비중은 작년 35%에서 올해 62%로 늘었는데, 이제 FDV 낮다는 것만으로는 살 이유가 안 되는 듯\n\n원문",
-          "link": "https://t.me/justdegenguy/5704",
-          "ts": "2026-12-23T01:44:01+00:00"
-        },
-        {
-          "text": "사진 속 트윗은 작년 10월 AWS 터졌을 때 이클립스 공식 계정이 올린 글\n\n\"AWS 장애로 불편 신고는 한 건도 없었음. 체인은 확실히 죽었는데 쓰는 사람이 없을 뿐\"\n\n그때는 자학 개그였는데 1년 좀 지나서 진짜로 문을 닫음. ES는 상장 때 고점 $0.50에서 지금 $0.0001 정도라 99.9% 넘게 빠졌고, TVL은 한때 $49M이던 게 $36K 남음.\n\n\"안녕 나의 작은 인도 마을 주민들\"\n\n\"경쟁자를 미워하는 건 쉽지, 근데 커뮤니티를 미워할 용기는 있냐\"\n\n뭐 대충 이런 소리 써둔것 발굴\n\n아직도 즐겁나 혹시",
-          "link": "https://t.me/justdegenguy/5705",
-          "ts": "2026-12-23T02:10:29+00:00"
-        },
-        {
-          "text": "Elad Gil이 최근에 쓴 2027년 AI 전망글에 AI의 99%, 1%, 0.0001% 얘기가 나옴\n(이것도 요약으로 보지 말고 눌러서 읽으셈)\n\n근데 AI를 매일 써도 99%가 될 가능성 큼\n\n최근 중국발 어쩌구.. 3개월이면 간극이 없어지고... 이거 이해는 하는데, 결국 발빠른 사람들이 3개월 먼저 하려고 하네스 만지고 AI 도구에 암바거는 이유는 그 3개월 간극을 최고 효율로 먹는 것이 앞으로 남은 AI 세상의 짧은 내 쓸모가 남아있는 구간에 최선을 다하려는 것.\n\n99%는 챗봇을 쓰긴 하는데 1~2년 전 세상에 살고 있고, 1%는 도구를 공격적으로 받아들여서 오늘을 살고, 0.0001%는 미공개 모델을 먼저 만지는 대형 랩 사람들이라 미래에 산다는 비유.\n\nEli5DeFi가 여기에 그럼 1% 쪽으로는 어떻게 가냐를 붙여서 정리했는데 어느정도 공감돼서 공유\n\n비서: 물어보면 답하고 요약해줌\n코파일럿: 일상 업무를 같이 함\n전문가: 리서치나 분석, 제품 하나를 통째로 맡김\n팀: 에이전트 여러 개를 한 프로젝트에 붙임\n시스템: 알아서 계속 돌고 사람은 결과 확인하고 필요할 때만 개입\n\n시작은 할 줄 몰라서, 아니면 사람 쓸 돈이 없어서 미뤄둔 것 하나 골라서 만들어보기. 이제는 인력이 없다, 혹은 투자금이 없거나 여건이 안된다는 것은 핑계. 개인적으로는 1-2년 안에 과도기에 오는 간극을 못먹으면 평생 후회할 수 있다고 봄.\n\n원문",
-          "link": "https://t.me/justdegenguy/5706",
-          "ts": "2026-12-23T02:59:01+00:00"
-        },
-        {
-          "text": "서클이 Variational에 $300M 쓴다는데, $VAR에는 얼마나 좋은 걸까\n\nOmni가 서클 체인인 Arc로 옮겨가고, 서클이 $300M을 약정했다는 발표가 나옴. 근데 라이터 프리마켓에서 VAR는 1.05까지 튀었다가 지금 0.92로 거의 제자리.\n\nIgnas는 이 $300M이 둘로 나뉘는 걸 이유로 봄.\n\n$100M: Variational 회사 지분 (시리즈 B 우선주, 현금)\n$200M: 서클이랑 같이 만드는 기관용 거래 플랫폼 Vela (서클 주식 또는 현금)\n\n둘 다 토큰을 사는 돈은 아님. 지금 VAR로 이어지는 건 Omni 쪽인데, 유저가 낸 스프레드의 20%가 트레저리로 가고 이걸 전부 VAR 바이백·소각에 쓰겠다는 계획임. \n\n그럼 새로 만드는 기관용 플랫폼 수익도 바이백에 들어가는지, 아니면 지분 가진 쪽이 가져가는지가 제일 큰 질문.\n\n그래도 Omni 거래가 늘면 담보로 쓰는 USDC도 같이 늘어나니까, 서클 입장에서 Variational을 키울 이유가 생긴 건 맞는듯.\n\nIgnas 원문 / 서클 발표",
-          "link": "https://t.me/justdegenguy/5707",
-          "ts": "2026-12-23T03:50:30+00:00"
-        },
-        {
-          "text": ": : [인베스트먼트/이슈] 작년의 전망 리포트들은 얼마나 정확했을까?\n작성자: 캘빈\n\n- VC와 자산운용사의 작년 전망 리포트 12개를 분석한 결과, 구체적인 수치를 제공하는 경우의 적중률은 낮았지만, 어떤 섹터가 성장할지는 분명 참고할만했다. 12개사의 2026년 예측 94개를 채점해 보니 방향만 제시한 예측의 적중률은 75%, 목표치나 기한까지 제시한 예측은 30%를 기록했다.\n\n- VC들이 좋게 평가한 섹터와 2026년 실제로 투자했다고 밝힌 섹터는 절반 가량 겹쳤다. 6개사의 전망 발간 이후 공개된 투자 51건 중 28건이 이에 해당했다.\n\n- 2027년 전망의 주인공은 스테이블코인에서 AI 에이전트 결제로 바뀌었다. 올해 하루 3,000만 건까지 예상됐던 에이전트 결제는 실제로 x402 기준 일 30만 건에도 미치지 못한 상황이라, 내년에 투자사들이 상당히 공격적인 투자를 이어갈 섹터인 것으로 보인다.\n\n🗞 X 포스트\n📖 아티클 전문\n\nFP Website | Telegram (EN / KR) | X (EN / KR)",
-          "link": "https://t.me/justdegenguy/5708",
-          "ts": "2026-12-23T04:00:15+00:00"
-        },
-        {
-          "text": "메타마스크 퍼프 트레이딩 대회 진행중  개인적으로 메타마스크 컴페티션은 항상 꿀이었음. 모바일당 계정 할당이라 그런듯.  기간 : 12월 8일 ~1월 14일  메타마스크 앱이나 확장에서 퍼프 거래하고, 대회 기간 손익 기준 상위 30명이 상금 나눠받기  현재 1등 +$39,979 2등부터는 +$348, +$193 정도  30등 컷이 아직 꽤 낮은 편. 상금풀은 기본 50K mUSD 보장이고 거래량 $150M 쌓일 때마다 50K씩 늘어서 최대 1M까지 가는데…",
-          "link": "https://t.me/justdegenguy/5709",
-          "ts": "2026-12-23T04:25:26+00:00"
-        },
-        {
-          "text": "\"포트폴리오는 비누 같은 거라 만질수록 작아진다\"\n\nthreadguy 방송에 Pumponomics가 나와서 38분 정도 떠든 인터뷰인데, 매매 많이 하는 사람이면 들어볼만한듯.\n\n2017년부터 크립토 한 애 셋 아빠고, 올해 ZEC로 한때 8자리 달러까지 벌었다가 9~10월에 밈코인으로 $2~3M을 날렸다고 함. \n\nZEC로 크게 벌고 나니까 여기서 밈 5배만 먹으면 이번 사이클은 끝이라는 생각으로 세게 들어갔다가 밀린 거.\n\n비누 얘기는 본인도 누구한테 들은 말이라는데, 결정을 많이 할수록 돈을 더 잃더라는 거임. \n\n뭘 살지, 언제 살지, 언제 팔지를 계속 맞혀야 하니까. \n\n근데 threadguy가 여기서 자기 올해 매매를 AI한테 돌려본 얘기를 꺼냄. 번 돈은 전부 7일 넘게 들고 간 매매에서 나왔고, 7일 안에 정리한 건 합치면 손실. 짧게 먹은 적도 있는데 24시간 안에 같은 걸 다시 사서 결국 다 뱉었다고 함. 두 번째로 많이 잃은 구간은 크게 이긴 직후였고.\n\n그래서 Pumponomics는 사고 치는 계좌를 아예 따로 둔다고 함. 레버리지든 밈이든 거기서만 하고, 0이 되면 바로 다시 안 채우는 게 규칙. 좀 아파야 한다고. 지금은 밈에 $500K씩 넣는 건 스스로 금지 중이라고 함.\n\n제일 공감 갈만한 건 파는 얘기. 지난 사이클에 솔라나 몰빵했다가 트럼프 취임식 즈음 전부 팔았는데, 인생이 바뀔 만큼 벌고도 신나기는커녕 무서웠다고 함. 250에서 500 가면 가만히만 있어도 상상 못 할 돈이었으니까. 지금도 매도 버튼 누를 때마다 자기 희망과 꿈을 파는 기분이라고.\n\n오히려 회사 다닐 때가 매매는 더 쉬웠다는 말도 함. 10시간 엑셀 만지느라 패닉셀 할 틈이 없었다고 ㅋ\n\n요즘은 ENA를 제일 크게, 그다음 UNI를 현물로 들고 있음. 비트가 6~12개월 안에 85~90K로 돌아가면 알트는 3~5배 갈 수 있다는 쪽인데, 본인이 \"다들 내 물량 사줘야 함\"이라고 농담하고 시작한 얘기라 감안해서 들으면 될듯.\n\n어찌됐든 많은 금액을 다뤄본 트레이더 얘기는 언제 들어도 흥미로움. 시간 되면 AI 아무거나 넣고 함 요약해서 둘러보기\n\n인터뷰 풀버전",
-          "link": "https://t.me/justdegenguy/5710",
-          "ts": "2026-12-23T05:06:01+00:00"
-        },
-        {
-          "text": "올해 바이백 상위 10개 중 토큰이 오른 건 4개뿐\n\nBlockworks가 집계한 올해 바이백 상위 10개 프로토콜이 자기 토큰 사는 데 쓴 돈이 $1.17B. \n\n그중 하이퍼리퀴드가 $643M, 펌프펀이 $296M이라 둘이 80% 정도를 차지함\n\n오른 토큰: 하이퍼리퀴드 +156%, 레이디움 +36%, 펌프펀 +36%, GEODNET +26%\n\n내린 토큰: 주피터 -1%, ORE -2%, 에어로드롬 -4%, 라이터 -10%, 유니스왑 -24%, 에이브 -37%\n\n같은 기간 비트코인이 49% 빠져서 10개 전부 비트코인보다는 나았음\n\n근데 바이백을 많이 한다고 유통량이 꼭 줄어드는 건 아님. 펌프펀은 $296M어치를 사들였는데 유통량은 오히려 28% 늘었고, 유니스왑은 번 돈보다 많은 $72.8M을 써서 유통량을 3.8% 줄였는데도 가격은 빠짐\n\n바이백 규모가 크면서 유통량도 줄고 가격도 오른 건 하이퍼리퀴드 하나였다고 함. 그 하이퍼리퀴드도 유통량은 1.3% 줄어든 정도라, 바이백 금액만 볼 게 아니라 새로 풀리는 물량까지 같이 봐야 할 듯\n\n원문",
-          "link": "https://t.me/justdegenguy/5711",
-          "ts": "2026-12-23T06:13:01+00:00"
-        },
-        {
-          "text": "만드는 건 쉬워졌는데\n\n만드는 건 주말이면 되는데 돈 모으는 건 아직도 몇 달 걸리는 게 좀 이상함\n\n요즘은 에이전트 붙이면 혼자서도 주말에 앱 하나가 나옴. 근데 월요일에 대형 VC한테 메일 보내면 대부분 답장도 못 받는다고 함\n\nVC가 게을러서는 아닌 것 같음. 큰 펀드는 굴리는 돈이 커서 큰 수표 받을 회사 위주로 볼 수밖에 없고, 엔젤이나 작은 펀드는 한 딜씩 보니까 매주 쏟아지는 프로젝트를 다 볼 수가 없음 (Umia에서 마케팅하는 Rodrigo 글에서 본 얘기)\n\n그럼 처음부터 유저한테 열면 되지 않나 싶은데, 이건 또 봇이 같이 들어옴. 저도 전에 세일 하나 건실모드로 참여해보려다 힘들었음\n\n결국 만드는 게 쉬워질수록 귀해지는 건 진짜 써줄 사람인 듯. 돈 대줄 사람 찾는 것보다 초기 유저 100명이 진짜 사람인지 가려내는 게 더 어려운 문제가 될 수도 있을 것 같음\n\nRodrigo 글",
-          "link": "https://t.me/justdegenguy/5712",
-          "ts": "2026-12-23T06:24:05+00:00"
-        },
-        {
-          "text": "조금만 ...",
-          "link": "https://t.me/justdegenguy/5713",
-          "ts": "2026-12-23T06:55:58+00:00"
-        },
-        {
-          "text": "업비트 RLUSD 거래 이벤트｜추첨 랜덤박스·거래대금 순위 보상\n\n1·2차 · 12/23(수), 12/25(금) 오후 4시부터 24시간\n회차별 1,000만 원 이상 거래 → 추첨 각 400명\n35~500 RLUSD (약 4.7만~67만 원)\n\n3차 · 12/28(월) 오후 4시부터 24시간\n1억 원 이상 거래 → 추첨 50명\n350~1,000 RLUSD (약 47만~135만 원)\n\n거래 전에 ‘이벤트 참여하기’부터 눌러야 함. 그 전 거래는 미션 실적으로 안 쳐줌. RLUSD 원화마켓 매수·매도 합산이라 500만 원어치 샀다가 팔면 1,000만 원 정도 채워짐.\n\n이번엔 선착순이 아니라 추첨이고, 달성자가 정원 이하면 전원 지급. 호가가 꽤 벌어져 있어서 시장가보단 지정가가 나을듯.\n\n신청은 12/29 낮 12시 59분까지, 당첨되면 랜덤박스는 1/11까지 열어야 함. 보상은 세전 기준. 업비트 공지",
-          "link": "https://t.me/justdegenguy/5714",
-          "ts": "2026-12-23T07:01:28+00:00"
-        },
-        {
-          "text": "순수한 움직임 좋네요...",
-          "link": "https://t.me/justdegenguy/5715",
-          "ts": "2026-12-23T07:15:19+00:00"
-        },
-        {
-          "text": "비탈릭이 지갑 여러 개를 티 안 나게 한 번에 관리하는 방법을 제안함\n\n지갑을 용도별로 쪼개 쓰면 키를 바꿀 때 하나하나 다 바꿔야 함. 그렇다고 한 군데로 묶으면 전부 내 지갑인 게 온체인에 드러남.\n\n비탈릭이 어제 올린 프라이빗 계정 추상화는 \"누가 서명해야 돈이 나가는지\" 정한 규칙을 지갑 밖에 따로 두는 구조임. 각 지갑은 돈을 보낼 때 그 규칙을 지켰다는 것만 ZK로 증명하고, 어떤 규칙을 쓰는지는 안 보여줌.\n\n이렇게 하면 지갑이 수천 개여도 온체인에서 한 번만 바꾸면 전부 새 키로 넘어가고, 지갑끼리 주인이 같다는 것도 공개되지 않음. 레일건 같은 프라이버시 프로토콜에 넣어둔 자금도 시드를 따로 만들 필요 없이 메인 멀티시그로 관리할 수 있게 됨.\n\n양자컴퓨터 대비로 봐도 의미가 있는 게, 나중에 양자내성 키로 갈아탈 때 지갑을 하나씩 옮기는 대신 규칙 하나만 바꾸면 됨.\n\n근데 당장 쓸 수 있는 건 아님. ERC는 어제 막 올라온 초안이고, 이런 증명을 싸게 검증해주는 EIP-8288이 먼저 이더리움에 들어가야 함. 비탈릭은 헤고타 다음 포크 이후로 보고 있고, 프라이버시 프로토콜들도 따로 지원을 붙여야 함.\n\n개인적으로는 아주 흥미로운 제안. 근데 연관지갑 뜯어보던 사람들은 꽤나 불편할듯. 꽤 좋은 단서인데.\n\n비탈릭 원문 / PQ Tracker 정리",
-          "link": "https://t.me/justdegenguy/5716",
-          "ts": "2026-12-23T07:15:52+00:00"
-        },
-        {
-          "text": "26년 총결산\n\n조금 이른 결산 했습니다.. 따리꾼 다운 그래프라 만족스러운 한해네요..\n\n각 전략에 관련된 내용은 그래도 채널에 다 남아있습니다..!\n\nmNAV 까지만 맛있게 먹고 요즘 정체성을 잘 못찾는 중이라 고민이 많은데...\n\n책 많이 읽고, 공부 더 많이 해서 내년엔 더 질좋은 컨텐츠로 찾아올 수 있도록 하겠습니다..",
-          "link": "https://t.me/justdegenguy/5717",
-          "ts": "2026-12-23T07:46:59+00:00"
-        },
-        {
-          "text": "게이라 조기퇴근 따리화이팅",
-          "link": "https://t.me/justdegenguy/5719",
-          "ts": "2026-12-23T08:32:38+00:00"
-        },
-        {
           "text": "유의해제면 좋은 기업 아닌가요. 왜 반토막나죠",
           "link": "https://t.me/justdegenguy/5720",
           "ts": "2026-12-23T09:46:47+00:00"
+        },
+        {
+          "text": "Today we're launching the Hyperdash Trading API.\n\nYou can now connect your AI agent to trade global markets 24/7. Open and close positions, set take profits and stop losses, and run execution algos like TWAP, Swarm and Iceberg.",
+          "link": "https://t.me/justdegenguy/5721",
+          "ts": "2026-12-24T05:39:09+00:00"
+        },
+        {
+          "text": "시엘로 서비스 종료.  [원글]\n\n26/12/31까지 서비스 축소해서 단계적 종료한다고 함.",
+          "link": "https://t.me/justdegenguy/5722",
+          "ts": "2026-12-24T06:01:52+00:00"
+        },
+        {
+          "text": "바이브 코딩으로 만든 게임을 단톡방에 아기사진 올리는 것에 비교한게 재밌다고 생각했는데, 데이터 보니까 좀 더 재밌네\n\n24년 평균이랑 비교해서 올해 초 IOS 새 앱 출시는 82% 정도 늘었는데, 오히려 사용과 리뷰는 줄었음\n\n스팀 역사 태그 게임도 지난달에만 172개 나옴. 1년 전엔 50개쯤이었고, 영어 .com 페이지는 9.4%가 AI가 쓰거나 크게 손본 걸로 추정된다고 함\n\n나쁜건 아니고 게임이 예전에는 남이 만든걸 즐기는 컨텐츠였다면 요즘은 만드는 재미로 넘어가는 것 같기도. 딱 단톡방에 자기 아기 사진 올리는 느낌으로 서로 따봉 눌러주고 자기것 만들러 감.",
+          "link": "https://t.me/justdegenguy/5723",
+          "ts": "2026-12-24T06:18:08+00:00"
+        },
+        {
+          "text": "알트 시장의 부활은 힘들다는 전제는 여기서 올지도\n\n10/10으로 알트가 먼저 무너졌고, 그 이후 코인 거래소들은 TradFi Perps를 상장하기 시작\n\n결국 같은 플랫폼 내부에 돌아올 돈 앞에 더 좋은 비교군이 놓였고, 거래소와 인프라에는 좋겠지만 알트가 하던 '큰 변동성' 역할을 주식과 원자재가 가져가니 알트에 돌아올 돈은 점점 줄어들듯.",
+          "link": "https://t.me/justdegenguy/5724",
+          "ts": "2026-12-24T06:22:45+00:00"
+        },
+        {
+          "text": "거래 이벤트도 추첨...  근데 경품 6만원에서 30만원까지  거래비용 5000~10000원 생각하고 경품 뽑아가는거네",
+          "link": "https://t.me/justdegenguy/5725",
+          "ts": "2026-12-24T07:01:58+00:00"
         }
       ],
       "불개미 CRYPTO": [
-        {
-          "text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH  *REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL  *ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\"…",
-          "link": "https://t.me/fireant_crypto/46543",
-          "ts": "2026-12-23T00:42:29+00:00"
-        },
-        {
-          "text": "불장이냐?",
-          "link": "https://t.me/fireant_crypto/46544",
-          "ts": "2026-12-23T00:51:25+00:00"
-        },
-        {
-          "text": "📌 불개미 일일시황 | 2026.12.23 (수)\n\n1️⃣ BTC ETH 유출입\n• BTC: -$77.3M (12/22)\n• ETH: -$32.5M (12/22)\n• ETF 데이터는 마지막 거래일 기준\n\n2️⃣ 미결제약정 추이 (24시간 기준)\n• BTC 24시간: +0.22%\n• ETH 24시간: -2.62%\n\n3️⃣ DAT 추이\n• WEEKLY NET INFLOW: $70.32M (12/21 주)\n\n4️⃣ 코인베이스 프리미엄\n• 현재 지수: -0.1246%\n\n5️⃣ 요약\nBTC는 $47,035, ETH는 $1,518.46에 거래 중이다. 공포탐욕지수는 10 (Extreme Fear) 수준이다.",
-          "link": "https://t.me/fireant_crypto/46545",
-          "ts": "2026-12-23T05:31:35+00:00"
-        },
-        {
-          "text": "[거래] 디아(DIA), 젠레이어(GEN), 네오소울(DNA) 신규 거래지원 안내\n🔗 공지사항 확인하기",
-          "link": "https://t.me/fireant_crypto/46546",
-          "ts": "2026-12-23T07:02:14+00:00"
-        },
         {
           "text": "빗썸(Bithumb) 공지\n제로지(0G) 거래유의종목 지정 연장\nhttps://feed.bithumb.com/notice/1656387",
           "link": "https://t.me/fireant_crypto/46547",
@@ -662,64 +587,29 @@
           "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  * 신규가입 1계정은 불퍼럴 좀요  2. 10만원 입금해서 Xaut 코인사기  * 금코인이라 걍 금사는거임…",
           "link": "https://t.me/fireant_crypto/46583",
           "ts": "2026-12-24T01:17:18+00:00"
+        },
+        {
+          "text": "참여 완! 계정당 6만원 가보자",
+          "link": "https://t.me/fireant_crypto/46584",
+          "ts": "2026-12-24T03:12:04+00:00"
+        },
+        {
+          "text": "📌 Digital X 도 어제 Sky와 USDS를 거래유의 종목을 해제했습니다.\n\n밑에 보니까 코빗은 거래유의 종목 해제 사유와 참고자료를 같이 보여주는데 이번 유의해제가 창업자 차입금 상환 관련 재단 발표를 통하여 유의종목이 지정사유가 해소된것을 볼 수 있습니다. \n\n이런 사례들을 체득하고 학습해두면 다음 비슷한 유의종목 지정시 재단의 대응을 보고 유의종목 해제 여부를 점쳐볼 수 있습니다. \n\n* 근데 이번에 sky는 유의종목 해제 이후에 떨어졌음",
+          "link": "https://t.me/fireant_crypto/46585",
+          "ts": "2026-12-24T05:10:45+00:00"
+        },
+        {
+          "text": "📌 불개미 일일시황 | 2026.12.24 (목)\n\n1️⃣ BTC ETH 유출입\n• BTC: +$19.8M (12/23)\n• ETH: -$13.7M (12/23)\n• ETF 데이터는 마지막 거래일 기준\n\n2️⃣ 미결제약정 추이 (24시간 기준)\n• BTC 24시간: +0.14%\n• ETH 24시간: +1.90%\n\n3️⃣ DAT 추이\n• WEEKLY NET INFLOW: $70.32M (12/21 주)\n\n4️⃣ 코인베이스 프리미엄\n• 현재 지수: -0.1273%\n\n5️⃣ 요약\nBTC는 $47,457, ETH는 $1,541.06에 거래 중이다. 공포탐욕지수는 13 (Extreme Fear) 수준이다.",
+          "link": "https://t.me/fireant_crypto/46587",
+          "ts": "2026-12-24T05:58:13+00:00"
+        },
+        {
+          "text": "업비트(Upbit) 공지\n[거래] 이니시아(INIT) 거래지원 종료 안내 (1/25 15:00) \n2026-12-24 16:00:02",
+          "link": "https://t.me/fireant_crypto/46588",
+          "ts": "2026-12-24T07:00:25+00:00"
         }
       ],
       "취미생활방": [
-        {
-          "text": "🇰🇷 한은 \"은행·증권사 40%, 가상자산거래소 지분투자 확대 계획\"\n\n✅ 한국은행이 12월 금융안정보고서를 통해 국내 은행 및 증권사 31곳을 대상으로 진행한 가상자산 사업 준비 현황을 공개했습니다.\n\n📂국내 금융기관의 거래소 지분투자 현황\n🟢기존 583억원 → 올해 6월 2조 1,000억원 규모로 확대\n🟢은행 : 약 1조원\n🟢증권사 : 약 9,800억원\n🟢카드사 : 약 1,500억원\n🟢전체 투자금의 96.3%가 업비트 운영사 두나무에 집중\n\n국내 가상자산 시장은 침체기를 겪고 있지만, 오히려 국내 전통 금융기관들은 가상자산 시장 진출을 위한 준비를 본격화를 진행중\n\n기사보러가기\n\n#국내",
-          "link": "https://t.me/enjoymyhobby/99232",
-          "ts": "2026-12-23T02:59:27+00:00"
-        },
-        {
-          "text": "😆빗썸 API 거래 수수료 무료 이벤트\n\n✅ 빗썸에서 API 거래 수수료 무료 이벤트를 진행합니다. 다만 1월 1일부터 지금까지 빗썸에서 API 거래를 한 번도 안한 계정만 가능합니다.\n\n🎁 이벤트 기한 : 12.22(화) ~ 소진시까지\n\n원문\n\n#빗썸 #Bithumb",
-          "link": "https://t.me/enjoymyhobby/99233",
-          "ts": "2026-12-23T04:48:02+00:00"
-        },
-        {
-          "text": "최근 크립토 운전수 앤트로픽\n\n앤트로픽이 크립토 관련해서 언급 할때마다 변동성이 어마어마한데 오늘도 지캐시 언급해서 250달러 상승했다가 바로 120달러 빼버리네요\n\n이와 관련해서 jez도 그렇고 앤트로픽이 내부자 거래 거하게 하고 있는거 아니냐는 의혹이 나오는중\n\nhttps://x.com/izebel_eth/status/2135548762001178910?a=gZvwgSGkMz1itVJyTAw&s=46",
-          "link": "https://t.me/enjoymyhobby/99234",
-          "ts": "2026-12-23T05:00:42+00:00"
-        },
-        {
-          "text": "2026년 에어드롭 크립토 용어 정리라고 하는데 정말 틀린 말이 없는 것 같기도 하군요...\n\n#airdrop",
-          "link": "https://t.me/enjoymyhobby/99235",
-          "ts": "2026-12-23T05:48:50+00:00"
-        },
-        {
-          "text": "숏 공격을 받은 것으로 알려진 Aspecta.ai 의 JUMPER 토큰은 포지션 청산만 가능하게 바뀐 후에는 가격이 멈춰있습니다.\n\n#JUMPER",
-          "link": "https://t.me/enjoymyhobby/99236",
-          "ts": "2026-12-23T06:10:47+00:00"
-        },
-        {
-          "text": "📕 반에크, 스테이블코인 준비금 겨냥한 토큰화 머니마켓펀드 출시\n\n✅ 미국 자산운용사 반에크가 22일 토큰화 머니마켓펀드 VLTXX 출시를 발표했습니다. 스테이블코인 발행사와 결제 플랫폼의 현금 관리 수요를 겨냥한 상품입니다.\n\n📂 주요 내용\n🟢 펀드는 현금, 잔존 만기 93일 이하의 미국 국채, 국채를 담보로 한 익일물 환매조건부채권(RP)에 투자합니다.\n🟢 VAULT 토큰 1개는 펀드 지분 1좌를 나타냅니다. 슈퍼스테이트가 이더리움에서 지분 기록과 토큰 발행을 맡고 스테이트스트리트가 기초자산을 수탁합니다.\n🟢 최초 가입 최소 금액은 1,000달러이며 연간 운용보수는 0.20%입니다.\n\n✍ 미국 스테이블코인 준비금 규정 시행을 앞두고, 발행사가 준비금에 활용할 수 있는 국채 중심 펀드의 지분도 블록체인에서 관리할 수 있게 됐습니다.\n\n기사 원문\n\n#반에크 #VLTXX",
-          "link": "https://t.me/enjoymyhobby/99237",
-          "ts": "2026-12-23T06:45:44+00:00"
-        },
-        {
-          "text": "업비트(Upbit) 공지\n[거래] 디아(DIA), 젠레이어(GEN), 네오소울(DNA) 신규 거래지원 안내 \n2026-12-23 15:50:00",
-          "link": "https://t.me/enjoymyhobby/99238",
-          "ts": "2026-12-23T06:50:12+00:00"
-        },
-        {
-          "text": "업비트(Upbit) 공지 [거래] 디아(DIA), 젠레이어(GEN), 네오소울(DNA) 신규 거래지원 안내  2026-12-23 15:50:00",
-          "link": "https://t.me/enjoymyhobby/99239",
-          "ts": "2026-12-23T06:51:08+00:00"
-        },
-        {
-          "text": "📕 코스닥 비트맥스, 보유 비트코인 551.5개 전량 매각 계획\n\n✅ 비트맥스는 보유한 비트코인 551.5개를 거래소에서 나눠 팔고, 대금을 달러 연동 스테이블코인 테더(USDT)로 받기로 했다고 21일 공시했습니다.\n\n📂 주요 내용\n🟢 공시상 매각 기간은 12월 21일부터 31일까지\n🟢 예상 거래액은 약 349억 6,000만 원으로, 2025년 말 연결 자산의 32.62%에 해당합니다. \n🟢 비트맥스는 비트코인 가격 변동에 따른 추가 평가손실 위험을 줄이기 위해 매각을 결정했다고 밝혔습니다.\n\n✍ 메타 플래닛부터 BTC 매도하는 기업들이 점점 많아지는 느낌이네요.\n\n기사 원문 / DART 보러가기\n\n#비트맥스 #비트코인 #USDT #기업공시",
-          "link": "https://t.me/enjoymyhobby/99240",
-          "ts": "2026-12-23T07:12:29+00:00"
-        },
-        {
-          "text": "일본부동산 멸망중\n\n정부가 의도적으로 부동산 가격을 떨어뜨린 영향으로 내년부터 많은 부동산 업체가 파산할 것입니다.\n\n현재 부동산 가격의 하락은 리먼 사태 때보다 더 심하다고 합니다. 금융 위기나 세계 대공황이 일어난 것도 아닌데, 이는 너무나 이례적인 일입니다.\n\n지금은 부동산 가격이 높았던 탓에 그 하락을 보며 ‘잘 됐다’고 생각하는 사람들의 삶도 내년 이후에는 불황이 연쇄적으로 이어지면서 매우 힘들어질 것이라고 생각합니다.\n\n그때쯤이면 사회 전체가 비로소 자신의 문제로 받아들이고, 그런 결과를 초래한 정권에 대한 강한 비판이 나올 것입니다. 이것이 내년에 틀림없이 벌어질 시나리오입니다.\n\n지금의 일본은 가속적으로 불황을 향해 가고 있습니다. 내년에는 그 속도가 더 빨라질 것이라고 생각합니다.\n\nhttps://x.com/misakism13/status/2135533202181874040",
-          "link": "https://t.me/enjoymyhobby/99241",
-          "ts": "2026-12-23T07:55:07+00:00"
-        },
-        {
-          "text": "내 집 마련이 시급한 이유\n\n해외 펀드가 \"서울 원룸\"을 매수하고 있다\n\n1. 한국에만 있는 \"전세제도\"가 줄어들고 \"월세\" 수요가 폭발적으로 늘고 있음.\n\n2. 서울월세 가격은 1년만에 15% 오르고 \"해외 펀드\"들이 돈 냄새를 맡고 달려오는 중.\n\n3. 모건스탠리는 이미 서울 오피스텔 359개를 운영중\n캐나다 국민연금도 \"한국 임대주택\"사업에 뛰어들음.\n\n4. 비슷한 역사를 가진게 \"일본 임대시장\"임.\n\n5. 한국의 민간임대 비중 = 5%, 일본 = 60%수준\n즉, 한국시장은 먼저 잡는 사람이 유리하다는것.\n\n6. 실제로, 전 세계 대도시를 기준으로 \"서울 월세\"는\n한국GDP대비 아직 저렴한 수준임.\n\n결론 : 서울 월세가격은 오르고있고 해외펀드들은\n\"돈 냄새\"를 맡았다.\n\n개인적으로 다른 선진국들과 비교하면 현재의(전세 소멸+월세 업) 현상이 오히려 비정상의 정상화라 생각하는데..\n* 모두가 원하는 땅은 모두가 거주할 수 없음\n* 미국 사람들이 모두 뉴욕 못살고, 일본 사람들이 모두 도쿄에 못살듯이\n\n그러니 빨리 똘똘한 한 채 박아두시길\n\n출처 #경제",
-          "link": "https://t.me/enjoymyhobby/99242",
-          "ts": "2026-12-23T08:44:54+00:00"
-        },
         {
           "text": "✅ 인턴이 가져온 티카 1차 이벤트 안내 (리마인드)\n\n🙈 지난주 수요일부터 시작된 티카의 1차 피드백 이벤트가 아직 진행중입니다!  \n\n📁 상세 내용\n⭐️기간 (1차): 2026년 12월 16일(수) ~ 12월 29일(화)\n⭐️리워드\n    1. 설문 응답자 중 20명 추첨 후 1만원 카카오톡 기프티콘 증정\n    2. (선택) 인터뷰에 참여하시면 5만원 (얼굴 비공개, 20~30분 소요) *아직 자리 있습니다! \n⭐️참여 방법\n    1. 티카에 접속해서 매매할만한 알트 하나 찾기\n    2. 구글 설문조사 응답 (최대 3-4분 소요) \n🆗 티카 바로가기 / 설문조사 바로가기\n\n🔥 티카 주요 기능👇\n⭐️ 돌파 · 눌림목 · 반등 같은 차트 신호가 나온 알트만 모아보는 스크리너\n⭐️ 평소보다 거래대금이 급증한 알트를 국내외 거래소별로 확인\n⭐️ 펀딩비 · 미결제약정 · 청산 등 선물 지표가 튀는 알트\n⭐️ 소셜 언급 및 검색 순위 급등 알트\n인터뷰에 응해주시는 분들은 개별적으로 문자 연락을 드릴 예정입니다. 많은 관심과 참여 부탁드립니다!\n\n🎣 하락장일때 이런 쌀먹... 귀해서 인턴이 가져와봤습니다.\n\n#KOL #EVENT",
           "link": "https://t.me/enjoymyhobby/99243",
@@ -789,14 +679,99 @@
           "text": "빗썸(Bithumb) 공지\n낫코인(NOT) 원화 마켓 추가 \n2026-12-24 10:37:23",
           "link": "https://t.me/enjoymyhobby/99257",
           "ts": "2026-12-24T01:40:58+00:00"
+        },
+        {
+          "text": "코빗(Digital X) 에서 금토큰(RWA) 섹션 새롭게 열렸습니다. 쌀먹만 잘하면 5만원 가까이 보상을 받을수 있으니 한번 시도해보사죠  🪙 이벤트 주요내용 🟢코빗(Digital X) 신규 가입 + 계좌연결 ( 앱에서만 가능 )(방장레퍼럴) 🟢친구초대를 통해 가입하면 추가 5000원 보너스 🟢주차별 퀴즈이벤트 진행 🟢10만원 입금해서 Xaut(금코인) 구매 🟢가입한 본인 레퍼럴로 지인들 가입시켜서 추가적인 리워드 획득 🟢이벤트리 가서 결과 제출  ✍…",
+          "link": "https://t.me/enjoymyhobby/99258",
+          "ts": "2026-12-24T02:08:56+00:00"
+        },
+        {
+          "text": "오늘 저녁 26년 마지막 보름달이자 올해 가장 큰 슈퍼문이 뜬다고하네요",
+          "link": "https://t.me/enjoymyhobby/99259",
+          "ts": "2026-12-24T02:47:08+00:00"
+        },
+        {
+          "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #DIGITALX #KORBIT #AD",
+          "link": "https://t.me/enjoymyhobby/99260",
+          "ts": "2026-12-24T03:14:42+00:00"
+        },
+        {
+          "text": "아스트라로 태국에서 레이디보이를 탐지할수있다는군요..\n\n메모..",
+          "link": "https://t.me/enjoymyhobby/99261",
+          "ts": "2026-12-24T03:20:56+00:00"
+        },
+        {
+          "text": "😂 HSK, 스테이킹 시즌 종료\n\n✅ Hashkey chain 의 $HSK 에 대해 단일 스테이킹 보상을 주던 풀이 종료되어 이제 출금이 가능하다고 합니다.\n\n📕상세내용\n🟢HSK 스테이킹 해제 가능\n🟢조건을 충족한 스테이커들에게 1~3% 로열티 보너스 지급\n\n🌎 요즘 정말 1~3% 도 귀한 시대이긴 한데, $HSK 홀더분이 있을 지 모르겠네요. 혹시 돈을 넣으셨던 분이라면 확인해보시기 바랍니다.\n\n원문\n\n#HSK",
+          "link": "https://t.me/enjoymyhobby/99262",
+          "ts": "2026-12-24T03:39:58+00:00"
+        },
+        {
+          "text": "🔥 바이낸스, 모니터링 태그 확대\n\n🟢BounceBit (BB)\n🟢JOE (JOE)\n🟢MANTRA (MANTRA)\n🟢Ravencoin (RVN)\n🟢Saga (SAGA)\n🟢Xertra (STRAX)\n🟢Tensor (TNSR)\n🟢WAX (WAXP)\n\n모니터링 태그는 업비트의 유의 종목과 같은 것이므로 후에 상장폐지 위험이 있습니다. 포지션이 있으신 분들은 확인해보시기 바랍니다.\n\n#binance",
+          "link": "https://t.me/enjoymyhobby/99263",
+          "ts": "2026-12-24T04:08:37+00:00"
+        },
+        {
+          "text": "✅ Aster x Blackboard Trading Competiton Season 2\n\n😂 PerpDEX Terminal 중 하나인 Blackboard 에서 트레이딩 컴페티션을 진행 중입니다. 현재 꽤나 빈집으로, 이전 상금도 꽤 널널했으니 시간 남는 분들은 참여해보시기 바랍니다.\n\n🚀 기한 : 12.10 ~ 12.31\n🚀 거래량이 많아질수록 상금 풀이 열리는 구조\n🚀 PnL 과 Volume 상금이 따로 배정\n\n😈 저 인턴은 nanotrading 의 후원을 받아 현재 4위에 랭크되어 있습니다. 현명하게 참여하시는 방법 중 하나는 Lighter 와 Blackboard 를 양방으로 해서 Lighter 에서는 수익을, Blackboard 에서는 거래량 대회를 참여하시는 것도 좋아보이네요.\n\n요즘 연말이고 사장님도 바빠서 트레이딩 할 시간이 없지만... 그래도 우승을 향해서!\n\nAster x Blackboard 참여하기\n\n✔️ 본 게시글에는 레퍼럴 링크가 없습니다.\n\n#Aster #Blackboard #Trading",
+          "link": "https://t.me/enjoymyhobby/99264",
+          "ts": "2026-12-24T04:39:58+00:00"
+        },
+        {
+          "text": "👟 StepUP 에서 아이폰(iOS) 베타테스터를 모집합니다.\n\nStepUP 팀에서 아이폰 베타테스터를 모집합니다. 관심이 있으신 분들은 해당 아래 구글폼 링크로 신청해주시면 된다고 합니다. 선정된 100분만 초대할 수 있다고 하며, 지원자가 많아 현재 처리하는 데 좀 걸린다고 하네요.\n\n신청하러가기\n\n⚠️ 선정이 되면 개별 통보 없이 코드와 함께 이메일이 발송될 예정이라고 합니다. 추가로 베타 테스트 기간 중 얻은 재화나 NFT 등은 모두 그대로 이관된다고 하네요.\n\n#StepUP",
+          "link": "https://t.me/enjoymyhobby/99265",
+          "ts": "2026-12-24T05:19:58+00:00"
+        },
+        {
+          "text": "Bitget 에서 VIP 를 위한 선물이 도착했나봅니다. 이 유저는 이상하게 휴지만 있어서 놀랐는데 알고보니 그 안에 바우처가 있었다고 하네요.\n\n연말에는 거래소에서 VIP 선물을 많이 뿌리기도 합니다. 받으시는 분들 부럽습니다!\n\n#VIP",
+          "link": "https://t.me/enjoymyhobby/99266",
+          "ts": "2026-12-24T05:58:58+00:00"
+        },
+        {
+          "text": "취미생활방과 협업했었던 Minara.ai 에서 시드 사용자를 모집하고 있습니다. 관심있으신분들은 신청해보시기바랍니다.\n\n원문\n\n#minara",
+          "link": "https://t.me/enjoymyhobby/99267",
+          "ts": "2026-12-24T07:09:07+00:00"
+        },
+        {
+          "text": "업비트(Upbit) 공지\n[거래] 이니시아(INIT) 거래지원 종료 안내 (1/25 15:00) \n2026-12-24 16:00:02",
+          "link": "https://t.me/enjoymyhobby/99268",
+          "ts": "2026-12-24T07:31:10+00:00"
+        },
+        {
+          "text": "업비트(Upbit) 공지 [거래] 이니시아(INIT) 거래지원 종료 안내 (1/25 15:00)  2026-12-24 16:00:02",
+          "link": "https://t.me/enjoymyhobby/99269",
+          "ts": "2026-12-24T07:32:21+00:00"
+        },
+        {
+          "text": "🚀 코박(CBK) x LBank, 크리스마스 기념 70,000 USDT 규모 이벤트 진행\n\n✅ 코박(Cobak)이 글로벌 가상자산 거래소 LBank와 함께 크리스마스를 기념하여 총 70,000 USDT 규모의 트레이딩 이벤트를 진행합니다.\n\n📂 이벤트 주요내용\n🟢총 리워드 풀 70,000 USDT\n🟢일일 거래량에 따른 리워드 지급\n🟢누적 거래량에 따른 추가 보너스\n🟢이벤트 대상 거래량은 LBank VIP 등급 산정에도 반영\n🟢LBANK VIP 는 등급에 따라 월 최대 3,200 USDT 상당의 미스터리박스 에어드랍\n\n✍연말을 맞아 코박이 LBank와 함께 CBK 홀더 및 트레이더를 대상으로 리워드 캠페인을 진행하네요.  \n\n이벤트 페이지\n\n#CBK #LBANK #KOL",
+          "link": "https://t.me/enjoymyhobby/99270",
+          "ts": "2026-12-24T07:32:35+00:00"
+        },
+        {
+          "text": "🍪 Reya Agentic, 트위터 게시글 기반 AI 자동매매 기능 출시\n\n✅ Reya가 AI 에이전트를 활용해 특정 트위터(X) 계정의 게시글을 실시간으로 분석하고, 설정한 조건에 따라 자동으로 롱·숏 포지션을 진입하는 기능을 출시했습니다.\n\n📂자동매매 작동 방식\n🟢모니터링할 트위터 계정 선택\n🟢해당 계정의 게시글을 판단할 질문 설정\n🟢AI가 새로운 게시글을 0~100점으로 평가\n🟢설정한 점수 조건 충족 시 자동매매 실행\n🟢KOL들의 매매지표를 활용할 수있음\n\n실제 자금을 투입하기 전 모의거래를 통해 전략을 검증할 수 있으며, 설정한 최대 손실 한도에 도달하면 모든 포지션을 종료한다고 하네요.\n\n✍ 크립토 시장은 트럼프나 주요 인물들의 발언에 민감하게 반응하는 만큼, 이러한 AI 자동매매 서비스가 앞으로 얼마나 발전할지 지켜볼만할것으로 보이네요.\n\n#REYA #KOL",
+          "link": "https://t.me/enjoymyhobby/99271",
+          "ts": "2026-12-24T07:44:18+00:00"
+        },
+        {
+          "text": "☢️ 비트코인 대비 절반의 변동성을 기록한 Strive 우선주 SATA\n\n📂연초 대비 총수익률(YTD)\n🟢SATA : -5.7%\n🟢비트코인 : -45.2%\n🟢ASST : -26.8%\n\n흥미로운 점은 비트코인이 올해 45.2%의 마이너스 수익률을 기록한 가운데, 스트라이브의 우선주인 SATA는 배당금 재투자를 포함해 -5.7%의 수익률을 기록했다는 점\n\n비트코인 재무전략 기업들이 단순히 비트코인을 매집하는 것을 넘어, 투자자들의 위험 선호도에 따라 다양한 금융상품을 제공하는 방향으로 발전하고 있는 모습입니다.\n\n트위터\n\n#BTC",
+          "link": "https://t.me/enjoymyhobby/99272",
+          "ts": "2026-12-24T07:52:52+00:00"
+        },
+        {
+          "text": "🤍 톰 리, 비트마인 주가 폭락에도 1.88억 달러 규모 보상 패키지 논란 해명\n\n✅ 이더리움 재무전략 기업 비트마인(BitMine)의 회장 톰 리가 CNBC 인터뷰를 통해 최근 논란이 되고 있는 1억 8,800만 달러 규모의 보상 패키지에 대해 해명했습니다.\n\n📂 톰 리의 보상 패키지\n🟢현금 보상 : 3,300만 달러\n🟢주식 보상 : 1억 5,500만 달러\n🟢전체 보상의 75%는 성과 연동형\n5년에 걸쳐 지급되는 구조\n🟢초기 연간 매출 2억 달러 이상 달성\n🟢5년 차 연간 매출 5억 달러 달성\n🟢일부 보상을 받기 위해서는 주가 125달러 돌파 필요\n\n현재 비트마인의 주가가 13달러정도라는 점을 고려하면 약 10배정도 상승해야함\n\n또한 이사회가 설계한것이며 성과제이기 때문에 성과에 도달하지못하면 받지못함\n\n#ETH #톰리 #BMNR",
+          "link": "https://t.me/enjoymyhobby/99273",
+          "ts": "2026-12-24T08:42:09+00:00"
+        },
+        {
+          "text": "구글에서 2026년 가장 실용적인 프롬포트 70가지를 공개했습니다. AI 기업의 최선두에 있는 구글인만큼 관심있으신분들 확인해보시기 바랍니다.\n\n링크\n\n#AI",
+          "link": "https://t.me/enjoymyhobby/99274",
+          "ts": "2026-12-24T08:45:45+00:00"
+        },
+        {
+          "text": "다들 예상하셨겠지만 이니시아는 3연해킹을 당했습니다. 한 번만 당해도 상장 폐지인데, 3번이니 어찌보면 당연한 결과군요.  #INIT",
+          "link": "https://t.me/enjoymyhobby/99275",
+          "ts": "2026-12-24T08:53:57+00:00"
         }
       ],
       "PaguInfo 파구정보 (DeFi Info)": [
-        {
-          "text": "크리스마스를 맞아 PendleLoop의 수수료 무료 혜택이 모든 상품으로 확대되었습니다. 🎄\n\n기존 비PT 자산에 적용되던 수수료 면제 혜택을 이제 PT 루핑과 레버리지 거래에서도 이용할 수 있습니다.\n\n수수료 면제 대상\n• Loop to Earn: PT 및 비PT 자산을 활용한 루핑 전략\n• 레버리지 거래: BTC 등 암호화폐부터 테슬라(TSLA), 엔비디아(NVDA) 등 주식까지 롱·숏 포지션 지원\n\n이번 PendleLoop 수수료 무료 혜택은 최소 6개월간 유지될 예정입니다.\n\nhttps://x.com/pendle_fi/status/2134874909642039405",
-          "link": "https://t.me/pgyinfo/15580",
-          "ts": "2026-12-23T02:30:38+00:00"
-        },
         {
           "text": "업비트(Upbit) 공지\n[거래] 제로지(0G) 거래 유의 종목 지정 기간 연장 안내",
           "link": "https://t.me/pgyinfo/15581",
@@ -836,175 +811,280 @@
           "text": "[PerpDEX] Hibachi  지갑 로그인은 계정 방식으로 대체하고, 모든 계정에 KYB/KYC를 적용합니다. 은행 계좌·지갑·커스터디 업체를 통해 자금을 입금할 수 있게 됩니다. 새 저지연 API를 도입하고, FIX는 1분기에 추가할 예정입니다. 다음 로드맵에는 현물 외환 거래, 통화쌍 확대, 프라임 브로커 연동이 포함됩니다.  출처 · ☆ 8/10",
           "link": "https://t.me/pgyinfo/15588",
           "ts": "2026-12-23T13:28:44+00:00"
+        },
+        {
+          "text": "🏟 TopNod 하이퍼리퀴드 트레이딩 대회 시즌 4, 진행 중\n\nTopNod 지갑 앱에서 하이퍼리퀴드 무기한 선물을 바로 거래하고,\n거래량 순위로 최대 30,000 USDC를 나눠 갖는 대회입니다.\n\n━━━━━━━━━━\n🏆 대회 요약\n📅 12/18(금) 17:00 ~ 1/3(일) 17:00 (KST)\n💰 기본 상금 20,000 USDC\n📈 전체 거래량 $60M 달성 시 30,000 USDC로 확대\n👥 거래량 상위 60명 보상\n\n🥇 기본 상금 기준\n1등 4,000 / 2등 2,680 / 3등 1,680 USDC\n60등까지 최소 50 USDC\n\n━━━━━━━━━━\n✅ 참여 방법\n1️⃣ TopNod 앱 설치 (초대코드: TMO1_5TKV9BV46)\n2️⃣ 앱 안 하이퍼리퀴드 이벤트 페이지에서 참가 등록\n3️⃣ 앱에서 하이퍼리퀴드 무기한 선물 거래\n\n⚠️ 꼭 확인하세요\n· 등록한 뒤의 거래만 집계됩니다. 등록부터 하세요\n· 최소 거래량 $100, 포지션 종료 1회 이상이어야 상금 대상\n· TopNod 앱에서 연 거래만 인정\n\n🔗 대회 페이지: https://topnod.com/activity/trading-competition\n\n레버리지 거래는 원금 손실 위험이 큽니다. 무리한 볼륨 경쟁은 피하세요.\n\n🎟 초대코드: TMO1_5TKV9BV46\n🎟 초대링크\n\n#KOL",
+          "link": "https://t.me/pgyinfo/15589",
+          "ts": "2026-12-24T09:42:00+00:00"
         }
       ],
       "Pow's Gem Calls": [
         {
-          "text": "This is a pretty good update for callouts + clarity among payouts",
-          "link": "https://t.me/PowsGemCalls/49736",
-          "ts": "2026-12-23T00:06:24+00:00"
+          "text": "I'm not encouraging you to start trading perps or any market you don't understand \n\nNor am I pretending that I am some market wizard who understands all of this shit, cause I don't \n\nI am simply encouraging to get out of your comfort zone a little bit and consume as much infomration about the market as you can \n\nTimes are only going to get weirder and trading is only going to get bigger",
+          "link": "https://t.me/PowsGemCalls/49748",
+          "ts": "2026-12-24T05:55:05+00:00"
         },
         {
-          "text": "This is true ^",
-          "link": "https://t.me/PowsGemCalls/49739",
-          "ts": "2026-12-23T00:55:37+00:00"
+          "text": "This is what I am doing atm, firing bullets and holding some ones where I can possibly stomach for higher\n\nMany will miss, some will work out, some are longer holders than others, some are just scalps/playing vol \n\nSame with perps, if I see a potential setup I will place a clear inval for MY trade setup that I liked and took, not for just mindlessly following.",
+          "link": "https://t.me/PowsGemCalls/49749",
+          "ts": "2026-12-24T05:56:16+00:00"
         },
         {
-          "text": "$NOTE (Notecoin) , paired with ZEC  I thought the narrative was pretty straight forward and so I bought it https://pump.fun/c/f3068416-b71d-44eb-90d8-06e00288e3cc/traderpow",
-          "link": "https://t.me/PowsGemCalls/49740",
-          "ts": "2026-12-23T01:00:09+00:00"
+          "text": "It had failed to clear 0.0028~ as mentioned, however I had just shared it here so felt bad if were to close right then and there. The sharp decline there after 30 mins. Will act accordingly for future",
+          "link": "https://t.me/PowsGemCalls/49750",
+          "ts": "2026-12-24T07:16:26+00:00"
         },
         {
-          "text": "The vibes of opportunity are coming back, but it is far from \"being so back\" IMHO\n\nI don't think it'll be a V-Reversal, but it does  give a breath of fresher air as we near EOY + finish up holidays.",
-          "link": "https://t.me/PowsGemCalls/49742",
-          "ts": "2026-12-23T01:09:59+00:00"
+          "text": "S/L hit, basically gave back my P from Ant short that I had done just before longing Pump so could be worse.",
+          "link": "https://t.me/PowsGemCalls/49751",
+          "ts": "2026-12-24T07:21:52+00:00"
         },
         {
-          "text": "I am currently long $PUMP   https://pump.fun/c/ec925ba0-0ddd-4c34-b03e-888444b62300/traderpow",
-          "link": "https://t.me/PowsGemCalls/49743",
-          "ts": "2026-12-23T01:10:30+00:00"
+          "text": "The issue is not the launchpad maybe entirely, it is the participants themselves",
+          "link": "https://t.me/PowsGemCalls/49754",
+          "ts": "2026-12-24T07:39:25+00:00"
         },
         {
-          "text": "Still in my Pump long however trying to think if it would be better in waiting after holidays and such to re-open for a more liquid market than choppy holiday special.",
-          "link": "https://t.me/PowsGemCalls/49744",
-          "ts": "2026-12-23T01:51:16+00:00"
+          "text": "Been that way for a long time",
+          "link": "https://t.me/PowsGemCalls/49755",
+          "ts": "2026-12-24T07:39:35+00:00"
         },
         {
-          "text": "Will look back after holidays to re-long after the fact or not!",
-          "link": "https://t.me/PowsGemCalls/49745",
-          "ts": "2026-12-23T01:51:32+00:00"
+          "text": "I also aped into $NOVA today as I recognized Bizzy and Co's efforts here: https://x.com/nova_popstar/status/2135391911980437629",
+          "link": "https://t.me/PowsGemCalls/49756",
+          "ts": "2026-12-24T07:56:03+00:00"
         },
         {
-          "text": "First to clear above .0028~0.0029, major room to reclaim above .0033~ onward",
-          "link": "https://t.me/PowsGemCalls/49747",
-          "ts": "2026-12-23T01:57:36+00:00"
+          "text": "I tried a lot of coins with him in it and loss on almost every single one tbh LMAO I am looking to win w/ him obv but I do see the angle where NOVA's songs do get viral enough and grow bigger as it goes on",
+          "link": "https://t.me/PowsGemCalls/49757",
+          "ts": "2026-12-24T07:57:08+00:00"
+        },
+        {
+          "text": "I tried a lot of coins with him in it and loss on almost every single one tbh LMAO I am looking to win w/ him obv but I do see the angle where NOVA's songs do get viral enough and grow bigger as it goes on",
+          "link": "https://t.me/PowsGemCalls/49758",
+          "ts": "2026-12-24T07:57:19+00:00"
+        },
+        {
+          "text": "It's been out for 2 weeks now, FREQUENT volatile spots (legit many -90%'s lol) however managed to hit ATH just last week at 700k~",
+          "link": "https://t.me/PowsGemCalls/49760",
+          "ts": "2026-12-24T07:58:53+00:00"
+        },
+        {
+          "text": "Don't really think anythings changed fundamentally (?) so tried the -80% dip around 175k~",
+          "link": "https://t.me/PowsGemCalls/49761",
+          "ts": "2026-12-24T07:59:17+00:00"
+        },
+        {
+          "text": "I also topped up on officenoun but I truly don't know if that is just AI slop or just something ppl don't respect (yet) cuz it is low (?) so I will just hodl it for now\n\nhttps://fomo.family/tokens/solana/8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu?r=traderpow",
+          "link": "https://t.me/PowsGemCalls/49762",
+          "ts": "2026-12-24T07:59:59+00:00"
+        },
+        {
+          "text": "Reaped my SEND bag as I didn't want to \"TIME\" perfectly the pico bottom of \"mainnet season\" and just stick to what could potentially work when ETH gets level-headed among the rest again (maybe if vitalik is the goat in ppls eyes again)",
+          "link": "https://t.me/PowsGemCalls/49763",
+          "ts": "2026-12-24T08:00:42+00:00"
+        },
+        {
+          "text": "VVV is also ATH atm",
+          "link": "https://t.me/PowsGemCalls/49764",
+          "ts": "2026-12-24T08:02:03+00:00"
+        },
+        {
+          "text": "VVV is also ATH atm",
+          "link": "https://t.me/PowsGemCalls/49765",
+          "ts": "2026-12-24T08:02:29+00:00"
+        },
+        {
+          "text": "The idea is parking in enough coins that have the potential to go thru expansion.exe mode",
+          "link": "https://t.me/PowsGemCalls/49766",
+          "ts": "2026-12-24T08:02:41+00:00"
+        },
+        {
+          "text": "A good example of that, with patience, was $SKYNET",
+          "link": "https://t.me/PowsGemCalls/49767",
+          "ts": "2026-12-24T08:02:53+00:00"
+        },
+        {
+          "text": "A good example of that, with patience, was $SKYNET",
+          "link": "https://t.me/PowsGemCalls/49768",
+          "ts": "2026-12-24T08:03:22+00:00"
+        },
+        {
+          "text": "3 MONTHS ?",
+          "link": "https://t.me/PowsGemCalls/49769",
+          "ts": "2026-12-24T08:03:29+00:00"
+        },
+        {
+          "text": "Yes, not many have the balls to hold that long in this bear, esp have conviction to that extent. Many will try to just play the vol and \"time\" the breakout ATH blast (local blast to new ATHs)",
+          "link": "https://t.me/PowsGemCalls/49770",
+          "ts": "2026-12-24T08:04:03+00:00"
+        },
+        {
+          "text": "I yearn for those times and I do think times are slowly trickling better and better via ceilings. \n\nStay long enough in the game and you'll eventually hit your ones and compound",
+          "link": "https://t.me/PowsGemCalls/49771",
+          "ts": "2026-12-24T08:04:40+00:00"
+        },
+        {
+          "text": "Also wouldn't it be hilarious to see majors pump in the short term after the fact (last 3 days) of the timeline ridiculing Tom Lee hard(er) again",
+          "link": "https://t.me/PowsGemCalls/49772",
+          "ts": "2026-12-24T08:06:00+00:00"
+        },
+        {
+          "text": "Those are my thoughts and positions ATM. I will keep tabs on others to talk about that catches my eye if any",
+          "link": "https://t.me/PowsGemCalls/49773",
+          "ts": "2026-12-24T08:06:38+00:00"
+        },
+        {
+          "text": "In the mean time, enjoy the holidays and start planning what goals you want to achieve (realistic + far off one) to keep it pushin '27 onward.\n\nCheers, and as always thank you to whoever continues to read my market thoughts in my journal here. \n\nAs another note via PS:",
+          "link": "https://t.me/PowsGemCalls/49774",
+          "ts": "2026-12-24T08:07:49+00:00"
+        },
+        {
+          "text": "If your whole thesis is bc I bought entirely (aside from borrowing conviction), I will make sure to dump on you and I will not feel bad about it. Quit that bull shit, thank you https://x.com/traderpow/status/2010907289633579516",
+          "link": "https://t.me/PowsGemCalls/49775",
+          "ts": "2026-12-24T08:08:15+00:00"
+        },
+        {
+          "text": "I do not want your paid deal offers, nor will EVER ask you for money. I will NEVER make a coin NOR support one OF me. I DO NOT have any TELEGRAM ADS EITHER, THIS IS MY ONLY CHANNEL ASIDE FROM DEGEN CAMP.\n\nNO EGO, BUT I LITERALLY DO NOT CHECK DMS ANYMORE BC IT ISN'T WORTH IT ANYMORE TOO MUCH SPAM, I WILL NEVER DM YOU.\n\nIt's time to lock in IMO, you'll be seeing us onchain. \n\nSOCIALS:\n\nx - https://twitter.com/traderpow",
+          "link": "https://t.me/PowsGemCalls/49776",
+          "ts": "2026-12-24T08:09:15+00:00"
+        },
+        {
+          "text": "If your whole thesis is bc I bought entirely (aside from borrowing conviction), I will make sure to dump on you and I will not feel bad about it. Quit that bull shit, thank you https://x.com/traderpow/status/2010907289633579516",
+          "link": "https://t.me/PowsGemCalls/49777",
+          "ts": "2026-12-24T08:11:14+00:00"
+        },
+        {
+          "text": "How can you say it is for the meme but 99% of the participants bought bc of \"the person's pull?\"",
+          "link": "https://t.me/PowsGemCalls/49778",
+          "ts": "2026-12-24T08:11:40+00:00"
+        },
+        {
+          "text": "What about the meme itself?",
+          "link": "https://t.me/PowsGemCalls/49779",
+          "ts": "2026-12-24T08:11:48+00:00"
+        },
+        {
+          "text": "That is what I've been finding in common with the \"runners\" ppl aim to play in the short term and then get mad for why the p/a moves as it is.",
+          "link": "https://t.me/PowsGemCalls/49780",
+          "ts": "2026-12-24T08:12:09+00:00"
+        },
+        {
+          "text": "The issue is not the launchpad maybe entirely, it is the participants themselves",
+          "link": "https://t.me/PowsGemCalls/49781",
+          "ts": "2026-12-24T08:12:29+00:00"
+        },
+        {
+          "text": "Anywho",
+          "link": "https://t.me/PowsGemCalls/49782",
+          "ts": "2026-12-24T08:15:58+00:00"
+        },
+        {
+          "text": "In the mean time, enjoy the holidays and start planning what goals you want to achieve (realistic + far off one) to keep it pushin '27 onward.\n\nCheers, and as always thank you to whoever continues to read my market thoughts in my journal here.",
+          "link": "https://t.me/PowsGemCalls/49783",
+          "ts": "2026-12-24T08:16:17+00:00"
         }
       ],
       "에어드랍코리아 (Airdropkorea)": [
         {
-          "text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH  *REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL  *ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\"…",
-          "link": "https://t.me/airdrop_kor/21889",
-          "ts": "2026-12-23T00:48:53+00:00"
-        },
-        {
-          "text": "$DIA, $GEN, $DNA listed on Upbit spot・",
-          "link": "https://t.me/airdrop_kor/21890",
-          "ts": "2026-12-23T06:50:32+00:00"
-        },
-        {
-          "text": "🪂FLOP 첫 마이너 블록 보상 지급\n\n첫 마이너 보상이 마이너 2,069개 지갑에 총 622만 테스트 FLOP 지급\n\n최고많이 받은지갑: 43,043 FLOP\n중간값: 535 FLOP\n• 상위 10%가 전체 보상의 57% 수령\n\n저도 4800개 가량 받았네요. 다음 블록보상은 12월 24일 오전 9시정도고, 테스트넷 마감은 60일 가량 남았습니다.\n\n아서헤이즈 믿고 마이너만 해보고 있음 에이전트는 동남아 중국 친구들 때문에 못 할 것 같아요. 저도 4800개 가량 받았고 테스트넷 마감은 60일 가량 남았습니다.",
-          "link": "https://t.me/airdrop_kor/21891",
-          "ts": "2026-12-23T07:28:39+00:00"
-        },
-        {
-          "text": "📌빗썸 공지\n디그리드에이아이(DGAI) 원화 마켓 추가\n\n@theddari_notice",
-          "link": "https://t.me/airdrop_kor/21892",
-          "ts": "2026-12-23T07:58:26+00:00"
-        },
-        {
           "text": "Jumper $JUMP, TGE 연기\n\n2027년 1분기로 TGE 연기\n\nhttps://x.com/zord4n/status/2135722097166913773",
           "link": "https://t.me/airdrop_kor/21893",
           "ts": "2026-12-23T13:38:49+00:00"
+        },
+        {
+          "text": "지금 추론메타가 대부분 잘가는데 \n\n솔직히 DEX불장이 온다면 추론 DEX쪽으로 올텐데 \n대부분 토큰처리량으로 쉴링 + 미래가치 다땡겨오고있는데\n토큰처리량 90%이상이 오픈웨이트 모델로 마진은 0에 수렴한단말이죠 \n\n토큰가격은 여기서 소셜트레이딩으로 더 올릴 수는 있는데 만약 빅스피커들이 마진을 다루기시작한다면 좀 힘들지않을까 싶어요\n\n추론쪽은 잘못타면 탈출을 절대못할거같기도하고 하고 여기서 상방이 얼마나 더열려있을지는 모르겠으나 아래 3개빼고는 못탈거같아요 \n\n1. Venice ($VVV) : 27년 중후반이면 순디플레이션이 될거같고 크립토뿐아니라 web2에서도 명확한 PMF를 구축했기때문에 솔직히 27년에 50~100불은 가지않을까싶어요 \n\n2. Surplus ($SURPLUS) : 최근 V2 마이그레이션 이후 리스크는 단하나인거같아요 오너리스크 = 언제든 풀릴 수 있는 팀물량 35%와 예비 물량 15% 이거빼고는 이제 Fee 스위치를 켜고 바이백 + 소각 전환한다면 상방은 열려있다고 생각해요 Emission이 없기때문에\n이정도 성장속도라면 업비트 원상도 가능할거라 생각해요 \n\n하지만 Surplus는 할인된 추론을 사고파는 마켓플레이스라는점, 사업의 한계가 명확해요 여기서 사업확장이 일어나지않는다면 저도 펀더멘탈은 약해질거같아요\n\n3. Phala ($PHA) : Phala는 오너리스크가 가장큰데 KOL들이 반드시 Phala를 밀어줄거라생각해요 이유는 프라이빗 추론이 어쩔 수 없이 계속 언급될거에요 \n\n프라이버시는 크립토의 본질이고 프런티어와 다양한 추론 사업에서도 프라이버시 기능을 계속 넣고있어요 온체인 프라이빗 추론메타에서는 Phala + Near Cloud가 TEE 공급처로 독점수준으로 운영중이기떄문에 Phala의 상방도 열려있다고 생각해요 \n\n물량도 거의 다풀렸고 팀이 소셜드라이빙만 잘해줘도 상승은 쉬울거라 생각해요\n\n(단기간 트레이딩을 한다면) \n1. ANTS , ORBIO, DOTS , AEON : 이정도 일거같은데 솔직히 잘못물리면 탈출못할거라고 생각해요 \n\n크립토에는 주식과 같은 펀더멘탈을 가져다 대고있기때문에 마진(+바이백,소각)이 어쩔 수 없이 계속 언급될거라생각해요 제가 틀릴 수도있지만 리스크가 너무 커보여요\n\n최근 토큰처리량 기준 프로젝트들을 많이넣어놨어요 확인해보시면 좋을거같네요 : https://patiencegame.xyz/desk/deai-inference\n\nArcium은 팀이 의도적으로 토큰처리량 펌핑을 시킨거같고 Dolphin도 제가알기론 마진이 거의없는 테스트 비슷한걸로 알고있어요",
+          "link": "https://t.me/airdrop_kor/21894",
+          "ts": "2026-12-24T07:06:41+00:00"
+        },
+        {
+          "text": "☺️ARCUS 포인트 분배\n\n볼륨이 많이 줄어서 그런가 이번주는 볼륨에 많이 준거 같아요. 대회 상금이랑 포인트까지 하면 잘 캔듯?\n\nDYDX 이후로 볼륨 반토막\n• 12/10 주간 거래량 $2.04B\n• 12/24 주간 거래량 $1.07B",
+          "link": "https://t.me/airdrop_kor/21895",
+          "ts": "2026-12-24T08:25:42+00:00"
+        },
+        {
+          "text": "🥇디지털엑스 (구 코빗) 총 7,000만원 상당 금토큰 이벤트!\n\n디지털엑스(구 코빗)에서 RWA 섹션 오픈 기념으로 골드 위크 챌린지 진행한다고하네요. 팍스골드(PAXG)랑 테더골드(XAUT)를 대상으로 2주 동안 이벤트 4개가 열립니다.\n\n주차별 일정\n• 1주차 PAXG → 12/24 오전 11시 ~ 12/30 밤 11시 59분\n• 2주차 XAUT → 12/31 오전 11시 ~ 1/6 밤 11시 59분\n※ 한국시간 기준\n\n참여하려면 KYC + 신한은행 계좌 연동 + 마케팅 수신 전체 동의하고, 공지에서 ‘이벤트 참여하기’까지 눌러야 합니다.\n\n공식 공지·이벤트 참여하기",
+          "link": "https://t.me/airdrop_kor/21896",
+          "ts": "2026-12-24T09:08:08+00:00"
+        },
+        {
+          "text": "지금 참여할수 잇는건\n\n퀴즈랑 럭키드로우 남았습니다.\n• XAUT 선착순 3만원 이벤트는 끝\n\n퀴즈 → 주차별 5,000명 추첨, 2,000원 상당 금토큰\n• 해당 주차 퀴즈 정답 제출하면 응모됨.(댓글에 달아둘게요)\n\n럭키드로우 → 주차별 5명 추첨, 100만원 상당 금토큰\n• 퀴즈 정답 제출하고 해당 금토큰 10만원 이상 순입금 + 매수·매도 합산 10만원 이상 거래하면 됩니다.\n\n• PAXG → 12/30까지\n• XAUT → 12/31 오전 11시부터 1/6까지\n※ 한국시간, 종료는 밤 11시 59분\n\nKYC·신한은행 계좌 연동·마케팅 전체 동의하고 공지의 ‘이벤트 참여하기’도 꼭 누르세요. \n\n가입링크로 가입먼저!",
+          "link": "https://t.me/airdrop_kor/21897",
+          "ts": "2026-12-24T09:08:19+00:00"
+        },
+        {
+          "text": "🥇럭키드로우는 당첨되면 100만원이길래 참여완료\n\n순입금 + 매수·매도 합산 10만원 이상 거래\n\n바이낸스에서 그냥 PAXG 매수하고 디지털엑스 입금하고 팔면 응모완!\n\n생각보다 경쟁률 낮을 것 같은데 100만원 받고싶습니다 \n\n1. 가입링크 (레퍼럴)\n2. 이벤트 참여하기 클릭하고 참여\n\n마침 코빗에 있던 17만원도 찾았어요. 로그인이라도 해보시길 까먹은 돈찾기",
+          "link": "https://t.me/airdrop_kor/21898",
+          "ts": "2026-12-24T09:22:10+00:00"
+        },
+        {
+          "text": "☺️ARCUS 포인트 분배  볼륨이 많이 줄어서 그런가 이번주는 볼륨에 많이 준거 같아요. 대회 상금이랑 포인트까지 하면 잘 캔듯?  DYDX 이후로 볼륨 반토막 • 12/10 주간 거래량 $2.04B • 12/24 주간 거래량 $1.07B",
+          "link": "https://t.me/airdrop_kor/21899",
+          "ts": "2026-12-24T09:29:52+00:00"
         }
       ],
       "폐지줍는 츄카피": [
         {
-          "text": "☕️ 토스 크리스마스 선물 받기 이벤트\n\n🎁 랜덤 페이스 페이스 쿠폰 또는 포인트 등 (전원증정)\n\n1️⃣ 토스 이벤트페이지로 들어가서 선물받기를 눌러주세요\n2️⃣ 최대 30개까지 받을 수 있으며 하루에 1개씩 사용 가능해요\n\n✅ 카카오톡으로 친구에게 공유할 때 마다 추가 기회를 받을 수 있어요\n\n🕗 ~ 재고 소진시 까지\n⭐️ 경품발송 : 즉시 제공",
-          "link": "https://t.me/chukapikachu/12734",
-          "ts": "2026-12-23T01:35:18+00:00"
-        },
-        {
-          "text": "🍀 캐치테이블 트리 카드 공유 이벤트\n\n🎁 경품목록\n🔘 투썸 아메리카노 (1,000명)\n🔘 홀 케이크 (50명)\n\n1️⃣ 캐치테이블 이벤트페이지로 들어가서 트리 카드를 확인 후 친구에게 공유하면 응모완료!\n2️⃣ 공유 후 방문까지 완료하면 케이크에 도전할 수 있어요\n\n🕗 ~ 12/31\n⭐️ 경품발송 : 01/11",
-          "link": "https://t.me/chukapikachu/12735",
-          "ts": "2026-12-23T01:50:14+00:00"
-        },
-        {
-          "text": "🍀 스트로 신규 회원가입 이벤트\n\n🎁 1,200 포인트 (선착순 5,000명)\n\n1️⃣ 스트로앱을 설치 후 회원가입을 진행해주세요 (+1,000 포인트)\n2️⃣ 가입시 초대코드를 입력하면 추가로 200 포인트를 더 받을 수 있어요 (코드 = 98XF2M9Z)\n\n✅ 포인트는 현금처럼 사용 가능하며 가격에 맞춰서 기프티콘을 구매할 수 있어요 (커피, 편의점 상품권, 간식 등등)\n\n🕗 ~ 선착순 5,000명\n⭐️ 경품발송 : 즉시 제공",
-          "link": "https://t.me/chukapikachu/12736",
-          "ts": "2026-12-23T02:11:32+00:00"
-        },
-        {
-          "text": "✏️ 최근 몇 일 정도 귀차니즘 때문에 모음을 잘 챙기지 못햇지만 그래도 매일마다 500원 정도 현금으로 챙겨주는 모음이 효자네요\n\n어차피 하는거 댓글도 5개 후다닥 달고 전부 챙기고있어요\n\n😉 모음 시작하기 (신규유저는 1만원 지급 / 31일 종료 예정)",
-          "link": "https://t.me/chukapikachu/12737",
-          "ts": "2026-12-23T02:20:52+00:00"
-        },
-        {
-          "text": "🍀 KB PAY 1+2 혜택 이벤트\n\n🎁 경품목록\n🔘 던킨 상품권 1만원 + GS25 상품권 2만원 (606명)\n🔘 다이소 상품권 1만원 + 올리브영 상품권 2만원 (606명)\n\n1️⃣ KB PAY 이벤트페이지로 들어가서 원하는 혜택을 선택하고 응모하기 버튼을 눌러주시면 참여완료\n\n✅ 참여 난이도 ⭐️ ⭐️⭐️⭐️⭐️(약 10초 소요)\n\n🕗 ~ 01/31\n⭐️ 경품발송 : 02/26 이내",
-          "link": "https://t.me/chukapikachu/12738",
-          "ts": "2026-12-23T02:34:44+00:00"
-        },
-        {
-          "text": "✏️ 잠시 후 케이뱅크 퀴즈가 진행될 예정이에요\n\n함께 참여하실분들은 고고..!\n\n😉 폐지줍는 츄카피 오픈톡방",
-          "link": "https://t.me/chukapikachu/12739",
-          "ts": "2026-12-23T03:23:17+00:00"
-        },
-        {
-          "text": "✏️ 퀴즈를 1개 놓쳐서 살짝 적게 들어왓지만 그래도 현금 보상은 언제나 좋네요\n\n2주뒤에 다시 고고!",
-          "link": "https://t.me/chukapikachu/12740",
-          "ts": "2026-12-23T03:56:28+00:00"
-        },
-        {
-          "text": "🍀 새로운 무료 채굴 프로젝트 Kin Network\n\n📝 얼마전에 새로 시작한 Aivon 처럼 요고도 일단 큰 기대없이 초반이라서 초기 참여해보려고해요\n\n😉 KIN Network 시작하기 (@chukapi 입력시 추가 보상 받을 수 있어요)\n\n❔ 핵심 포인트\n🔘 6시간 마다 채굴 버튼 누를 수 있어요\n🔘 27년 8월 채굴 종료 예정\n🔘 미션을 통해서 추가 채굴 가능해요\n🔘 $KYN 토큰을 채굴해요\n\n✏️ 추후에 용돈이 되어 돌아올지 아직 알 수 없지만 초기 진입 도전해보실분들은 고고!",
-          "link": "https://t.me/chukapikachu/12741",
-          "ts": "2026-12-23T04:05:40+00:00"
-        },
-        {
-          "text": "✏️ 토스 안정식당 시즌 1 상품이 카카오톡 메세지로 들어오고있는 것 같아요\n\n참여하신분들 체크!",
-          "link": "https://t.me/chukapikachu/12742",
-          "ts": "2026-12-23T06:28:30+00:00"
-        },
-        {
-          "text": "🍀 SOL ETF 신규 상장 기념 퀴즈 이벤트\n\n🎁 메가커피 아메리카노 (500명)\n\n1️⃣ 네이버 폼으로 들어가서 퀴즈를 풀어주시면 참여완료\n2️⃣ 정답 = 1번\n\n✅ 참여 난이도 ⭐️ ⭐️⭐️⭐️⭐️(약 30초 소요)\n\n🕗 ~ 12/31\n⭐️ 당첨자 발표 : 01/15",
-          "link": "https://t.me/chukapikachu/12743",
-          "ts": "2026-12-23T06:52:29+00:00"
-        },
-        {
-          "text": "🍀 선착순 집품 산타 선물 쌓기 이벤트  🎁 네이버 페이 1만원 (선착순)  1️⃣ 집품 이벤트페이지로 들어가서 선물쌓기 미니게임에 참여할 수 있어요 2️⃣ 총 37개의 선물상자를 쌓으면되는데, 카카오톡 친구에게 공유하거나 친구가 링크로 들어오면 추가 기회를 받을 수 있어요  🕗 ~ 재고 소진시 까지 ⭐️ 경품발송 : 영업일 기준 2-3일 이내",
-          "link": "https://t.me/chukapikachu/12744",
-          "ts": "2026-12-23T08:36:09+00:00"
-        },
-        {
           "text": "✏️ 오늘 11시까지 사용 가능한 배라 케이크 70% 할인쿠폰을 나눔 하려고해요\n\n최대 2만원까지 할인 가능한데, 바로 사용 가능한분이 계시면 전달드릴게요\n\n#나눔\n\n마감",
           "link": "https://t.me/chukapikachu/12745",
           "ts": "2026-12-23T12:37:41+00:00"
+        },
+        {
+          "text": "🤩 케이뱅크 데일리 퀴즈 이벤트 (12/24)\n \n✅ 정답 = 립스틱 효과\n\n✏️ 데일리 퀴즈를 매일마다 풀면 챌린지 상금이 0.1배씩 늘어나요",
+          "link": "https://t.me/chukapikachu/12746",
+          "ts": "2026-12-24T02:17:27+00:00"
+        },
+        {
+          "text": "🍀 PLUS  트라이브 완독 이벤트 (n주차)\n\n🎁 간식 기프티콘 또는 관람권 (n주차 전원증정)\n\n1️⃣ PLUS 트라이브 앱으로 들어가서 회원가입 또는 로그인해주세요\n2️⃣ 매거진의 NEW 영화 또는 시리즈를 10개 이상 추천해주세요\n3️⃣ NEW 아래의 HOT & TREND에서 2개를 골라 10초 이상 읽어주세요\n4️⃣ 리워드 메뉴로 가서 랜덤 선물을 뽑아주시면 완료\n\n🕗 ~ 별도 공지\n⭐️ 경품발송 : 영업일 기준 3일 이내",
+          "link": "https://t.me/chukapikachu/12747",
+          "ts": "2026-12-24T02:23:25+00:00"
+        },
+        {
+          "text": "🍀 PLUS  트라이브 완독 이벤트 (n주차)  🎁 간식 기프티콘 또는 관람권 (n주차 전원증정)  1️⃣ PLUS 트라이브 앱으로 들어가서 회원가입 또는 로그인해주세요 2️⃣ 매거진의 NEW 영화 또는 시리즈를 10개 이상 추천해주세요 3️⃣ NEW 아래의 HOT & TREND에서 2개를 골라 10초 이상 읽어주세요 4️⃣ 리워드 메뉴로 가서 랜덤 선물을 뽑아주시면 완료  🕗 ~ 별도 공지 ⭐️ 경품발송 : 영업일 기준 3일 이내",
+          "link": "https://t.me/chukapikachu/12748",
+          "ts": "2026-12-24T02:24:43+00:00"
+        },
+        {
+          "text": "🍀 디지털엑스 테더골드 신규 거래지원 기념 이벤트\n\n😉 디지털엑스 신규 회원가입 (5,000원 지급)\n\n1️⃣ 테더골드 (XAUT) 순입금 + 거래 선착순 이벤트\n🔘 현금 3만원 (선착순 100명)\n🔘 이벤트페이지에서 이벤트 참여하기를 눌러주세요\n🔘 테더골드를 10만원 이상 순입금 해주세요\n🔘 거래 가능시간인 12시(예정)에 최대한 빠르게 1회 거래를 완료해주시면 끝\n\n2️⃣ XUAT가 드리는 산타의 선물 이벤트\n🟡 1등부터 5등까지 총 $1,500 차등지급 (총 5명)\n🟡 이벤트페이지에서 이벤트 참여하기를 눌러주세요\n🟡 디지털엑스 공식 트위터를 팔로우하고 이벤트 게시글에 크리스마스 소원 댓글 작성 (해시태그 #XAUT #DigitalX 포함)\n🟡 구글폼을 작성해주시면 참여완료",
+          "link": "https://t.me/chukapikachu/12749",
+          "ts": "2026-12-24T02:37:32+00:00"
+        },
+        {
+          "text": "🍀 디지털엑스 테더골드 신규 거래지원 기념 이벤트  😉 디지털엑스 신규 회원가입 (5,000원 지급)  1️⃣ 테더골드 (XAUT) 순입금 + 거래 선착순 이벤트 🔘 현금 3만원 (선착순 100명) 🔘 이벤트페이지에서 이벤트 참여하기를 눌러주세요 🔘 테더골드를 10만원 이상 순입금 해주세요 🔘 거래 가능시간인 12시(예정)에 최대한 빠르게 1회 거래를 완료해주시면 끝  2️⃣ XUAT가 드리는 산타의 선물 이벤트 🟡 1등부터 5등까지 총 $1,500 차등지급…",
+          "link": "https://t.me/chukapikachu/12750",
+          "ts": "2026-12-24T03:06:21+00:00"
+        },
+        {
+          "text": "🍀 디지털엑스 골드 위크 챌린지 퀴즈 이벤트 (1주차)\n\n🎁 2,000원 상당의 $PAXG (5,000명)\n\n😎 팍스골드 (PAXG) 1주차 퀴즈 이벤트\n🔘고객확인 및 신한은행 계좌 연동, 마케팅 수신 모두 동의가 되어있는지 확인해주세요\n🔘 이벤트페이지로 들어가서 '이벤트 참여하기' 를 눌러주세요\n🔘 퀴즈 페이지로 들어가서 문제를 풀어주시면 참여완료\n\n✅ 정답 = 금 부동산 같은 실물자산을 블록 체인 토큰으로 발행한 것 / 1트로이온스(약 31.1g) / 영국 런던 전문 금고에 실물 금괴로 보관 / 국제 금 시세 / 1개 미만으로 소수점 단위로 나눠 소액으로 살 수 있다\n✅ 2주차 퀴즈 이벤트는 다음 주에 공개!\n\n🕗 ~ 12/30\n⭐️ 경품발송 : 01/12",
+          "link": "https://t.me/chukapikachu/12751",
+          "ts": "2026-12-24T03:10:57+00:00"
+        },
+        {
+          "text": "✏️ 뚜레쥬르에서 네이버 페이로 3만원 이상 결제 시 최대 50% 할인 이벤트 (15,000원 즉시 적립) 를 진행한다고해요\n\n행사기간 중 1인 1회만 참여 가능한데 방문 예정 있으신분들은 꼭 챙기셔서 반값에 구매하기 ✉️✉️\n\n🕗 ~ 12/25",
+          "link": "https://t.me/chukapikachu/12752",
+          "ts": "2026-12-24T03:22:32+00:00"
+        },
+        {
+          "text": "📝 카카오 톡딜에서 메세지가 왓는데 카카오 멤버십 1개월 무료 이용권을 주네요\n\n멤버십 이용시 4,900원 상당의 국내주식도 준다고하니 이용하다가 해지하시면 될 것 같아요 😎😎",
+          "link": "https://t.me/chukapikachu/12753",
+          "ts": "2026-12-24T05:34:20+00:00"
+        },
+        {
+          "text": "📝 주식 수령 후 멤버십은 언제든지 해지 가능해요\n\n카카오 멤버십 요금제 이상 뽑을 수 있을까 고민해보고 결정하면 될 듯..!!",
+          "link": "https://t.me/chukapikachu/12754",
+          "ts": "2026-12-24T06:12:00+00:00"
+        },
+        {
+          "text": "✏️ 23일부터 롯데리아에서 포켓몬 열차 키링을 선착순으로 판매한다고해요  버거 세트로 구매시 9,900원, 단품 구매시 15,000원인데 이것도 귀여워보여서 고민되네요 🔥🔥🔥  😉 롯데잇츠 홈페이지",
+          "link": "https://t.me/chukapikachu/12756",
+          "ts": "2026-12-24T08:44:08+00:00"
+        },
+        {
+          "text": "✏️ 두리쥐만 4개가 나왓는데 이게 확률상 가능한건가요...",
+          "link": "https://t.me/chukapikachu/12758",
+          "ts": "2026-12-24T08:47:34+00:00"
         }
       ],
       "라오니": [
-        {
-          "text": "하락장 수고 많으셨습니다",
-          "link": "https://t.me/Raoni1/23391",
-          "ts": "2026-12-23T02:36:47+00:00"
-        },
-        {
-          "text": "전남대도 학생총회를 하기 위해 사람들이 모이는중.\n\n현재 338 / 1523\n\n과연 가능할까??",
-          "link": "https://t.me/Raoni1/23392",
-          "ts": "2026-12-23T05:28:07+00:00"
-        },
-        {
-          "text": "전남대도 학생총회를 하기 위해 사람들이 모이는중.  현재 338 / 1523  과연 가능할까??",
-          "link": "https://t.me/Raoni1/23393",
-          "ts": "2026-12-23T05:31:52+00:00"
-        },
-        {
-          "text": "분위기가 싸해지자, 탄핵철회론도 나오는중.",
-          "link": "https://t.me/Raoni1/23394",
-          "ts": "2026-12-23T06:19:30+00:00"
-        },
-        {
-          "text": "전남대는 비까지 내리면서, 환경이 매우 악화되는중.\n\n현재까지 605 / 1523",
-          "link": "https://t.me/Raoni1/23395",
-          "ts": "2026-12-23T07:18:49+00:00"
-        },
-        {
-          "text": "요즘 ai 쓰면서 느끼는 고민,\n\n이제 뭘 만들어야 할지 모르겟음.\n상상력의 한계가 와버림.\n\n도대체 뭘 만들어야 할까??????",
-          "link": "https://t.me/Raoni1/23396",
-          "ts": "2026-12-23T07:35:47+00:00"
-        },
-        {
-          "text": "ai 로 생산적으로 내가 바꿀께 뭐가 있을까???\n\n이런거에 대한 고민이 굉장히 매일매일 많은데,\n예전 ai 초기에는 다른 사람들이 만든것도 별로 없고 해서,\n\n그냥 내가 만들어쓰면 와 개 편하네... 이랫다가,\n\n요즘은 너도 나도 좋은거 많이 만들어놔서, 그냥 다른사람이 졸라 잘만든거 쓰는게 오히려 편함.\n\n창의성 고갈이 제일 문제인듯.",
-          "link": "https://t.me/Raoni1/23397",
-          "ts": "2026-12-23T07:40:37+00:00"
-        },
         {
           "text": "전남대는 아까 인원이 오히려 줄어들면서, 안될줄 알았는데,\n\n저녁시간 지나면서, 사람들 엄청 들어오는중. 밤늦게나 되면 다 찰수도 있을듯.",
           "link": "https://t.me/Raoni1/23398",
@@ -1114,44 +1194,44 @@
           "text": "테더외 자산은 거래량이 굉장히 처참한 수준.\n\n앞으로 이벤트를 잘 진행하면 올라오면서, 잘되지 않을까 기대해봄.\n\n미래에셋이라는 증권사도 붙어있어서, 차후에 토큰화증권 이런거도 가능해지면 오히려 업비트보다 커질수도.",
           "link": "https://t.me/Raoni1/23420",
           "ts": "2026-12-24T01:08:55+00:00"
+        },
+        {
+          "text": "이벤트 진행중인 디지털엑스의 paxg\n\n거래대금 79만원.\n\n심하긴하네...",
+          "link": "https://t.me/Raoni1/23421",
+          "ts": "2026-12-24T02:05:25+00:00"
+        },
+        {
+          "text": "업비트 거래량 이벤트한거, 이거 돈 언제줌...???\n\n왜 안줌??",
+          "link": "https://t.me/Raoni1/23422",
+          "ts": "2026-12-24T02:17:42+00:00"
+        },
+        {
+          "text": "씨엘로 서비스 종료하면 다들 만들어서 써야하는건가???\n\n잘 만드신분들 md 공유 부탁드립니다.",
+          "link": "https://t.me/Raoni1/23423",
+          "ts": "2026-12-24T03:34:09+00:00"
+        },
+        {
+          "text": "🟢 $48,000 @bitcoin_price",
+          "link": "https://t.me/Raoni1/23424",
+          "ts": "2026-12-24T08:35:01+00:00"
+        },
+        {
+          "text": "일당 완",
+          "link": "https://t.me/Raoni1/23425",
+          "ts": "2026-12-24T08:38:51+00:00"
+        },
+        {
+          "text": "업비트 당첨카톡 안온거면 떨어진건가....???",
+          "link": "https://t.me/Raoni1/23426",
+          "ts": "2026-12-24T08:39:06+00:00"
+        },
+        {
+          "text": "업비트 이제 이거 추첨으로 바뀌고, 그냥 거래비만 낸 청년 되어버렷구나.....\n\n아 내돈....\n\n업비트가 이런식으로 돈을 벌어가는구나...",
+          "link": "https://t.me/Raoni1/23427",
+          "ts": "2026-12-24T08:56:09+00:00"
         }
       ],
       "종명이의 딸깍": [
-        {
-          "text": "The Loop - Figure의 플릿(Fleet) 규모로 실세계 강화학습을 연구하는 시설 \n\n- 목적: 범용 휴머노이드 로봇 구현을 위해 인간처럼 물리 세계와 상호작용하며 시행착오로 학습하는 구조를 대규모로 검증\n- 규모와 환경: 400대의 로봇이 24시간 가동되며 가정용 싱크대·식기세척기 환경에서 설거지 및 식기세척기 적재 작업을 수행.\n- 학습 루프(5분 주기): 400대가 성공·실패 경험을 중앙에 업로드 → 대형 모델 파인튜닝 → OTA(무선)로 업데이트된 정책을 전 플릿에 재배포하는 과정을 반복\n- 실험 통제력: 동일 물리 조건 아래 플릿을 그룹으로 나눠 학습 알고리즘이나 보상 설계를 병렬 비교할 수 있어, 노이즈와 실제 성능 개선을 구분할 통계적 검증력을 확보\n- 확장 비전: 한 건물 내 400대 검증 레시피를 400가정·수백만 대 규모의 글로벌 휴머노이드 학습 인프라로 확장하는 첫 단계로 제시\n\nFigure가 실세계 강화학습 연구시설 The Loop를 공개했네요. 모의 주방에서 F.03 로봇 400대가 24시간 식기세척기에 컵과 접시를 넣는 작업을 반복하고, 각자의 성공·실패 기록을 같은 서버에 올리면, Figure는 그 데이터로 모델을 추가 학습시킨 뒤 400대 전체에 무선으로 업데이트를 배포하는 구조. 브렛 애드콕의 설명에 따르면 이 과정이 한 바퀴 도는 데 약 5분이 걸린다고 하네요.\n\n재밌는 건 400대를 한곳에 모은 이유가 단순히 데이터를 많이 쌓기 위해서만은 아니라는 점인듯. 비슷한 주방에서 같은 작업을 시키되, 로봇을 그룹으로 나눠 학습 알고리즘만 바꿔보거나 어떤 행동에 보상을 줄지만 바꿔보면서, 로봇 한 대가 우연히 접시를 잘 넣은 건지, 학습법을 바꿨더니 여러 대가 반복해서 더 잘하게 된 건지 구분하기 등이 가능해질듯\n\n결국 The Loop에서 찾으려는 건 식기세척기를 가장 잘 채우는 로봇 한 대가 아니라, 로봇 한 대의 시행착오를 나머지 399대의 실력으로 바꾸는 피드백 루프로 보임. 이런식으로 가정환경을 학습시키고 확장시키다보면 여러 환경에서 적응하는 휴머노이드를 보는것이 엄청 먼 미래는 아닐지도...\n\nhttps://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-          "link": "https://t.me/jh_6598/11224",
-          "ts": "2026-12-23T04:47:51+00:00"
-        },
-        {
-          "text": "로보틱스 주요 종목들 한달 가격변동",
-          "link": "https://t.me/jh_6598/11225",
-          "ts": "2026-12-23T04:50:56+00:00"
-        },
-        {
-          "text": "🤩 이제 로봇은 살아 있는 신체 조직까지 갖기 시작했네요..\n\n✅ 12월에 발표된 로봇 연구 3가지\n- 도쿄대: 살아 있는 배양 근육의 수축력 15.6배 향상 (실제로 동전을 들어 올리는데 성공)\n- 노스웨스턴대: 근육의 피로를 감지하고 휴식까지 하는 로봇\n- 라이스대, 성균관대: 온도와 변형을 감지하고 늘어남, 굽힘 등 변화 구별하는 인공 피부 센서 개발\n이렇게 생체 조직과 기계를 결합하는 분야를 바이오하이브리드 로보틱스라고 한다는데요.\n\nAI가 인간의 뇌를 모방하고, 인간이 기계 부품을 이식받는 미래만 상상했는데\n오히려 기계가 생체 조직을 이식받는 시대가 먼저 올지도 모르겠네요.. \n\n📍연구 출처\n도쿄대: https://www.u-tokyo.ac.jp/focus/en/press/z0508_00492.html\n노스웨스턴대: https://news.northwestern.edu/stories/2026/12/walking-biohybrid-robots-combine-embedded-electronics-with-organic-muscles\n라이스대·성균관대: https://techxplore.com/news/2026-12-flexible-sensor-machines-closer-humanlike.html",
-          "link": "https://t.me/jh_6598/11226",
-          "ts": "2026-12-23T04:53:19+00:00"
-        },
-        {
-          "text": "노무라가 2년 안에 흑자를 내겠다며 출범시킨 크립토 자회사 Laser Digital이 4년 만에 거래 대부분을 멈추고 매각 후보와 협의 중\n\n• 2022년 노무라 CEO 켄타로 오쿠다가 두바이에 Laser Digital 크립토 데스크를 대거 투자하며 2년내 흑자 목표로 런칭. \n\n• 2025년 4분기 대규모 손실 발생. 잘못된 방향 베팅 + OM코인 폭락(4월 13일 하루 90% 급락, 시총 50억 달러 이상 증발). Galaxy에서 데려온 파생상품 트레이더들도 손실. 유럽 사업부 세전 손실 약 106억 엔(약 6,600만 달러) 기여.\n\n• 추가로 Solana Company 관련 투자(주가 하루 46% 급락 후 거의 무가치), Plasma 등도 크게 하락.\n\n• 손실 확대로 두바이 거래 거의 중단. 현재 부서 매각 검토 중\n\n• 두바이 직원들은 럭셔리 타워에서 업무 시간에 파델을 치거나 건물을 도는 조깅으로 시간 때움. 시니어들(John Kim, Celine Choi, Sebastien Guglietta 등) 다수 퇴사.\n\n• 노무라 공식 입장: 정상적인 사업 관리 과정의 일환.\n\nhttps://x.com/uncnooman/status/2135296574796280234",
-          "link": "https://t.me/jh_6598/11227",
-          "ts": "2026-12-23T06:26:35+00:00"
-        },
-        {
-          "text": "IBKR 매수 상위종목과 공매도 상위종목\n\n기존 초대형 기술주에 대한 장기 보유 심리와 기대감 기반의 신흥/테마 대장주나 변동성 종목에 숏 포지션을 가져가는 흐름\n\nANT는 매도 상위 1위네요\n\nhttps://www.interactivebrokers.com/en/trading/top-ten-products/top-ten-products-stocks.php",
-          "link": "https://t.me/jh_6598/11229",
-          "ts": "2026-12-23T08:14:56+00:00"
-        },
-        {
-          "text": "아 무한으로 돈주는거 뭐지\n\n연말선물 감사합니다 롱먹고 숏먹고",
-          "link": "https://t.me/jh_6598/11230",
-          "ts": "2026-12-23T08:36:00+00:00"
-        },
-        {
-          "text": "첨에 롱 체결 너무안돼서 얼타다가 오랜만에 빡매매 햇네요",
-          "link": "https://t.me/jh_6598/11231",
-          "ts": "2026-12-23T08:39:15+00:00"
-        },
         {
           "text": "단독) 삼성·SK, 메모리 장기계약 7년으로 늘렸다…“빅테크 요청 수용”\n\n美 마이크론도 LTA 7년 체결 확인\n빅테크들 메모리 선제 확보 매달려\n28년 신규팹 가동하지만 물량 선점\n\n\n삼성전자와 SK하이닉스가 글로벌 빅테크들과 체결하는 메모리 반도체 장기공급계약(LTA) 기간을 최장 5년에서 7년으로 늘린 것으로 파악됐다. 2028년이면 ‘메모리 쇼티지’가 끝날 것이라는 일각의 전망과 달리 빅테크들은 2033년까지도 메모리 물량을 선제적으로 확보하려 총력전을 펴고 있기 때문이다.\n\n23일 업계에 따르면 삼성전자와 SK하이닉스는 최근 빅테크 고객사들의 요청에 따라 7년간 메모리칩을 공급하는 신규 LTA를 체결하거나 기존 5년인 LTA 기간을 2년 더 연장하고 있는 것으로 확인됐다. 업계 관계자는 “매년 계약을 연장할 수 있는 조건에 따라 일부 고객사는 이미 LTA를 7년으로 전환하고 있다”고 말했다.\n\n메모리업계 3위인 미국 마이크론도 최근 LTA를 7년으로 연장하고 있다. 마이크론이 지난 18일(현지 시간) 미국 증권거래위원회(SEC)에 제출한 2027회계연도 1분기 보고서에서 고객사에 공급할 잔여 계약 물량의 매출 인식 예상 기간을 기존 5년에서 7년 이내로 늘렸다. 이에 따라 잔여 수행의무(RPO) 금액도 직전 분기 1340억 달러(약 179조 원)에서 1720억 달러(230조 원)로 증가했다고 밝혔다.\n\n삼성전자는 지난 10월 3분기 실적 발표 당시 대형 고객사 10곳과 LTA를 맺고 추가로 10곳과 협상 중이라고 전했다. SK하이닉스는 14곳과 LTA를 체결했다. 두 회사 모두 매년 공급계약을 갱신하는 조건이다. LTA 기간이 5년에서 7년으로 늘면서 다음 달 공개할 4분기 실적 발표에서 빅테크들이 선수금을 예치한 수주 물량이 대폭 확대될 것으로 예상된다.\n\nhttps://www.sedaily.com/article/20130367",
           "link": "https://t.me/jh_6598/11232",
@@ -1186,51 +1266,66 @@
           "text": "8월의 시트리니 글에 다음과 같은 글이 있었고 어제 이런 언급이 됨.\n\n다음 AI 병목 현상은 중국 실험원숭이입니다.\n\nAI 바이오테크 붐 속에서 연구용 원숭이 가격이 지난 6년간 1,000% 넘게 치솟은 것으로 알려졌다.\n\n요런 언급들이 많이 있으면서 이슈되는 느낌\n\nhttps://x.com/citrini/status/2135547640188117449",
           "link": "https://t.me/jh_6598/11238",
           "ts": "2026-12-23T17:32:20+00:00"
+        },
+        {
+          "text": "Today we're launching the Hyperdash Trading API.\n\nYou can now connect your AI agent to trade global markets 24/7. Open and close positions, set take profits and stop losses, and run execution algos like TWAP, Swarm and Iceberg.",
+          "link": "https://t.me/jh_6598/11239",
+          "ts": "2026-12-24T03:02:44+00:00"
+        },
+        {
+          "text": "Claude Code를 만든 Boris Cherny가 1년 전과 비교해 자신의 개발 방식이 어떻게 변했는지에 대해 적은 글\n\n핵심 - AI에게 작업을 하나씩 지시하던 방식에서, 큰 목표를 맡기고 AI가 자율적으로 완수하도록 하는 방식으로 변화\n\n터미널 대신 Projects를 주로 사용\n현재 작업 비중은 다음과 같음\n- 95% : Claude Code Projects\n- 5% : Slack의 Claude Tag\n- CLI는 거의 사용하지 않음\n과거에는 여러 터미널 탭을 열고 동일한 저장소를 여러 개 복제해 병렬 작업했으나, 탭을 계속 전환하고 AI가 막힐 때마다 개입하는 과정에서 집중력이 분산됨.\n\n2. 큰 작업을 통째로 위임\n로컬 아웃바운드 프록시를 구축해 줘와 같은 규모의 요청을 진행함.\n- 이후 Claude가 알아서 작업을 진행\n- 작업을 여러 단위로 분해\n- 서브에이전트 생성 및 병렬 실행\n- 작업 진행 상황 관리\n- 사람의 도움이 필요할 때만 요청\n이를 통해 개발자는 여러 프로젝트를 동시에 관리가 가능해짐.\n\n3. 대부분의 작업을 클라우드에서 실행\n초기 환경을 제대로 설정해 두면 Claude가 수 시간에서 수일, 길게는 수 주 동안 사람의 개입 없이 작업할 수 있음. 로컬 환경은 Wi-Fi 문제 해결이나 디스크 정리처럼 해당 컴퓨터에서만 가능한 작업에만 사용.\n\n4. 프롬프트보다 작업 환경에 투자\nAI가 스스로 올바른 판단을 내릴 수 있도록 코드베이스에 필요한 정보를 축적함. 모델의 성능이 좋아지면서 세세한 실행 지시보다 목표와 충분한 맥락을 제공하는 것이 중요해짐. Claude에게 도구와 MCP 제공\n- 제품 개발 원칙 / 디자인 원칙 / 보안 위협 모델 / 내부 도구 및 MCP 서버 연동 / 프로젝트 관련 맥락과 문서\n\n5. 코드 작성 이후까지 자동화\nAnthropic 내부에서는 다음 작업의 상당 부분을 Claude가 담당함.\n- 코드 리뷰 / 실패한 테스트 및 빌드 수정 / 리뷰 코멘트 반영 / PR 승인 / CI 속도 개선 / 번들 크기 및 성능 최적화\n\nhttps://x.com/bcherny/status/2135821797371326959",
+          "link": "https://t.me/jh_6598/11240",
+          "ts": "2026-12-24T03:38:15+00:00"
+        },
+        {
+          "text": "Anthropic이 코딩 에이전트를 어떻게 구성하는지에 대한 핵심적인 인사이트\n\n- 사용자는 코디네이터라는 에이전트 하나와 대화한다. 코디네이터는 절대 혼자 일하지 않는다\n- 코디네이터가 연구원, 엔지니어, 검증자 에이전트를 띄운다. 동시에 6~16개가 돌아간다\n- 거의 모든 에이전트에는 작업 중 그 에이전트의 추론을 읽고 문제를 표시하는 전용 \"체커\"가 붙는다\n- 이들은 프로젝트 전체에서 하나의 메모리를 공유한다\n- 에이전트들은 자율성이 매우 높다. 대부분의 소통은 에이전트 사이에서 이루어진다. 10월 말 기준으로 에이전트에 전달된 지시의 3% 미만이 인간에게서 나왔다\n\n이 구성에서 하나만 따라 한다면, 모든 프로젝트에 체커를 도입하는 걸 추천함.\n\nhttps://x.com/harris_p10/status/2135849001488421136",
+          "link": "https://t.me/jh_6598/11241",
+          "ts": "2026-12-24T03:40:39+00:00"
+        },
+        {
+          "text": "미국의 최대 주택담보대출 업체인 유나이티드 홀세일 모기지의 주가가 2021년 기업공개(IPO) 이후 91% 급락하며 사상 최저 종가를 기록함.\n\nhttps://x.com/Barchart/status/2135847773572383046",
+          "link": "https://t.me/jh_6598/11242",
+          "ts": "2026-12-24T03:56:29+00:00"
+        },
+        {
+          "text": "Blockworks yano의 2027년 크립토 예측\n\n1. 비트코인이 기록적으로 빠르게 포스트-퀀텀 포크를 활성화한다.  \n2. 글로벌 무기한 선물(perp) 거래량이 100조 달러를 넘긴다 (그중 30조 달러는 RWA에서 나온다).  \n3. 한 달 동안 토큰화된 RWA의 스팟 DEX 거래량이 암호화폐(스테이블코인 스왑 제외)보다 더 많아진다.  \n4. S&P 500 무기한 선물이 하루 동안 비트코인보다 미결제약정(OI)에서 앞선다.  \n5. 토큰화된 프라이빗 크레딧이 200억 달러를 넘긴다.  \n6. 한 회사가 IPO로 1억 달러를 조달하고, 그 주식을 직접 온체인으로 발행한다.  \n7. Mag7 중 한 곳이 자사 주식 토큰화에 참여한다 (토큰화된 주식의 분수령이 된다).  \n8. 세 개의 토큰이 비공개로 전환된다.  \n9. 로빈후드, 코인베이스, 또는 크라켄이 한 달간 AI 에이전트가 거래량의 5% 이상을 차지했다고 공개한다.  \n10. 한 거래소가 LLM에 1억 달러를 지불하고, 그 LLM을 기본 거래 라우팅 경로로 설정한다.  \n11. 대형 브로커리지(주로 해외)가 Hyperliquid, Variational, Backpack, 또는 Lighter를 통해 거래를 라우팅하기 시작한다. “Perps as a service”가 확산되며 전통 금융 플랫폼들이 무기한 선물을 출시하려고 한다.  \n12. AI 에이전트가 10억 달러 규모의 “펀드”를 운용한다.  \n13. 거의 모든 체인이 자체 개발자와 경쟁하며 자체 제품을 출시한다 (절반은 트레이딩 플랫폼, 절반은 프라이빗/탈중앙화 인퍼런스).  \n14. 홀더에게 수익을 돌려주는 토큰만 담은 ETF가 운용자산(AUM) 10억 달러를 돌파한다.  \n15. 선호 페어 트레이드: HOOD, COIN, NU 롱 (크라켄·레볼루트가 상장되면 포함) / 은행 인덱스 숏.  \n16. 연말 비트코인 가격: 85K.  \n\nhttps://x.com/JasonYanowitz/status/2135803710009917835",
+          "link": "https://t.me/jh_6598/11243",
+          "ts": "2026-12-24T06:00:12+00:00"
+        },
+        {
+          "text": "Followin 메시지, $INIT이(가) Upbit 현물에서 상장폐지됨  —🔗link",
+          "link": "https://t.me/jh_6598/11245",
+          "ts": "2026-12-24T07:00:46+00:00"
+        },
+        {
+          "text": "찰스리버 래버러토리스(NYSE: CRL). 제약사 대신 신약 후보의 안전성을 시험해 주는 회사인데, 올해 1월 캄보디아 영장류 공급업체 K.F.의 일부 자산을 $510M에 인수했음. 생소한 사업에 뛰어든 게 아니라, 직전 2년간 자사 신약 발굴·안전성 평가 사업에 쓰인 영장류의 30% 이상을 대던 공급처를 사들인 것. SEC 공시 · 회사 발표  - 찰스리버는 원숭이를 비싸게 되파는 것보다 밖에서 사 오던 비용을 줄이고, 제약사가 맡긴 시험을 제때 수행하는…",
+          "link": "https://t.me/jh_6598/11246",
+          "ts": "2026-12-24T07:08:58+00:00"
+        },
+        {
+          "text": "사이버 보안 섹터 ETF인 Global X Cybersecurity ETF 엄청 많이 올랏네요\n\nGlobal X Cybersecurity ETF (BUG) => 네트워크·클라우드·엔드포인트·아이덴티티 보안 기업들을 묶어 추종하는 테마형 ETF\n\n주요 종목들은 이미지에 포함된 주식들이고 신기하게 안랩도 들어가있음.\n\n미국 비중이 약 88% 수준으로 가장 크고, 이스라엘·일본·한국(안랩 등) 등이 일부 포함.\n\nRize Cybersecurity and Data Privacy UCITS ETF (RCRS) 가 6%대로 안랩이 더 많이 포함되어 있는 ETF인듯",
+          "link": "https://t.me/jh_6598/11247",
+          "ts": "2026-12-24T07:19:34+00:00"
+        },
+        {
+          "text": "Web3 Map이 어제 기준으로 Base x402 볼륨 일간 1위, 월간 3위까지 올라갔네요.\n\nBase x402가 다 죽은상태고, 지금은 좀 내려간 상태이긴 한데, 그래도 뿌듯하네요. 감사합니다.\n\n트윗으로 어그로끌어서 제시 상호도 받아봤습니다.\n\n올해 안에 제가 Web3 Map 쓰고있는 세팅이나 팁 게시물로 공유드리고, 전체적인 1년 기회나 해킹감지쪽 recap 한번 해보겠습니다.\n\n내년에는 더 열심히 해보겠습니다 감사합니다!",
+          "link": "https://t.me/jh_6598/11249",
+          "ts": "2026-12-24T07:35:21+00:00"
         }
       ],
       "마인부우의 크립토볼": [
         {
-          "text": "Figure의 더 루프 \n\nhttps://x.com/figure_robot/status/2135405145169047564?a=m9Zy3_w0KZp0Dj1jMuQ\n\n400대의 휴머노이드 로봇이 한 건물에 배치돼 24시간 내내 빨래, 방 정리 같은 실제 집안일을 자율적으로 수행한다.\n\n5분마다 400대 로봇이 각자의 성공과 실패 데이터를 일제히 업로드한다.\n\n모델 학습이 끝나면 새로 습득한 능력을 모든 로봇에 동시에 다시 배포한다.\n\n이거 완전 나루토의 나선환 수련인데",
-          "link": "https://t.me/minebuu_cryptoball/5278",
-          "ts": "2026-12-23T00:12:29+00:00"
-        },
-        {
-          "text": ": : [인베스트먼트/이슈] 작년의 전망 리포트들은 얼마나 정확했을까?\n작성자: 캘빈\n\n- VC와 자산운용사의 작년 전망 리포트 12개를 분석한 결과, 구체적인 수치를 제공하는 경우의 적중률은 낮았지만, 어떤 섹터가 성장할지는 분명 참고할만했다. 12개사의 2026년 예측 94개를 채점해 보니 방향만 제시한 예측의 적중률은 75%, 목표치나 기한까지 제시한 예측은 30%를 기록했다.\n\n- VC들이 좋게 평가한 섹터와 2026년 실제로 투자했다고 밝힌 섹터는 절반 가량 겹쳤다. 6개사의 전망 발간 이후 공개된 투자 51건 중 28건이 이에 해당했다.\n\n- 2027년 전망의 주인공은 스테이블코인에서 AI 에이전트 결제로 바뀌었다. 올해 하루 3,000만 건까지 예상됐던 에이전트 결제는 실제로 x402 기준 일 30만 건에도 미치지 못한 상황이라, 내년에 투자사들이 상당히 공격적인 투자를 이어갈 섹터인 것으로 보인다.\n\n🗞 X 포스트\n📖 아티클 전문\n\nFP Website | Telegram (EN / KR) | X (EN / KR)",
-          "link": "https://t.me/minebuu_cryptoball/5279",
-          "ts": "2026-12-23T02:57:37+00:00"
-        },
-        {
           "text": "포모에서 굿즈를 보내줬어요\n\n사실 또 티셔츠나 후드 보내주겠지…했는데 라이카 카메라를 보내줬더라고요\n\n바로 충성심이 솟아올랐습니다\n\n앞으로도 포모만 쓸게요. 포모 사랑해요. 충성충성충성",
           "link": "https://t.me/minebuu_cryptoball/5280",
           "ts": "2026-12-23T10:25:55+00:00"
+        },
+        {
+          "text": "최근엔 온체인 추론 마켓들이 폼이 좋네요\n\n꼬맹님 글 참고 \n\nVVV를 필두로 Surplus, Orbio 등 전부 좋은 퍼포먼스를 보여주는 중인데 \n\nOrbio: 월초에 TEE에서 돌아가는 무겸열 딥시크 V4.1 flash를 출시했었는데 18일부터 사용량이 증가하기 시작했고, 현재 플랫폼에서 가장 많이 쓰이고 있다고 하네요 (토큰 사용량 기준 약 31%). 다만 아직 의미있는 사용자 수 (일간 사용자 몇백명 단위), 토큰 수량을 처리하지 못한 상태\n\nVVV: web3를 넘어 web2 유저들에게도 널리 사용되고 있는 프로덕트라는 점에서1황자리를 유지하는 중입니다. 22일 기준 최근 사용자 600만명, 하루 2조가 넘는 토큰 사용량 처리중...소각량보다 발행량이 아직 많긴하지만 사실 이거 크게 신경쓰는 사람 없는 것 같고 시간이 해결해주지 않을까 생각중\n\nSurplus: 최근에 V2로 마이그레이션 했고, 포모 온체인 잘하는 애들이 많이 들고 있는 토큰인데 저는 이상하게 손이 잘안가네요. 아직은 수익이 토큰 바이백에 쓰이고 있지는 않는데 추후 이야기가 나오면 매수 고려해볼것 같아요 \n\n지금 Fomo에서 VVV는 선물 롱, Orbio는 소액 현물 매수 했는데 조정오면 조금씩 포지션 늘려보려고 합니다",
+          "link": "https://t.me/minebuu_cryptoball/5282",
+          "ts": "2026-12-24T07:08:05+00:00"
         }
       ],
       "싸이버트럭": [
-        {
-          "text": "SKY 파운더 \"거의 모든 걸 잃었다.\" 원문\n\n레버리지 사용과 주변 조언 무시한 걸 후회",
-          "link": "https://t.me/cybertruck666/15188",
-          "ts": "2026-12-23T02:56:35+00:00"
-        },
-        {
-          "text": "1년만에 코인 블로그에 2026년 정산 글을 써봤네요.\n투자에 있어 도움이 되면 좋겠습니다.\n\nhttps://blog.naver.com/wcg1301/224526686023",
-          "link": "https://t.me/cybertruck666/15189",
-          "ts": "2026-12-23T03:01:36+00:00"
-        },
-        {
-          "text": "DIA 진짜 오더 안들어가서 눈앞에서 몇번을 놓치고 겨우 삼;;;\n\n현물 선물롱 완료 대경석 렛스고",
-          "link": "https://t.me/cybertruck666/15190",
-          "ts": "2026-12-23T06:56:52+00:00"
-        },
-        {
-          "text": "DIA 진짜 오더 안들어가서 눈앞에서 몇번을 놓치고 겨우 삼;;;  현물 선물롱 완료 대경석 렛스고",
-          "link": "https://t.me/cybertruck666/15191",
-          "ts": "2026-12-23T07:20:03+00:00"
-        },
-        {
-          "text": "바이빗 펀비 야무지네....",
-          "link": "https://t.me/cybertruck666/15192",
-          "ts": "2026-12-23T08:37:22+00:00"
-        },
         {
           "text": "fomo 공동 창업자 Seyong, 차기 로드맵 언급\n\n“가장 직접적인 답은 앞으로 다가올 변화, 즉 더 많은 자산군 확장입니다.”\n\n“지금은 온체인 자산과 무기한 선물을 제공하고 있지만, 미국 규제가 발전함에 따라 토큰화 주식과 미국 대상 무기한 선물로 확장할 수 있는 뚜렷한 길이 보이고 있습니다.”\n\n“일드(yield) 마켓도 흥미롭게 보고 있으며, fomo에서는 단순하고 접근하기 쉬운 방식으로 더 폭넓은 투자 선택지를 제공해 나갈 예정입니다.”\n\n“솔라나, X와 함께한 캐시태그 통합도 마찬가지였습니다. 어떻게 하면 최대한 적은 탭만으로 상품으로 이동해 바로 구매할 수 있을지를 고민했습니다.”\n\n“사용자가 빠르게 자산을 매수할 수 있도록 중간 과정의 마찰을 최대한 줄이고자 합니다.”\n\n원문",
           "link": "https://t.me/cybertruck666/15193",
@@ -1250,6 +1345,16 @@
           "text": "나만의 월렛트래커 만들기.\n\n1) 첫 메시지 (설계 요청)\n텔레그램 알림 주는 개인용 멀티체인 지갑 트래커 만들 거야. Cielo급으로, 추적 지갑이 관여한 건 전부 잡아야 돼.\n코드 쓰지 말고 설계안부터 줘.\n\n## 최우선 원칙\n1. 커버리지: 추적 지갑이 관여한 tx는 하나도 놓치면 안 됨. 분류 못 하면 UNKNOWN으로라도 보낸다.\n2. tx 하나에 액션 여러 개 가능 (permit2 approve + swap 등) → 액션 리스트로 뽑고 대표 액션으로 헤드라인.\n\n## 스택 (고정)\n- TypeScript, Node 22, viem, grammY, better-sqlite3\n- 유료 API 없이 시작. 가격/시총은 DexScreener 공개 API\n\n## RPC\n- https://chainlist.org/rpcs.json 에서 체인별 RPC 받아서 24h 캐시\n- 헬스체크: 응답속도, 최신블록 lag, 실패율\n- capability 체크해서 저장: trace/debug 지원 여부, getLogs 최대 블록범위, topic0=null 쿼리 허용 여부\n- 상위 N개를 viem fallback transport(rank: true)로 묶기\n- 범위 자동 축소 + 재시도 + 다음 RPC 전환\n- config로 체인별 유료 RPC 오버라이드 가능\n\n## 수집 (아래 소스 전부 합쳐서 tx 해시로 dedupe)\nA. 지갑이 보낸 tx: 블록 full tx 스캔, tx.from ∈ 지갑\n   → 실패 tx(status 0), 컨트랙트 배포(to=null), 이벤트 없는 컨트랙트 호출까지 포함\nB. 지갑으로 직접 온 tx: tx.to ∈ 지갑 (네이티브 수신)\nC. 로그 catch-all: getLogs topics를\n   [null,[지갑들]], [null,null,[지갑들]], [null,null,null,[지갑들]] 3번 조회\n   → 지갑이 indexed 파라미터로 들어간 모든 이벤트를 잡음\n   (ERC20/721 Transfer, ERC1155 TransferSingle/Batch, Approval, ApprovalForAll,\n    Permit2, WETH Deposit/Withdrawal, ERC-4337 UserOperationEvent 등.\n    남이 내 permit으로 실행한 approve, 에어드랍, NFT 수신도 여기서 걸림)\nD. internal 네이티브 이동: trace 지원 RPC면 trace로 잡고,\n   아니면 Multicall3.getEthBalance로 전 지갑 잔고를 한 번에 조회해서\n   A~C로 설명 안 되는 변화는 NATIVE_IN/OUT(internal)로 알림\n- 스마트월렛 고려: ERC-4337(UserOperationEvent의 sender), Safe(Safe 주소 직접 등록), EIP-7702 위임 EOA\n- 체인별 독립 폴링 루프, confirmations 체인별 설정, 재시작해도 이어서 처리\n\n## 디코딩\n- 함수: selector → Sourcify verified ABI → 공개 시그니처 DB(4byte 등) 순으로 함수명/인자 디코딩, 캐시\n- 이벤트: topic0 → 같은 방식으로 이벤트명 디코딩\n- 컨트랙트 라벨: 체인별 labels.json (Uniswap, 1inch, 0x, CoW, Odos, Across, Stargate, Aave, Seaport 등 주요 라우터/브릿지/렌딩/마켓). /label 명령으로 추가 가능\n\n## 분류 (액션 타입)\n- SWAP: BUY / SELL / token↔️token. 지갑 기준 순변화로 판정 (멀티홉, 애그리게이터 무관)\n- APPROVE / REVOKE(amount 0) / APPROVE_ALL(setApprovalForAll) / PERMIT / PERMIT2\n  → 무제한 approve 또는 처음 보는 spender면 ⚠️ 경고\n- TRANSFER_IN / TRANSFER_OUT: native, ERC20, NFT(721/1155)\n- WRAP / UNWRAP\n- LP_ADD / LP_REMOVE / LP_COLLECT (V2 Mint/Burn, V3 NPM, V4)\n- NFT_MINT / NFT_BUY / NFT_SELL\n- BRIDGE_OUT / BRIDGE_IN\n- DEFI: deposit/withdraw/borrow/repay/stake/unstake/claim (함수명 + 이벤트 기반)\n- DEPLOY\n- FAILED: 실패 tx, 날린 가스비 표시\n- CONTRACT_CALL: 토큰 이동 없는 호출 → 컨트랙트 라벨 + 함수명\n- UNKNOWN: 디코딩 실패해도 raw(컨트랙트, selector, 이벤트)로 알림\n- SPAM: 지갑이 시작 안 한 0-value 전송(주소 포이즈닝), 가격 없는 잡코인 에어드랍 → 태그 달고 기본 뮤트\n\n## 텔레그램\n- 명령: /add <주소> <라벨> [체인...], /remove, /list, /label <주소> <이름>,\n  /min <usd>, /mute <체인|액션타입>, /unmute, /spam on|off\n- 액션 타입별 on/off, 지갑별로도 설정 가능\n- 화이트리스트 chat id만 응답\n- 메시지: 지갑 라벨, 체인, 대표 액션 + 부가 액션, 토큰/수량, USD, 시총,\n  상대 컨트랙트(라벨/함수명), 가스비, 익스플로러 + DexScreener 링크\n- rate limit 대비 전송 큐\n\n## 이번 턴 산출물\n1. 디렉토리 구조  2. DB 스키마  3. 모듈별 책임/인터페이스\n4. 페이즈별 구현 순서 (각 페이즈 검증 방법 포함)  5. 예상 엣지케이스 + 커버리지 구멍 분석\n애매한 거 있으면 설계 전에 먼저 물어봐.\n\n2) 페이즈별 후속 프롬프트\n\n페이즈 1: RPC\n\n페이즈 1만 구현. chainlist 로더 + 헬스체크 + capability 체크 + fallback 클라이언트.\n`npm run rpc:check -- 1 8453 42161` 하면 체인별 RPC 순위표(지연, lag, 성공률, trace 지원, getLogs 범위, null topic 허용) 출력.\n실제로 돌려서 결과 보여주고 멈춰.\n\n페이즈 2: 디코더\n\n함수/이벤트 디코더 + 컨트랙트 라벨 구현.\n아래 tx들의 함수명, 이벤트명, 상대 컨트랙트 라벨이 제대로 나오는지 출력해서 보여줘.\n<tx 해시 5~10개>\n\n페이즈 3: 분류기 (제일 중요)\n\n분류기 구현. 아래 tx들을 fixture로 저장하고 테스트부터 써.\nreceipt/trace는 한 번 받아서 json으로 저장하고 테스트는 오프라인으로.\n- <체인> <tx> <지갑> → SWAP/BUY (ETH → 토큰)\n- <체인> <tx> <지갑> → SWAP/SELL (토큰 → ETH, internal로 ETH 수령)\n- <체인> <tx> <지갑> → PERMIT2 + SWAP (Universal Router)\n- <체인> <tx> <지갑> → APPROVE (무제한, 경고 떠야 함)\n- <체인> <tx> <지갑> → REVOKE\n- <체인> <tx> <지갑> → APPROVE_ALL (NFT)\n- <체인> <tx> <지갑> → LP_ADD\n- <체인> <tx> <지갑> → NFT_MINT\n- <체인> <tx> <지갑> → BRIDGE_OUT\n- <체인> <tx> <지갑> → FAILED\n- <체인> <tx> <지갑> → CONTRACT_CALL (토큰 이동 없음)\n- <체인> <tx> <지갑> → SPAM (주소 포이즈닝)\n전부 통과할 때까지 고쳐.\n\n페이즈 4: 수집기 + 커버리지 검증\n\n수집 루프 붙여. 활동 많은 지갑 하나 등록해서 1시간 돌리고,\n익스플로러의 normal/internal/token/NFT 탭 전체 내역이랑 대조해서\n누락/중복/오분류를 표로 보여줘. 누락 0 될 때까지 원인 찾아서 고쳐.\n\n페이즈 5: 봇 + 배포\n\n텔레그램 봇 붙이고 Dockerfile + docker-compose로 VPS 배포 가능하게.\n.env.example 만들고 비밀값은 코드에 절대 넣지 마.",
           "link": "https://t.me/cybertruck666/15196",
           "ts": "2026-12-23T15:36:43+00:00"
+        },
+        {
+          "text": "INK 체인이 요즘 나쁘지 않은 바이럴을 타고 있는 와중에\n\n어디서 거래하면 좋을까 싶어 여기저기 찾아보다가 fomo의 크로스 스왑 속도 관련 게시물까지 보게 됐어요\n\nfomo의 세용쓰는 \"속도가 쉬운 때는 교통체증이 없을 때, 가장 중요한 건 트래픽이 몰릴 때여야한다\" 라며 속도에 집착하는 글을 쓰기도 했는데\n\n데이터를 찾아보니 실제로 fomo /pumpfun / gmgn 비교 시에 각 플랫폼의 평균 처리 값이 \n\nfomo 0.85초 / gmgn 1.12초 / pumpfun 1.51초로 fomo가 가장 빠르다고 나왔어요\n\n언제 다시 밈코 붐이 올 지는 모르겠지만 밈코인 트레이딩이 또 한 번 유행하게 된다면 아무래도 fomo를 더 자주 들여다보게 될 것만 같은 느낌적 느낌",
+          "link": "https://t.me/cybertruck666/15197",
+          "ts": "2026-12-24T03:14:02+00:00"
+        },
+        {
+          "text": "$O 에어드랍 물량 자금세탁 흐름\n\n신규 버너 11,310개가 Base에서 에어드랍 받았었음 총 26.70M 개\n\n-> wstO페어 밈코인 출시 후 번들링 매수\n\n-> 미리 초기에 사둔 지갑 118개가 매수 구간에 분할 매도 (자금세탁)\n\n-> 번들링 지갑은 wstO를 $O로 상환해 Base로 브리지한 뒤 매도 \n\n-> 총 USDC 4.598M 획득\n\n\n\n더 심각한건 팀 트레져리, 리퀴리티 물량 매도\ntreasury 언락된 55M(TGE분 40M + vesting 반환 15M)\n\nliquidity 60M 중 42.99M(71.6%)이 12월 21~22일 이틀 출금\n\n에어드랍 추출분 25.95M까지 합치면 총 123.94M",
+          "link": "https://t.me/cybertruck666/15199",
+          "ts": "2026-12-24T03:21:19+00:00"
         }
       ],
       "DeFi 농부 조선생": [
@@ -1260,21 +1365,6 @@
         }
       ],
       "MBM Crypto Insider": [
-        {
-          "text": "벌써 곧 오픈 5개월차",
-          "link": "https://t.me/MBMweb3/44700",
-          "ts": "2026-12-23T01:42:46+00:00"
-        },
-        {
-          "text": "🪙모아카드샵 온라인스토어 스타트\n\n포켓몬 원피스 다양한 상품 준비했습니다\n\n홈페이지",
-          "link": "https://t.me/MBMweb3/44701",
-          "ts": "2026-12-23T06:03:23+00:00"
-        },
-        {
-          "text": "[거래] 디아(DIA), 젠레이어(GEN), 네오소울(DNA) 신규 거래지원 안내\n🔗 공지사항 확인하기",
-          "link": "https://t.me/MBMweb3/44702",
-          "ts": "2026-12-23T06:58:10+00:00"
-        },
         {
           "text": "내 집 마련이 시급한 이유\n\n해외 펀드가 \"서울 원룸\"을 매수하고 있다\n\n1. 한국에만 있는 \"전세제도\"가 줄어들고 \"월세\" 수요가 폭발적으로 늘고 있음.\n\n2. 서울월세 가격은 1년만에 15% 오르고 \"해외 펀드\"들이 돈 냄새를 맡고 달려오는 중.\n\n3. 모건스탠리는 이미 서울 오피스텔 359개를 운영중\n캐나다 국민연금도 \"한국 임대주택\"사업에 뛰어들음.\n\n4. 비슷한 역사를 가진게 \"일본 임대시장\"임.\n\n5. 한국의 민간임대 비중 = 5%, 일본 = 60%수준\n즉, 한국시장은 먼저 잡는 사람이 유리하다는것.\n\n6. 실제로, 전 세계 대도시를 기준으로 \"서울 월세\"는\n한국GDP대비 아직 저렴한 수준임.\n\n결론 : 서울 월세가격은 오르고있고 해외펀드들은\n\"돈 냄새\"를 맡았다.\n\n개인적으로 다른 선진국들과 비교하면 현재의(전세 소멸+월세 업) 현상이 오히려 비정상의 정상화라 생각하는데..\n* 모두가 원하는 땅은 모두가 거주할 수 없음\n* 미국 사람들이 모두 뉴욕 못살고, 일본 사람들이 모두 도쿄에 못살듯이\n\n그러니 빨리 똘똘한 한 채 박아두시길\n\n출처 #경제",
           "link": "https://t.me/MBMweb3/44703",
@@ -1294,73 +1384,82 @@
           "text": "[속보] 미국 11월 PCE 전년 대비 3.8% 상승…예상치 상회\n\n출처",
           "link": "https://t.me/MBMweb3/44706",
           "ts": "2026-12-23T13:38:00+00:00"
+        },
+        {
+          "text": "크리스마스는 모아카드샵으로😍",
+          "link": "https://t.me/MBMweb3/44707",
+          "ts": "2026-12-24T02:32:00+00:00"
+        },
+        {
+          "text": "🟢 $1,550 @eth_price",
+          "link": "https://t.me/MBMweb3/44708",
+          "ts": "2026-12-24T07:23:48+00:00"
+        },
+        {
+          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "link": "https://t.me/MBMweb3/44709",
+          "ts": "2026-12-24T09:51:32+00:00"
+        },
+        {
+          "text": "현시점 제일 손해중인 사람이라고 함\n\n출처",
+          "link": "https://t.me/MBMweb3/44710",
+          "ts": "2026-12-24T09:55:31+00:00"
+        },
+        {
+          "text": "로또 1등 당첨부터............",
+          "link": "https://t.me/MBMweb3/44711",
+          "ts": "2026-12-24T10:48:11+00:00"
         }
       ]
     }
   },
   "meme_mentions": {
     "status": "ok",
-    "tickers": []
+    "tickers": [
+      {
+        "address": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
+        "mentions": 1,
+        "sample_text": "I also topped up on officenoun but I truly don't know if that is just AI slop or just something ppl don't respect (yet) cuz it is low (?) so I will just hodl it for now\n\nhttps://fomo.family/tokens/sol",
+        "sample_link": "https://t.me/PowsGemCalls/49762"
+      }
+    ]
   },
   "keywords": {
     "status": "ok",
     "items": [
       {
-        "word": "신규",
-        "count": 17,
+        "word": "코빗",
+        "count": 11,
         "trend": "rising",
-        "score": 67.43,
+        "score": 121.0,
         "evidence": [
           {
             "type": "telegram",
-            "text": "🌐 해외 암호화폐 뉴스(26.12.23)\n\n1. 앤트로픽, 클로드의 BTC·ZEC 양자내성 연구노트 공개 링크\n- 앤트로픽이 AI 모델 클로드를 활용해 작성한 비트코인·지캐시 관련 양자내성 연구자료를 공개함\n- 자료는 지캐시의 프라이버시 보호 기술을 높게 평가하며, 양자컴퓨터 시대에도 그 기능을 유지할 방안을 다룸\n- 다만 지캐시와의 협업·투자나 실제 업그",
-            "link": "https://t.me/marshallog/23767"
+            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get\n\n코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?\n\n✔️ 미션\n1. 신규가입하고 계좌연결까지 완료 \n",
+            "link": "https://t.me/fireant_crypto/46579"
           },
           {
             "type": "telegram",
-            "text": "🌐 해외 암호화폐 뉴스(26.12.24)\n\n1. 미 하원, 금융·크립토 업계에 양자내성 전환 촉구 링크\n- 하원 금융서비스·정보위원회 양당 지도부가 업계 단체 48곳에 양자컴퓨터 공격에 대비한 암호체계 전환을 촉구함\n- 바이낸스는 2027년 1월 말 인프라 업그레이드, 3월 말 콜드월렛의 단일사용 주소 전환을 목표로 제시함\n- 로빈후드는 2027년 1분기 ",
-            "link": "https://t.me/marshallog/23773"
+            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  ",
+            "link": "https://t.me/fireant_crypto/46581"
           },
           {
             "type": "telegram",
-            "text": "[거래] 디아(DIA), 젠레이어(GEN), 네오소울(DNA) 신규 거래지원 안내\n🔗 공지사항 확인하기",
-            "link": "https://t.me/fireant_crypto/46546"
-          }
-        ]
-      },
-      {
-        "word": "거래",
-        "count": 31,
-        "trend": "rising",
-        "score": 60.06,
-        "evidence": [
-          {
-            "type": "telegram",
-            "text": "🌐 해외 암호화폐 뉴스(26.12.23)\n\n1. 앤트로픽, 클로드의 BTC·ZEC 양자내성 연구노트 공개 링크\n- 앤트로픽이 AI 모델 클로드를 활용해 작성한 비트코인·지캐시 관련 양자내성 연구자료를 공개함\n- 자료는 지캐시의 프라이버시 보호 기술을 높게 평가하며, 양자컴퓨터 시대에도 그 기능을 유지할 방안을 다룸\n- 다만 지캐시와의 협업·투자나 실제 업그",
-            "link": "https://t.me/marshallog/23767"
-          },
-          {
-            "type": "telegram",
-            "text": "서클이 Variational에 $300M 쓴다는데, $VAR에는 얼마나 좋은 걸까\n\nOmni가 서클 체인인 Arc로 옮겨가고, 서클이 $300M을 약정했다는 발표가 나옴. 근데 라이터 프리마켓에서 VAR는 1.05까지 튀었다가 지금 0.92로 거의 제자리.\n\nIgnas는 이 $300M이 둘로 나뉘는 걸 이유로 봄.\n\n$100M: Variational 회사 ",
-            "link": "https://t.me/justdegenguy/5707"
-          },
-          {
-            "type": "telegram",
-            "text": "메타마스크 퍼프 트레이딩 대회 진행중  개인적으로 메타마스크 컴페티션은 항상 꿀이었음. 모바일당 계정 할당이라 그런듯.  기간 : 12월 8일 ~1월 14일  메타마스크 앱이나 확장에서 퍼프 거래하고, 대회 기간 손익 기준 상위 30명이 상금 나눠받기  현재 1등 +$39,979 2등부터는 +$348, +$193 정도  30등 컷이 아직 꽤 낮은 편. 상금",
-            "link": "https://t.me/justdegenguy/5709"
+            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  ",
+            "link": "https://t.me/fireant_crypto/46583"
           }
         ]
       },
       {
         "word": "계좌",
-        "count": 11,
+        "count": 16,
         "trend": "rising",
-        "score": 50.42,
+        "score": 106.67,
         "evidence": [
           {
             "type": "telegram",
-            "text": "\"포트폴리오는 비누 같은 거라 만질수록 작아진다\"\n\nthreadguy 방송에 Pumponomics가 나와서 38분 정도 떠든 인터뷰인데, 매매 많이 하는 사람이면 들어볼만한듯.\n\n2017년부터 크립토 한 애 셋 아빠고, 올해 ZEC로 한때 8자리 달러까지 벌었다가 9~10월에 밈코인으로 $2~3M을 날렸다고 함. \n\nZEC로 크게 벌고 나니까 여기서 밈 5",
-            "link": "https://t.me/justdegenguy/5710"
+            "text": "⚾️ 에테나페이, Wirex와 USDe 결제·송금 확대 Source\n\nWirex = Visa·Mastercard의 직접 회원사인 글로벌 크립토 금융 인프라 기업\n\nWirex의 카드·계좌·송금 인프라를 활용해 영국·유럽·아시아태평양까지 서비스를 확대할 예정\n\n📔 주요 내용\n· 개인 지갑의 USDe와 연결된 실물·가상 카드 제공 추진\n· 달러·유로·파운드 개인",
+            "link": "https://t.me/marshallog/23776"
           },
           {
             "type": "telegram",
@@ -1375,57 +1474,39 @@
         ]
       },
       {
-        "word": "현물",
-        "count": 8,
+        "word": "거래",
+        "count": 37,
         "trend": "rising",
-        "score": 37.33,
+        "score": 85.56,
         "evidence": [
           {
             "type": "telegram",
-            "text": "🌐 해외 암호화폐 뉴스(26.12.23)\n\n1. 앤트로픽, 클로드의 BTC·ZEC 양자내성 연구노트 공개 링크\n- 앤트로픽이 AI 모델 클로드를 활용해 작성한 비트코인·지캐시 관련 양자내성 연구자료를 공개함\n- 자료는 지캐시의 프라이버시 보호 기술을 높게 평가하며, 양자컴퓨터 시대에도 그 기능을 유지할 방안을 다룸\n- 다만 지캐시와의 협업·투자나 실제 업그",
-            "link": "https://t.me/marshallog/23767"
+            "text": "바이낸스, 오늘 15시~16시 BTC 입출금 일시 중단 Source\n\nBTC 지갑 점검으로 1시간 동안 입출금이 잠시 멈출 예정임. 매매는 정상적으로 가능함\n\n❌ 외부 지갑 → 바이낸스 BTC 입금 \n❌ 바이낸스 → 외부 지갑 BTC 출금 \n⭕ 바이낸스 내 BTC 매수·매도\n\n✍️ 거래가 막히는 건 아니고, BTC 넣고 빼는 것만 잠시 중단되는 거니 참고하",
+            "link": "https://t.me/marshallog/23775"
           },
           {
             "type": "telegram",
-            "text": "🌐 해외 암호화폐 뉴스(26.12.24)\n\n1. 미 하원, 금융·크립토 업계에 양자내성 전환 촉구 링크\n- 하원 금융서비스·정보위원회 양당 지도부가 업계 단체 48곳에 양자컴퓨터 공격에 대비한 암호체계 전환을 촉구함\n- 바이낸스는 2027년 1월 말 인프라 업그레이드, 3월 말 콜드월렛의 단일사용 주소 전환을 목표로 제시함\n- 로빈후드는 2027년 1분기 ",
-            "link": "https://t.me/marshallog/23773"
+            "text": "거래 이벤트도 추첨...  근데 경품 6만원에서 30만원까지  거래비용 5000~10000원 생각하고 경품 뽑아가는거네",
+            "link": "https://t.me/justdegenguy/5725"
           },
           {
             "type": "telegram",
-            "text": "\"포트폴리오는 비누 같은 거라 만질수록 작아진다\"\n\nthreadguy 방송에 Pumponomics가 나와서 38분 정도 떠든 인터뷰인데, 매매 많이 하는 사람이면 들어볼만한듯.\n\n2017년부터 크립토 한 애 셋 아빠고, 올해 ZEC로 한때 8자리 달러까지 벌었다가 9~10월에 밈코인으로 $2~3M을 날렸다고 함. \n\nZEC로 크게 벌고 나니까 여기서 밈 5",
-            "link": "https://t.me/justdegenguy/5710"
+            "text": "업비트(Upbit) 공지\n[거래] 스카이프로토콜(SKY), 유에스디에스(USDS) 거래 유의 종목 지정 해제 안내 \n2026-12-23 18:30:00",
+            "link": "https://t.me/fireant_crypto/46548"
           }
         ]
       },
       {
-        "word": "대학",
-        "count": 6,
+        "word": "입금",
+        "count": 15,
         "trend": "rising",
-        "score": 36.0,
+        "score": 66.18,
         "evidence": [
           {
             "type": "telegram",
-            "text": "🇰🇷 전라도 1짱 대학은 어쩔수없이 전남대구나... \n\n조선대는 내 모교지만 왜 항상 이렇게 한 세발 늦냐.... \n\n근데 오늘 전남대 학생총회 결과가 대법원장 탄핵 찬성으로 나오면 그것도 진짜 꿀잼각일듯",
-            "link": "https://t.me/fireant_crypto/46558"
+            "text": "바이낸스, 오늘 15시~16시 BTC 입출금 일시 중단 Source\n\nBTC 지갑 점검으로 1시간 동안 입출금이 잠시 멈출 예정임. 매매는 정상적으로 가능함\n\n❌ 외부 지갑 → 바이낸스 BTC 입금 \n❌ 바이낸스 → 외부 지갑 BTC 출금 \n⭕ 바이낸스 내 BTC 매수·매도\n\n✍️ 거래가 막히는 건 아니고, BTC 넣고 빼는 것만 잠시 중단되는 거니 참고하",
+            "link": "https://t.me/marshallog/23775"
           },
-          {
-            "type": "telegram",
-            "text": "🇰🇷 전라도 1짱 대학은 어쩔수없이 전남대구나...   조선대는 내 모교지만 왜 항상 이렇게 한 세발 늦냐....   근데 오늘 전남대 학생총회 결과가 대법원장 탄핵 찬성으로 나오면 그것도 진짜 꿀잼각일듯",
-            "link": "https://t.me/fireant_crypto/46560"
-          },
-          {
-            "type": "telegram",
-            "text": "서강대교 실시간, 대학생 국회 행진 중",
-            "link": "https://t.me/enjoymyhobby/99247"
-          }
-        ]
-      },
-      {
-        "word": "코빗",
-        "count": 6,
-        "trend": "rising",
-        "score": 36.0,
-        "evidence": [
           {
             "type": "telegram",
             "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get\n\n코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?\n\n✔️ 미션\n1. 신규가입하고 계좌연결까지 완료 \n",
@@ -1435,71 +1516,38 @@
             "type": "telegram",
             "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  ",
             "link": "https://t.me/fireant_crypto/46581"
-          },
-          {
-            "type": "telegram",
-            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  ",
-            "link": "https://t.me/fireant_crypto/46583"
           }
         ]
       },
       {
-        "word": "미래에셋",
-        "count": 6,
+        "word": "연동",
+        "count": 10,
         "trend": "rising",
-        "score": 36.0,
+        "score": 54.55,
         "evidence": [
           {
             "type": "telegram",
-            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get\n\n코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?\n\n✔️ 미션\n1. 신규가입하고 계좌연결까지 완료 \n",
-            "link": "https://t.me/fireant_crypto/46579"
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작\n\n✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.\n\n📂 이벤트 주요내용\n🟢신규가입 및 계좌연동\n🟢주차별 퀴즈이벤트\n🟢주차별 순입금 이벤트\n🟢주차별 거래 랭킹 이벤트\n🟢주차별 골드 럭키드로우 이벤트\n신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.\n\n공지사항\n\n#",
+            "link": "https://t.me/enjoymyhobby/99253"
           },
           {
             "type": "telegram",
-            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  ",
-            "link": "https://t.me/fireant_crypto/46581"
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #",
+            "link": "https://t.me/enjoymyhobby/99254"
           },
           {
             "type": "telegram",
-            "text": "✏️ 미래에셋 박회장님의 재난지원금 - 가족 다계정으로 12만원 Get  코빗이 돈을 좀 쓰기로 했습니다. 이번에는 재난지원금 느낌으로 하락장 비트코인 물타기..!코빗(Digital X)에서 인당 3만원, 가족다계정 돌리면 12만원짜리 이벤트를 진행합니다. 이번 주말에 절대로 엄마아빠 보러 가야겠지...?  ✔️ 미션 1. 신규가입하고 계좌연결까지 완료  ",
-            "link": "https://t.me/fireant_crypto/46583"
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #",
+            "link": "https://t.me/enjoymyhobby/99260"
           }
         ]
       },
       {
-        "word": "추가",
-        "count": 17,
+        "word": "업비트",
+        "count": 16,
         "trend": "rising",
-        "score": 32.63,
+        "score": 54.3,
         "evidence": [
-          {
-            "type": "telegram",
-            "text": "📉 엔비디아 신용등급이 내려간 이유 Source\n\n-S&P, 엔비디아의 장기 신용등급을 AA에서 AA-로 한 단계 하향\n-사업 경쟁력과 재무 상태는 여전히 양호하지만, 내부통제의 취약점과 수출통제 위반 의혹을 우려\n-수출통제 위반 여부는 아직 확정되지 않은 상태\n-등급 전망은 ‘부정적’. 조사 결과 등에 따라 추가 하향 가능\n\n✍️ 돈을 쓸어 담아도 신용등",
-            "link": "https://t.me/marshallog/23768"
-          },
-          {
-            "type": "telegram",
-            "text": "🎄 Bridge34 연말 사회공헌 행사 기부 내용 안내  총 기부금 : 7,468,343원  ✏️ 상세내용  - 참가자 현장 직접기부 : 2,009,343원  * 여명님 101만원  - 참가자 기부 : 3,140,000원  * @Bridge34__대표님 300만원  - 주최측 추가 기부 (1인 2만원) : 1,360,000원  - 물품 경매 낙찰액 : 95",
-            "link": "https://t.me/fireant_crypto/46567"
-          },
-          {
-            "type": "telegram",
-            "text": "📕 코스닥 비트맥스, 보유 비트코인 551.5개 전량 매각 계획\n\n✅ 비트맥스는 보유한 비트코인 551.5개를 거래소에서 나눠 팔고, 대금을 달러 연동 스테이블코인 테더(USDT)로 받기로 했다고 21일 공시했습니다.\n\n📂 주요 내용\n🟢 공시상 매각 기간은 12월 21일부터 31일까지\n🟢 예상 거래액은 약 349억 6,000만 원으로, 2025년 말 연결 ",
-            "link": "https://t.me/enjoymyhobby/99240"
-          }
-        ]
-      },
-      {
-        "word": "종목",
-        "count": 12,
-        "trend": "rising",
-        "score": 32.52,
-        "evidence": [
-          {
-            "type": "telegram",
-            "text": "빗썸(Bithumb) 공지\n제로지(0G) 거래유의종목 지정 연장\nhttps://feed.bithumb.com/notice/1656387",
-            "link": "https://t.me/fireant_crypto/46547"
-          },
           {
             "type": "telegram",
             "text": "업비트(Upbit) 공지\n[거래] 스카이프로토콜(SKY), 유에스디에스(USDS) 거래 유의 종목 지정 해제 안내 \n2026-12-23 18:30:00",
@@ -1507,31 +1555,105 @@
           },
           {
             "type": "telegram",
-            "text": "sky와 usds 는 바로 유의종목 해제",
-            "link": "https://t.me/fireant_crypto/46549"
+            "text": "업비트, 빗썸 유의해제 보따리 장사꾼들 출동하나",
+            "link": "https://t.me/fireant_crypto/46550"
+          },
+          {
+            "type": "telegram",
+            "text": "📌 0G는 오늘 한국거래소에서 유의종목연장.\n\n개인적으로 아직도 0G를 스테이킹해서 a0G로 AI를 쓰고있는 사람 입장에서는 0G가 드디어 시장과 맞는 프로덕트를 잡았다고 생각합니다. \n\n물론 이 서비스가 국내거래소 여부와는 지속되겠지만 국내 유저들의 접근성을 위해 좋은 판단이 내려졌으면 좋겠네요. \n\n유의지정이 연장되었다는건 서로 뭔가 소명하고 질문하고 ",
+            "link": "https://t.me/fireant_crypto/46573"
           }
         ]
       },
       {
-        "word": "가능",
-        "count": 22,
+        "word": "상당",
+        "count": 10,
         "trend": "rising",
-        "score": 31.66,
+        "score": 50.0,
         "evidence": [
           {
             "type": "telegram",
-            "text": "📉 엔비디아 신용등급이 내려간 이유 Source\n\n-S&P, 엔비디아의 장기 신용등급을 AA에서 AA-로 한 단계 하향\n-사업 경쟁력과 재무 상태는 여전히 양호하지만, 내부통제의 취약점과 수출통제 위반 의혹을 우려\n-수출통제 위반 여부는 아직 확정되지 않은 상태\n-등급 전망은 ‘부정적’. 조사 결과 등에 따라 추가 하향 가능\n\n✍️ 돈을 쓸어 담아도 신용등",
-            "link": "https://t.me/marshallog/23768"
+            "text": "🎄10만 원 기부하면 13만 원 혜택? 크리스마스에 챙기기 좋은 지자체 제도 Source\n\n고향사랑기부제 = 거주지 밖 지자체에 기부하고 세액공제와 지역 답례품을 받는 제도\n\n꼭 내 고향일 필요는 없고, 주민등록상 주소지를 제외한 지역을 선택하면 됨\n\n📔 주요 내용\n· 10만 원까지 전액 세액공제 대상이며, 기부액의 30% 상당의 답례품 제공\n· 연말정산 ",
+            "link": "https://t.me/marshallog/23777"
           },
           {
             "type": "telegram",
-            "text": "💸 삼성·하이닉스가 12월 31일을 신경 쓰는 이유 \nby 메르 Source\n\n1. 미국 매치법안은 중국에 대한 반도체 장비 판매뿐 아니라 수리·원격 지원까지 규제\n2. 다만 삼성·하이닉스의 기존 중국 공장은 예외 적용 가능\n3. 장비 반입에는 미국 상무부의 연간 허가가 별도로 필요\n4. 올해 허가는 12월 31일 만료돼 내년 허가 조건이 관건\n5. 관건은",
-            "link": "https://t.me/marshallog/23770"
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작\n\n✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.\n\n📂 이벤트 주요내용\n🟢신규가입 및 계좌연동\n🟢주차별 퀴즈이벤트\n🟢주차별 순입금 이벤트\n🟢주차별 거래 랭킹 이벤트\n🟢주차별 골드 럭키드로우 이벤트\n신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.\n\n공지사항\n\n#",
+            "link": "https://t.me/enjoymyhobby/99253"
           },
           {
             "type": "telegram",
-            "text": "🌐 해외 암호화폐 뉴스(26.12.24)\n\n1. 미 하원, 금융·크립토 업계에 양자내성 전환 촉구 링크\n- 하원 금융서비스·정보위원회 양당 지도부가 업계 단체 48곳에 양자컴퓨터 공격에 대비한 암호체계 전환을 촉구함\n- 바이낸스는 2027년 1월 말 인프라 업그레이드, 3월 말 콜드월렛의 단일사용 주소 전환을 목표로 제시함\n- 로빈후드는 2027년 1분기 ",
-            "link": "https://t.me/marshallog/23773"
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #",
+            "link": "https://t.me/enjoymyhobby/99254"
+          }
+        ]
+      },
+      {
+        "word": "골드",
+        "count": 7,
+        "trend": "rising",
+        "score": 49.0,
+        "evidence": [
+          {
+            "type": "telegram",
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작\n\n✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.\n\n📂 이벤트 주요내용\n🟢신규가입 및 계좌연동\n🟢주차별 퀴즈이벤트\n🟢주차별 순입금 이벤트\n🟢주차별 거래 랭킹 이벤트\n🟢주차별 골드 럭키드로우 이벤트\n신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.\n\n공지사항\n\n#",
+            "link": "https://t.me/enjoymyhobby/99253"
+          },
+          {
+            "type": "telegram",
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #",
+            "link": "https://t.me/enjoymyhobby/99254"
+          },
+          {
+            "type": "telegram",
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #",
+            "link": "https://t.me/enjoymyhobby/99260"
+          }
+        ]
+      },
+      {
+        "word": "주차",
+        "count": 7,
+        "trend": "new",
+        "score": 49.0,
+        "evidence": [
+          {
+            "type": "telegram",
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작\n\n✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.\n\n📂 이벤트 주요내용\n🟢신규가입 및 계좌연동\n🟢주차별 퀴즈이벤트\n🟢주차별 순입금 이벤트\n🟢주차별 거래 랭킹 이벤트\n🟢주차별 골드 럭키드로우 이벤트\n신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.\n\n공지사항\n\n#",
+            "link": "https://t.me/enjoymyhobby/99253"
+          },
+          {
+            "type": "telegram",
+            "text": "🥊디지털X, 금(GOLD)토큰 챌린지 시작  ✅ Digital X(코빗)에서 RWA 골드 관련 첼린지를 진행합니다.  📂 이벤트 주요내용 🟢신규가입 및 계좌연동 🟢주차별 퀴즈이벤트 🟢주차별 순입금 이벤트 🟢주차별 거래 랭킹 이벤트 🟢주차별 골드 럭키드로우 이벤트 신규가입 | 순입금 | 퀴즈 | 럭키드로유 등 총 7천만원 상당의 이벤트입니다.  공지사항  #",
+            "link": "https://t.me/enjoymyhobby/99254"
+          },
+          {
+            "type": "telegram",
+            "text": "코빗(Digital X) 에서 금토큰(RWA) 섹션 새롭게 열렸습니다. 쌀먹만 잘하면 5만원 가까이 보상을 받을수 있으니 한번 시도해보사죠  🪙 이벤트 주요내용 🟢코빗(Digital X) 신규 가입 + 계좌연결 ( 앱에서만 가능 )(방장레퍼럴) 🟢친구초대를 통해 가입하면 추가 5000원 보너스 🟢주차별 퀴즈이벤트 진행 🟢10만원 입금해서 Xaut(금코인) ",
+            "link": "https://t.me/enjoymyhobby/99255"
+          }
+        ]
+      },
+      {
+        "word": "디지털엑스",
+        "count": 7,
+        "trend": "new",
+        "score": 49.0,
+        "evidence": [
+          {
+            "type": "telegram",
+            "text": "🥇디지털엑스 (구 코빗) 총 7,000만원 상당 금토큰 이벤트!\n\n디지털엑스(구 코빗)에서 RWA 섹션 오픈 기념으로 골드 위크 챌린지 진행한다고하네요. 팍스골드(PAXG)랑 테더골드(XAUT)를 대상으로 2주 동안 이벤트 4개가 열립니다.\n\n주차별 일정\n• 1주차 PAXG → 12/24 오전 11시 ~ 12/30 밤 11시 59분\n• 2주차 XAUT → ",
+            "link": "https://t.me/airdrop_kor/21896"
+          },
+          {
+            "type": "telegram",
+            "text": "🥇럭키드로우는 당첨되면 100만원이길래 참여완료\n\n순입금 + 매수·매도 합산 10만원 이상 거래\n\n바이낸스에서 그냥 PAXG 매수하고 디지털엑스 입금하고 팔면 응모완!\n\n생각보다 경쟁률 낮을 것 같은데 100만원 받고싶습니다 \n\n1. 가입링크 (레퍼럴)\n2. 이벤트 참여하기 클릭하고 참여\n\n마침 코빗에 있던 17만원도 찾았어요. 로그인이라도 해보시길 까먹은",
+            "link": "https://t.me/airdrop_kor/21898"
+          },
+          {
+            "type": "telegram",
+            "text": "🍀 디지털엑스 테더골드 신규 거래지원 기념 이벤트\n\n😉 디지털엑스 신규 회원가입 (5,000원 지급)\n\n1️⃣ 테더골드 (XAUT) 순입금 + 거래 선착순 이벤트\n🔘 현금 3만원 (선착순 100명)\n🔘 이벤트페이지에서 이벤트 참여하기를 눌러주세요\n🔘 테더골드를 10만원 이상 순입금 해주세요\n🔘 거래 가능시간인 12시(예정)에 최대한 빠르게 1회 거래를 완료",
+            "link": "https://t.me/chukapikachu/12749"
           }
         ]
       }
